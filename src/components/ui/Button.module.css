@@ -1,0 +1,65 @@
+.button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex: none;
+  width: min-content;
+  padding: 12px 20px;
+  border-radius: 16px;
+  white-space: pre;
+  text-decoration: none;
+  font-family: var(--font-nunito), "Nunito", sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: -0.3px;
+  line-height: 170%;
+  cursor: pointer;
+  transition: background-color 0.4s var(--ease-framer), border-color 0.4s var(--ease-framer),
+    transform 0.4s var(--ease-framer);
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+/* The real label keeps the button's intrinsic size but is never painted. */
+.measure {
+  visibility: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+}
+
+.solid {
+  background-color: var(--c-coral);
+  color: var(--c-white);
+  border: 0;
+}
+
+.solid:hover {
+  background-color: #e94a34;
+}
+
+.outline {
+  background-color: transparent;
+  color: var(--c-black);
+  border: 1px solid var(--c-border);
+}
+
+.outline:hover {
+  border-color: var(--c-black);
+}

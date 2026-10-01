@@ -1,0 +1,117 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  width: 100%;
+  padding: 20px;
+}
+
+.row {
+  display: flex;
+  gap: 24px;
+  width: 100%;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1 1 0;
+  width: 1px;
+}
+
+.form > .field {
+  width: 100%;
+}
+
+.inputWrap {
+  position: relative;
+  display: flex;
+  width: 100%;
+  border-radius: 8px;
+  background: var(--c-white);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  transition: border-color 0.4s var(--ease-framer);
+}
+
+.inputWrap:focus-within {
+  border-color: var(--c-coral);
+}
+
+.inputWrap input,
+.inputWrap textarea {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 0;
+  background: transparent;
+  font-family: var(--font-nunito), "Nunito", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: -0.03em;
+  line-height: 170%;
+  color: var(--c-black);
+  resize: vertical;
+}
+
+.inputWrap input:focus-visible,
+.inputWrap textarea:focus-visible {
+  outline: none;
+}
+
+.inputWrap input::placeholder,
+.inputWrap textarea::placeholder {
+  color: rgba(59, 59, 59, 0.5);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.checkbox input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--c-coral);
+}
+
+.status {
+  font-family: var(--font-nunito), "Nunito", sans-serif;
+  font-size: 16px;
+  color: var(--c-green);
+  opacity: 0;
+  transition: opacity 0.4s var(--ease-framer);
+}
+
+.status[data-visible="true"] {
+  opacity: 1;
+}
+
+@media (max-width: 809.98px) {
+  .form {
+    gap: 16px;
+    padding: 0;
+  }
+  .row {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .field {
+    width: 100%;
+  }
+}

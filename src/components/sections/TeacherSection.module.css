@@ -1,0 +1,88 @@
+.section {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 120px 30px;
+  background-color: var(--c-cream);
+}
+
+.container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+  width: 100%;
+  max-width: var(--container);
+}
+
+.deco1,
+.deco2 {
+  position: absolute;
+  z-index: 1;
+  width: 70px;
+  height: auto;
+  transform: translate(-50%, -50%);
+}
+
+.deco1 {
+  top: 4%;
+  left: 4%;
+  aspect-ratio: 0.6978947368421052;
+}
+
+.deco2 {
+  top: 22%;
+  left: 99%;
+  aspect-ratio: 0.7020408163265306;
+}
+
+.title {
+  max-width: 480px;
+}
+
+.cards {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+}
+
+.slot {
+  flex: 1 1 0;
+  width: 1px;
+}
+
+@media (max-width: 1199.98px) {
+  .section {
+    padding: 80px 30px;
+  }
+  .container {
+    gap: 60px;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(50px, 1fr));
+    gap: 16px;
+  }
+  .slot {
+    width: 100%;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .section {
+    padding: 60px 20px;
+  }
+  .container {
+    gap: 40px;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .deco1,
+  .deco2 {
+    width: 48px;
+  }
+}

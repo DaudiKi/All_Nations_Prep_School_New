@@ -1,0 +1,32 @@
+.row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+}
+
+.labels {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.track {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 4px;
+  border-radius: 12px;
+}
+
+.fill {
+  position: relative;
+  z-index: 1;
+  height: 16px;
+  border-radius: 37px;
+  background-color: var(--c-green);
+  will-change: width;
+}

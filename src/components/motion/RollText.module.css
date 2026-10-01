@@ -1,0 +1,41 @@
+.roll {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4px;
+  user-select: none;
+  white-space: pre;
+}
+
+.window {
+  position: relative;
+  display: inline-block;
+  height: 1em;
+  overflow: hidden;
+  line-height: 1;
+}
+
+.track {
+  display: grid;
+  grid-auto-rows: 1em;
+  transition-property: transform;
+  will-change: transform;
+}
+
+/* Alternate characters rest on the second copy … */
+.track[data-up="true"] {
+  transform: translateY(-50%);
+}
+.track[data-up="false"] {
+  transform: translateY(0%);
+}
+
+/* … and swap on hover, so the word rolls in alternating directions. */
+:global(.has-roll):hover .track[data-up="true"],
+:global(.has-roll):focus-visible .track[data-up="true"] {
+  transform: translateY(0%);
+}
+:global(.has-roll):hover .track[data-up="false"],
+:global(.has-roll):focus-visible .track[data-up="false"] {
+  transform: translateY(-50%);
+}

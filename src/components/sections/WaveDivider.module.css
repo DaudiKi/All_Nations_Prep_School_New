@@ -1,0 +1,26 @@
+.wrap {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+}
+
+.strip {
+  display: block;
+  width: 1494px;
+  height: auto;
+  max-width: none;
+}
+
+@media (max-width: 1199.98px) {
+  .strip {
+    width: 1013px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .strip {
+    width: 488px;
+  }
+}

@@ -1,0 +1,152 @@
+.hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+  padding: 400px 30px 120px;
+  background-color: var(--c-white);
+  overflow: hidden;
+}
+
+.container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  width: 100%;
+  max-width: var(--container);
+}
+
+.content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  flex: 1 1 0;
+  width: 1px;
+  max-width: 710px;
+  z-index: 2;
+}
+
+.titleWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  width: 100%;
+}
+
+.title {
+
+}
+
+.lede {
+  max-width: 456px;
+}
+
+.buttons {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+}
+
+/* Floating illustrations pinned around the headline. */
+.float1 {
+  position: absolute;
+  bottom: -90px;
+  left: 690px;
+  z-index: 1;
+  width: 70px;
+  height: auto;
+  aspect-ratio: 1.25;
+}
+
+.float2 {
+  position: absolute;
+  top: -51px;
+  left: -39px;
+  z-index: 1;
+  width: 60px;
+  height: auto;
+  aspect-ratio: 0.919093851132686;
+}
+
+.art {
+  position: absolute;
+  bottom: -90px;
+  left: 512px;
+  width: 820px;
+  max-width: none;
+  height: auto;
+  aspect-ratio: 1.287187839305103;
+  z-index: 1;
+}
+
+.float3 {
+  position: absolute;
+  top: -210px;
+  left: 930px;
+  z-index: 1;
+  width: 70px;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+@media (max-width: 1199.98px) {
+  .hero {
+    align-items: center;
+    padding: 240px 30px 80px;
+  }
+  .container {
+    flex-direction: column;
+  }
+  .content {
+    order: 1;
+    flex: none;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+  }
+  .title.title {
+    text-align: center;
+  }
+  .lede {
+    text-align: center;
+  }
+  .titleWrap {
+    align-items: center;
+  }
+  .buttons {
+    justify-content: center;
+  }
+  .art {
+    position: relative;
+    order: 0;
+    bottom: auto;
+    left: auto;
+    width: 100%;
+  }
+  .float1,
+  .float2,
+  .float3 {
+    display: none;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .hero {
+    padding: 140px 20px 60px;
+  }
+  .content {
+    gap: 24px;
+  }
+  .buttons {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}

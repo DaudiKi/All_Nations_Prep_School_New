@@ -1,0 +1,212 @@
+.footer {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 120px 30px;
+  background-color: var(--c-cream);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+  width: 100%;
+  max-width: var(--container);
+}
+
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  flex: 1 1 0;
+  max-width: 288px;
+}
+
+.brandHead {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img {
+  height: auto;
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contactIcon {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  color: var(--c-coral);
+}
+
+.contact a {
+  transition: color 0.4s var(--ease-framer);
+}
+
+.contact a:hover {
+  color: var(--c-coral);
+}
+
+.menus {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  flex: 1 1 0;
+  max-width: 628px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.menu ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.menuLink {
+  transition: color 0.4s var(--ease-framer);
+}
+
+.menuLink:hover {
+  color: var(--c-coral);
+}
+
+.bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 100%;
+}
+
+/* 5px dashes separated by 4px gaps — the divider used in the design. */
+.dashedRule {
+  width: 100%;
+  height: 2px;
+  background-image: repeating-linear-gradient(
+    to right,
+    var(--c-grey) 0,
+    var(--c-grey) 5px,
+    transparent 5px,
+    transparent 9px
+  );
+  opacity: 0.35;
+}
+
+.bottomRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+}
+
+.socials {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.socials a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  background: var(--c-white);
+  color: var(--c-grey);
+  transition: background-color 0.4s var(--ease-framer), color 0.4s var(--ease-framer),
+    transform 0.4s var(--ease-framer);
+}
+
+.socials a:hover {
+  background: var(--c-coral);
+  color: var(--c-white);
+  transform: translateY(-2px);
+}
+
+/* The green strip pinned to the very bottom of the page. */
+.baseline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 12px;
+  background: var(--c-green);
+}
+
+@media (max-width: 1199.98px) {
+  .footer {
+    padding: 80px 30px;
+  }
+  .container {
+    gap: 60px;
+  }
+  .menus {
+    max-width: 414px;
+  }
+  .bottom {
+    gap: 32px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .footer {
+    padding: 60px 20px;
+  }
+  .container {
+    gap: 40px;
+  }
+  .top {
+    flex-direction: column;
+    gap: 24px;
+  }
+  .brand,
+  .menus {
+    max-width: none;
+    width: 100%;
+  }
+  .menus {
+    flex-wrap: wrap;
+    gap: 32px;
+  }
+  .bottom {
+    gap: 24px;
+  }
+  .bottomRow {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

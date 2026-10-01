@@ -1,0 +1,185 @@
+.formSection,
+.help {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 120px 30px;
+  background-color: var(--c-white);
+}
+
+.formInner,
+.helpInner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 72px;
+  width: 100%;
+  max-width: var(--container);
+}
+
+.formHead {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.formWrap {
+  display: flex;
+  align-items: stretch;
+  gap: 40px;
+  width: 100%;
+  padding: 24px;
+  border-radius: 16px;
+  background-color: var(--c-cream);
+}
+
+.formImage {
+  flex: 1 1 0;
+  width: 1px;
+  max-width: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.formBody {
+  flex: 1 1 0;
+  width: 1px;
+}
+
+.formWave {
+  width: 100%;
+  height: auto;
+}
+
+/* ---- Here to help ---- */
+
+.helpInner {
+  flex-direction: row;
+  align-items: center;
+  gap: 48px;
+}
+
+.helpIntro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  flex: 1 1 0;
+  width: 1px;
+  max-width: 480px;
+}
+
+.helpCards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(50px, 1fr));
+  gap: 24px;
+  flex: 1 1 0;
+  width: 1px;
+}
+
+.helpCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  height: 100%;
+  padding: 24px;
+  border-radius: 16px;
+}
+
+.helpCard img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.2321644498186215;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* ---- Map ---- */
+
+.map {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 780px;
+  background-color: var(--c-white);
+  overflow: hidden;
+}
+
+.mapFrame {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: grayscale(0) hue-rotate(90deg) invert(0) saturate(1.49) sepia(0.29);
+}
+
+.mapWaveTop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+}
+
+.mapWaveBottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+}
+
+@media (max-width: 1199.98px) {
+  .formSection,
+  .help {
+    padding: 80px 30px;
+  }
+  .formInner,
+  .helpInner {
+    gap: 60px;
+  }
+  .helpInner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .helpIntro,
+  .helpCards {
+    width: 100%;
+    max-width: none;
+  }
+  .formWrap {
+    flex-direction: column;
+  }
+  .formImage,
+  .formBody {
+    width: 100%;
+    max-width: none;
+  }
+  .formImage {
+    aspect-ratio: 1.6;
+  }
+  .map {
+    height: 560px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .formSection,
+  .help {
+    padding: 60px 20px;
+  }
+  .formInner,
+  .helpInner {
+    gap: 40px;
+  }
+  .helpCards {
+    grid-template-columns: 1fr;
+  }
+  .map {
+    height: 440px;
+  }
+}

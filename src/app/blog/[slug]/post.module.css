@@ -1,0 +1,163 @@
+.article {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 120px 30px;
+  background-color: var(--c-white);
+}
+
+.container {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+  width: 100%;
+  max-width: var(--container);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  flex: 1 1 0;
+  width: 1px;
+  max-width: 816px;
+}
+
+.cover {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.6583850931677018;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.quote {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  margin: 16px 0;
+  padding: 28px 32px;
+  border-radius: 16px;
+  background-color: var(--c-cream);
+  border-left: 4px solid var(--c-coral);
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  width: 100%;
+  margin-top: 16px;
+}
+
+.pair {
+  display: flex;
+  gap: 24px;
+  width: 100%;
+  margin-top: 8px;
+}
+
+.pair img {
+  flex: 1 1 0;
+  width: 1px;
+  height: auto;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.aside {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  flex: 1 1 0;
+  width: 1px;
+  max-width: 380px;
+}
+
+.metaCard {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 24px;
+  border-radius: 16px;
+  background-color: var(--c-cream);
+}
+
+.metaRow {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.editor {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.editor img {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  object-fit: cover;
+}
+
+.share {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px;
+  border-radius: 16px;
+  background-color: var(--c-cream);
+}
+
+.shareLinks {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.shareLinks a {
+  transition: color 0.4s var(--ease-framer);
+}
+
+.shareLinks a:hover {
+  color: var(--c-coral);
+}
+
+.slash {
+  margin-left: 8px;
+  color: var(--c-grey);
+}
+
+@media (max-width: 1199.98px) {
+  .article {
+    padding: 80px 30px;
+  }
+  .container {
+    flex-direction: column;
+  }
+  .body,
+  .aside {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .article {
+    padding: 60px 20px;
+  }
+  .pair {
+    flex-direction: column;
+  }
+  .pair img {
+    width: 100%;
+  }
+}
