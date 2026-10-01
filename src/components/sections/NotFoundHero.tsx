@@ -1,3 +1,4 @@
+import HideFooter from "@/components/chrome/HideFooter";
 import Appear from "@/components/motion/Appear";
 import Button from "@/components/ui/Button";
 import { FRAMER } from "@/data/site";
@@ -10,6 +11,7 @@ import styles from "./NotFoundHero.module.css";
 export default function NotFoundHero() {
   return (
     <section className={styles.hero} aria-label="Page not found">
+      <HideFooter />
       <div className={styles.container}>
         <Appear trigger="load" y={0} scale={0.8} duration={0.8} className={styles.image}>
           {/* eslint-disable-next-line @next/next/no-img-element */}

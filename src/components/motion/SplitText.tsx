@@ -1,7 +1,7 @@
 "use client";
 
-import { motion } from "framer-motion";
-import type { CSSProperties, ElementType } from "react";
+import { motion, useInView } from "framer-motion";
+import { useRef, type CSSProperties, type ElementType } from "react";
 import { FRAMER_EASE } from "./easing";
 
 type SplitTextProps = {
@@ -20,6 +20,9 @@ type SplitTextProps = {
   duration?: number;
 };
 
+const HIDDEN = { opacity: 0.001, rotateY: 90 };
+const SHOWN = { opacity: 1, rotateY: 0 };
+
 /**
  * The signature headline animation.
  *
@@ -27,6 +30,10 @@ type SplitTextProps = {
  * `opacity: 0.001` and `rotateY(90deg)` — edge-on to the viewer — then swings
  * flat one character after the next. Words are kept on `white-space: nowrap`
  * spans so the split never breaks a word across two lines.
+ *
+ * The viewport is watched on the heading rather than on the characters: a
+ * character rotated to 90deg has a zero-width box, so a per-character
+ * threshold would never be met.
  */
 export default function SplitText({
   text,
@@ -39,16 +46,18 @@ export default function SplitText({
   duration = 0.45,
 }: SplitTextProps) {
   const Tag = as as ElementType;
+  const ref = useRef<HTMLElement>(null);
+  const inView = useInView(ref, { once: true, amount: 0.3 });
+  const play = trigger === "load" || inView;
+
   const words = text.split(" ");
 
   // Running index so the stagger continues across word boundaries.
   let charIndex = -1;
 
-  const initial = { opacity: 0.001, rotateY: 90 };
-  const animate = { opacity: 1, rotateY: 0 };
-
   return (
     <Tag
+      ref={ref}
       className={className}
       style={{ perspective: "1200px", ...style }}
       aria-label={text}
@@ -58,36 +67,27 @@ export default function SplitText({
           <span key={`${word}-${wordIndex}`}>
             {wordIndex > 0 ? " " : null}
             <span style={{ whiteSpace: "nowrap" }}>
-            {Array.from(word).map((char, i) => {
-              charIndex += 1;
-              const transition = {
-                duration,
-                delay: delay + charIndex * stagger,
-                ease: FRAMER_EASE,
-              };
-              const common = {
-                style: {
-                  display: "inline-block",
-                  transformStyle: "preserve-3d" as const,
-                  backfaceVisibility: "hidden" as const,
-                },
-                initial,
-                transition,
-              };
-              return trigger === "load" ? (
-                <motion.span key={i} {...common} animate={animate}>
-                  {char}
-                </motion.span>
-              ) : (
-                <motion.span
-                  key={i}
-                  {...common}
-                  whileInView={animate}
-                  viewport={{ once: true, amount: 0.4 }}
-                >
-                  {char}
-                </motion.span>
-              );
+              {Array.from(word).map((char, i) => {
+                charIndex += 1;
+                return (
+                  <motion.span
+                    key={i}
+                    initial={HIDDEN}
+                    animate={play ? SHOWN : HIDDEN}
+                    transition={{
+                      duration,
+                      delay: delay + charIndex * stagger,
+                      ease: FRAMER_EASE,
+                    }}
+                    style={{
+                      display: "inline-block",
+                      transformStyle: "preserve-3d",
+                      backfaceVisibility: "hidden",
+                    }}
+                  >
+                    {char}
+                  </motion.span>
+                );
               })}
             </span>
           </span>
