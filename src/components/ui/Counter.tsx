@@ -1,11 +1,12 @@
 "use client";
 
-import { animate, useInView } from "framer-motion";
+import { animate, useInView, useReducedMotion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 
 /**
  * Count-up number used in the statistics cards. It starts the moment the card
- * scrolls into view and eases out over two seconds.
+ * scrolls into view and eases out over two seconds. Under
+ * `prefers-reduced-motion` the final figure is shown straight away.
  */
 export default function Counter({
   to,
@@ -18,9 +19,14 @@ export default function Counter({
 }) {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, amount: 0.5 });
+  const reduce = useReducedMotion();
   const [value, setValue] = useState(1);
 
   useEffect(() => {
+    if (reduce) {
+      setValue(to);
+      return;
+    }
     if (!inView) return;
     const controls = animate(1, to, {
       duration: 2,
@@ -28,7 +34,7 @@ export default function Counter({
       onUpdate: (v) => setValue(Math.round(v)),
     });
     return () => controls.stop();
-  }, [inView, to]);
+  }, [inView, reduce, to]);
 
   return (
     <span ref={ref} className={className}>

@@ -5,6 +5,8 @@
   width: 100%;
   padding: 120px 30px;
   background-color: var(--c-cream);
+  /* The right-hand decoration sits at left: 99%; the design clips it here. */
+  overflow: clip;
 }
 
 .container {

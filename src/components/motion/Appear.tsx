@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, type Transition } from "framer-motion";
+import { motion, useReducedMotion, type Transition } from "framer-motion";
 import type { CSSProperties, ElementType, ReactNode } from "react";
 import { FRAMER_EASE } from "./easing";
 
@@ -30,6 +30,10 @@ type AppearProps = {
 /**
  * The reveal used throughout the design: opacity 0.001 -> 1 combined with a
  * small translate (and occasionally a scale), on a 0.6s signature ease.
+ *
+ * Under `prefers-reduced-motion` the element snaps to its resting state instead
+ * of travelling, and no longer waits for the viewport: the markup is unchanged
+ * so the server and client trees match, and nothing can be left hidden.
  */
 export default function Appear({
   children,
@@ -46,12 +50,15 @@ export default function Appear({
   transition,
 }: AppearProps) {
   const MotionTag = motion[as as keyof typeof motion] as typeof motion.div;
+  const reduce = useReducedMotion();
 
   const initial = { opacity: 0.001, y, x, scale };
   const animate = { opacity: 1, y: 0, x: 0, scale: 1 };
-  const t: Transition = transition ?? { duration, delay, ease: FRAMER_EASE };
+  const t: Transition = reduce
+    ? { duration: 0 }
+    : transition ?? { duration, delay, ease: FRAMER_EASE };
 
-  if (trigger === "load") {
+  if (reduce || trigger === "load") {
     return (
       <MotionTag className={className} style={style} initial={initial} animate={animate} transition={t}>
         {children}

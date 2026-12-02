@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useInView } from "framer-motion";
+import { motion, useInView, useReducedMotion } from "framer-motion";
 import { useRef, type CSSProperties, type ElementType } from "react";
 import { FRAMER_EASE } from "./easing";
 
@@ -38,6 +38,11 @@ const SHOWN = { opacity: 1, rotateY: 0 };
  * The viewport is watched on the heading rather than on the characters: a
  * character rotated to 90deg has a zero-width box, so a per-character
  * threshold would never be met.
+ *
+ * Under `prefers-reduced-motion` the characters snap straight to their resting
+ * state. The markup is left exactly as it is so the server and client trees
+ * still match — swapping it for plain text would be a hydration mismatch, and
+ * a heading stuck at `opacity: 0.001` is the worst possible failure here.
  */
 export default function SplitText({
   text,
@@ -52,7 +57,8 @@ export default function SplitText({
   const Tag = as as ElementType;
   const ref = useRef<HTMLElement>(null);
   const inView = useInView(ref, { once: true, amount: 0 });
-  const play = trigger === "load" || inView;
+  const reduce = useReducedMotion();
+  const play = reduce || trigger === "load" || inView;
 
   const words = text.split(" ");
 
@@ -78,11 +84,11 @@ export default function SplitText({
                     key={i}
                     initial={HIDDEN}
                     animate={play ? SHOWN : HIDDEN}
-                    transition={{
-                      duration,
-                      delay: delay + charIndex * stagger,
-                      ease: FRAMER_EASE,
-                    }}
+                    transition={
+                      reduce
+                        ? { duration: 0 }
+                        : { duration, delay: delay + charIndex * stagger, ease: FRAMER_EASE }
+                    }
                     style={{
                       display: "inline-block",
                       transformStyle: "preserve-3d",
