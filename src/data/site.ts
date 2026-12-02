@@ -8,10 +8,17 @@ export const FRAMER = "https://framerusercontent.com/images";
  * `<id>-<hash>.<ext>`, so the manifest is keyed by the id and `img()` looks up
  * by id. Matching on the full file name used to miss every hashed copy and
  * send those images back to the CDN.
+ *
+ * Three of these were rebuilt from a screenshot, because the CDN they live on
+ * is unreachable from the build container: the girl, the cloud and the sun in
+ * the call-to-action card (PzxjtzFX, rTmLCEcl, 0mOuRBxs). They carry the
+ * original file names, so dropping the real exports in over them needs no
+ * code change.
  */
 const LOCAL_IMAGES: Record<string, string> = {
   "0NztCBS3yHRaYQYN1kDwEXYNfTs": "0NztCBS3yHRaYQYN1kDwEXYNfTs.jpg",
   "0XQujzFPB2tby8CldEX5ITajPA": "0XQujzFPB2tby8CldEX5ITajPA.jpg",
+  "0mOuRBxsXQ3DUi47WJAsPsvML4": "0mOuRBxsXQ3DUi47WJAsPsvML4.png",
   "2umzIm7iC3ZMnj8RHELhJSGpad0": "2umzIm7iC3ZMnj8RHELhJSGpad0.jpg",
   "309UjyYI3umaDK4LYUkawD8KZ1I": "309UjyYI3umaDK4LYUkawD8KZ1I.png",
   "3sNZEXpw37aMPQpGsC5MY6GDplU": "3sNZEXpw37aMPQpGsC5MY6GDplU.png",
@@ -41,6 +48,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   "NIt6BYclxnJLwr2RFcpB3GykZ0": "NIt6BYclxnJLwr2RFcpB3GykZ0.svg",
   "NwQhc3b6bpClX9YaRfHjBfCk": "NwQhc3b6bpClX9YaRfHjBfCk.jpg",
   "PlNSKzCfy9XOYinuNkWC6RRif0": "PlNSKzCfy9XOYinuNkWC6RRif0.jpg",
+  "PzxjtzFXPwAoVTJi8QORcFDRw": "PzxjtzFXPwAoVTJi8QORcFDRw.png",
   "R1k7Vfbt9pB7oES03zFmWRM9tmQ": "R1k7Vfbt9pB7oES03zFmWRM9tmQ.svg",
   "R6pqd1vNQ9qFbVd05JGeWAyNJjE": "R6pqd1vNQ9qFbVd05JGeWAyNJjE.png",
   "R8H3hunZXURUULL7Uq8HUzi50M": "R8H3hunZXURUULL7Uq8HUzi50M.png",
@@ -79,6 +87,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   "oMW8x2Vgc3BmCK3Eb2Cr86CZVk": "oMW8x2Vgc3BmCK3Eb2Cr86CZVk.png",
   "oPozb5aoHU6k9MWji5RaofJj17M": "oPozb5aoHU6k9MWji5RaofJj17M.png",
   "pM0U0n1cu1HatPVcykYuqwx8gk": "pM0U0n1cu1HatPVcykYuqwx8gk.png",
+  "rTmLCEcl14z55LSISRGyNm8aoIg": "rTmLCEcl14z55LSISRGyNm8aoIg.png",
   "sDvqSMwvt06yyfdwC7d73bZigA": "sDvqSMwvt06yyfdwC7d73bZigA.png",
   "spzCXEzQBQECFcSHhRdDfhzaFY": "spzCXEzQBQECFcSHhRdDfhzaFY.svg",
   "tSBtQAWHd7mOC5yo9JlRPJhkxQ": "tSBtQAWHd7mOC5yo9JlRPJhkxQ.png",

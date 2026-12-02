@@ -38,18 +38,21 @@ export default function CtaSection() {
               </div>
               <Button href="/contact" label="Enroll Your Child" />
             </Appear>
+
+            {/* The export anchors all three to the inner block, not the card:
+                the girl's left: -142px is measured from there. */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className={styles.kid} src={img("PzxjtzFXPwAoVTJi8QORcFDRw.png")} alt="" />
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className={styles.corner} src={img("rTmLCEcl14z55LSISRGyNm8aoIg.png")} alt="" />
+            <Drift
+              className={styles.sparkle}
+              src={img("0mOuRBxsXQ3DUi47WJAsPsvML4.png")}
+              to={{ y: 15, scale: 0.8 }}
+              duration={5}
+            />
           </div>
 
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className={styles.kid} src={img("PzxjtzFXPwAoVTJi8QORcFDRw.png")} alt="" />
-<Drift
-            className={styles.sparkle}
-            src={img("0mOuRBxsXQ3DUi47WJAsPsvML4.png")}
-            to={{ y: 15, scale: 0.8 }}
-            duration={5}
-          />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className={styles.corner} src={img("rTmLCEcl14z55LSISRGyNm8aoIg.png")} alt="" />
         </div>
       </Appear>
     </section>
