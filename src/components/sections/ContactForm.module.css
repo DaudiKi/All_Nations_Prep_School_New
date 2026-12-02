@@ -37,7 +37,7 @@
   align-items: center;
   justify-content: center;
   width: 100%;
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   opacity: 0.8;
 }
 
@@ -55,9 +55,9 @@
   min-width: 0;
   padding: 10px 12px;
   border: 0;
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   background: transparent;
-  font-family: var(--font-nunito), "Nunito", sans-serif;
+  font-family: var(--font-rounded);
   font-weight: 400;
   font-size: 16px;
   letter-spacing: -0.03em;
@@ -102,9 +102,9 @@
   width: 16px;
   height: 16px;
   margin: 0;
-  border-radius: 4px;
-  border: 1px solid var(--c-grey);
-  accent-color: var(--c-coral);
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--line-strong);
+  accent-color: var(--inky-blue);
 }
 
 .submit {
@@ -120,9 +120,10 @@
 }
 
 .status {
-  font-family: var(--font-nunito), "Nunito", sans-serif;
+  font-family: var(--font-rounded);
   font-size: 16px;
-  color: var(--c-green);
+  font-weight: 700;
+  color: var(--ink);
   opacity: 0;
   transition: opacity 0.4s var(--ease-framer);
 }

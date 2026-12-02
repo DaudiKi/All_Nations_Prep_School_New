@@ -9,7 +9,7 @@
 
 .item {
   width: 100%;
-  border-radius: 16px;
+  border-radius: var(--radius-md);
   overflow: hidden;
   transition: background-color 0.5s var(--ease-framer);
 }

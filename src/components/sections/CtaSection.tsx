@@ -28,15 +28,15 @@ export default function CtaSection() {
                   button is 40px away. */}
               <div className={styles.copy}>
                 <div className={styles.titleBlock}>
-                  <p className={`t-body-lg ${styles.label}`}>Let’s Connect</p>
-                  <SplitText as="h2" className={`t-h2 ta-start ${styles.title}`} text="Give Your Child a Bright Beginning" />
+                  <p className={`t-body-lg ${styles.label}`}>Come and see us</p>
+                  <SplitText as="h2" className={`t-h2 ta-start ${styles.title}`} text="Bring your child to All Nations" />
                 </div>
                 <p className={`t-small ${styles.lede}`}>
-                  Looking to give your child a joyful and nurturing start? Bloomy is now enrolling for
-                  the upcoming academic session!
+                  Write to us, call us, or visit the school at Kasangati – Namugongo Road in Kira
+                  Town. We would be glad to show you round and answer your questions.
                 </p>
               </div>
-              <Button href="/contact" label="Enroll Your Child" />
+              <Button href="/contact" label="Talk to us" variant="white" />
             </Appear>
 
             {/* The export anchors all three to the inner block, not the card:

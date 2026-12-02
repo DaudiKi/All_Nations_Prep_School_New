@@ -28,7 +28,7 @@
   gap: 64px;
   width: 100%;
   padding: 30px;
-  border-radius: 16px;
+  border-radius: var(--radius-xl);
   overflow: hidden;
   transition: transform 0.5s var(--ease-framer);
 }
@@ -51,7 +51,7 @@
 }
 
 .featured:hover .featuredTitle {
-  color: var(--c-coral);
+  color: var(--accent-text);
 }
 
 .meta {
@@ -69,7 +69,7 @@
   flex: 1 1 0;
   width: 1px;
   aspect-ratio: 1.36032;
-  border-radius: 12px;
+  border-radius: var(--radius-md);
   overflow: hidden;
 }
 

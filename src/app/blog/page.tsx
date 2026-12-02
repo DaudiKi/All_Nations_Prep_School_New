@@ -10,9 +10,9 @@ import { img } from "@/data/site";
 import styles from "./blog.module.css";
 
 export const metadata: Metadata = {
-  title: "Bloomy Blog",
+  title: "News & circulars",
   description:
-    "Insights, tips, and practical ideas to support your child’s early learning journey.",
+    "Circulars, term dates, events and letters home from All Nations Prep School.",
 };
 
 export default function BlogPage() {
@@ -21,8 +21,8 @@ export default function BlogPage() {
   return (
     <>
       <PageHero
-        title="Bloomy Blog"
-        subtitle="Insights, tips, and practical ideas to support your child’s early learning journey, helping them grow with confidence, curiosity, and a strong foundation for future success."
+        title="News & Circulars"
+        subtitle="Circulars, term dates, events and letters home. The notices below are placeholders — each will carry the school's own text once the office publishes it."
         badge={img("xarCGu0Sc24tclIratOx58Dw.svg")}
         width={{ desktop: 719, tablet: 559, phone: 429 }}
         badgeDrift={{ x: 50, y: 10, duration: 5, mode: "mirror" }}

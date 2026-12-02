@@ -1,10 +1,25 @@
+/* The Inky Blue band that closes every page — white and Inky Blue are the
+   brand's two best grounds. */
 .footer {
   position: relative;
   display: flex;
   justify-content: center;
   width: 100%;
   padding: 120px 30px;
-  background-color: var(--c-cream);
+  background-color: var(--inky-blue);
+  color: var(--white);
+}
+
+/* The type presets carry their own colour; on this ground they go light. */
+.footer :global(.t-small),
+.footer :global(.t-label) {
+  color: var(--white);
+}
+
+.footer .contact :global(.t-small),
+.footer .menuLink,
+.footer .bottomRow :global(.t-small) {
+  color: var(--inky-blue-20);
 }
 
 .container {
@@ -63,7 +78,7 @@
   flex: none;
   width: 16px;
   height: 16px;
-  color: var(--c-coral);
+  color: var(--yellow-banana);
 }
 
 .contact a {
@@ -71,7 +86,7 @@
 }
 
 .contact a:hover {
-  color: var(--c-coral);
+  color: var(--yellow-banana);
 }
 
 .menus {
@@ -100,7 +115,7 @@
 }
 
 .menuLink:hover {
-  color: var(--c-coral);
+  color: var(--yellow-banana);
 }
 
 .bottom {
@@ -116,12 +131,12 @@
   height: 2px;
   background-image: repeating-linear-gradient(
     to right,
-    var(--c-grey) 0,
-    var(--c-grey) 5px,
+    var(--inky-blue-40) 0,
+    var(--inky-blue-40) 5px,
     transparent 5px,
     transparent 9px
   );
-  opacity: 0.35;
+  opacity: 0.6;
 }
 
 .bottomRow {
@@ -138,23 +153,30 @@
   gap: 16px;
 }
 
-.socials a {
+.socials a,
+.socials span {
   display: flex;
   align-items: center;
   justify-content: center;
   width: 32px;
   height: 32px;
-  border-radius: 999px;
-  background: var(--c-white);
-  color: var(--c-grey);
+  border-radius: var(--radius-pill);
+  background: var(--white);
+  color: var(--inky-blue);
   transition: background-color 0.4s var(--ease-framer), color 0.4s var(--ease-framer),
     transform 0.4s var(--ease-framer);
 }
 
 .socials a:hover {
-  background: var(--c-coral);
-  color: var(--c-white);
+  background: var(--yellow-banana);
+  color: var(--inky-blue);
   transform: translateY(-2px);
+}
+
+/* No social accounts have been supplied yet — these are marked placeholders. */
+.socials span[aria-disabled="true"] {
+  cursor: default;
+  opacity: 0.45;
 }
 
 /* The green strip pinned to the very bottom of the page. */
@@ -164,7 +186,7 @@
   right: 0;
   bottom: 0;
   height: 12px;
-  background: var(--c-green);
+  background: var(--yellow-banana);
 }
 
 @media (max-width: 1199.98px) {
@@ -212,8 +234,15 @@
 }
 
 /* The pinwheel in the wordmark turns slowly, as in the design. */
+/* The badge is 131 x 155, so it keeps its own proportion. */
 .logoMark {
   flex: none;
-  width: 45px;
-  height: 45px;
+  width: 42px;
+  height: auto;
+}
+
+/* The wordmark lock-up, sized to sit beside the badge. */
+.logo > :global(img):last-child {
+  width: 150px;
+  height: auto;
 }

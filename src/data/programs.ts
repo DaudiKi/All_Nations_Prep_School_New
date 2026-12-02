@@ -1,10 +1,19 @@
 import { img } from "./site";
 
+/* --------------------------------------------------------------------------
+   The school's three sections: Daycare · Kindergarten · Primary.
+
+   PLACEHOLDER COPY — the descriptions and the "ages" line below are drafts for
+   the school to approve. Age ranges per section are not in the brand package
+   (see Website.md §5), so the cards show "Ages to confirm" until the school
+   supplies them.
+   -------------------------------------------------------------------------- */
+
 export type Program = {
   slug: string;
   title: string;
-  ageFrom: number;
-  ageTo: number;
+  /** Free text so it can read "Ages to confirm" until the school tells us. */
+  ages: string;
   excerpt: string;
   image: string;
   /** Card background colour style. */
@@ -15,124 +24,88 @@ export type Program = {
 
 export const programs: Program[] = [
   {
-    slug: "playgroup",
-    title: "Playgroup",
-    ageFrom: 2,
-    ageTo: 3,
+    slug: "daycare",
+    title: "Daycare",
+    ages: "Ages to confirm",
     excerpt:
-      "A gentle introduction to structured learning through sensory play, music, storytelling, and social interaction.",
+      "A safe, warm and carefully watched start to the day, where our youngest children are cared for, played with and settled into school life.",
     image: img("oMW8x2Vgc3BmCK3Eb2Cr86CZVk.png"),
-    bg: "var(--c-lilac)",
-    accent: "var(--c-purple)",
+    bg: "var(--yellow-banana-20)",
+    accent: "var(--yellow-banana)",
   },
   {
-    slug: "nursery",
-    title: "Nursery",
-    ageFrom: 3,
-    ageTo: 4,
+    slug: "kindergarten",
+    title: "Kindergarten",
+    ages: "Ages to confirm",
     excerpt:
-      "Building early literacy, numeracy, and communication skills through interactive activities and guided play.",
+      "Early learning through play, song and story. We watch each child's classroom progress, social interaction, care of the environment, and health and hygiene.",
     image: img("tmObnur9PDV6s8oDxeisNtwuVI.png"),
-    bg: "var(--c-mint)",
-    accent: "var(--c-green)",
+    bg: "var(--blue-sky-20)",
+    accent: "var(--blue-sky)",
   },
   {
-    slug: "kg-1",
-    title: "KG-1",
-    ageFrom: 4,
-    ageTo: 5,
+    slug: "primary",
+    title: "Primary",
+    ages: "P.1 – P.7",
     excerpt:
-      "Developing foundational academic skills, creativity, and teamwork in a fun and supportive environment.",
+      "From P.1 to P.7, children build strong foundations in English, Mathematics, Literacy and Religious Education, in a God-fearing and encouraging environment.",
     image: img("o4kV0rjz8VUatJ3y2WKpE0oIQc.png"),
-    bg: "var(--c-sand)",
-    accent: "var(--c-amber)",
-  },
-  {
-    slug: "kg-2",
-    title: "KG-2",
-    ageFrom: 5,
-    ageTo: 6,
-    excerpt:
-      "Preparing children for primary school through structured learning, creativity, and confidence-building activities.",
-    image: img("h6mmvtSlJFwqYKRtfyLf1mn24.png"),
-    bg: "var(--c-lilac)",
-    accent: "var(--c-purple)",
-  },
-  {
-    slug: "creative-arts",
-    title: "Creative Arts",
-    ageFrom: 4,
-    ageTo: 5,
-    excerpt:
-      "A creative program focused on art, music, storytelling, and self-expression to inspire imagination and confidence.",
-    image: img("SxXeSWAQZZK1wRlyzuHtRFBg3mE.png"),
-    bg: "var(--c-sand)",
-    accent: "var(--c-amber)",
-  },
-  {
-    slug: "little-explorers",
-    title: "Little Explorers",
-    ageFrom: 3,
-    ageTo: 5,
-    excerpt:
-      "Hands-on discovery activities that encourage curiosity, creativity, and problem-solving through playful exploration.",
-    image: img("CvDzuxWtH6tnYbXnnGRctJK3h4.png"),
-    bg: "var(--c-mint)",
-    accent: "var(--c-green)",
+    bg: "var(--inky-blue-20)",
+    accent: "var(--inky-blue)",
   },
 ];
 
 export const getProgram = (slug: string) => programs.find((p) => p.slug === slug);
 
-/** Copy shared by every programme detail page. */
+/** Copy shared by every section page. DRAFT — for the school to approve. */
 export const programDetail = {
   heroLogo: img("DWEcQoU7ZlWatrV5Xz5SpuLe43Y.svg"),
   intro: {
-    heading: "Gentle Beginnings for Curious Little Minds",
+    heading: "A Safe, Rich and God-Fearing Place to Grow",
     paragraphs: [
-      "Our Playgroup program is thoughtfully designed for children aged 2 to 3 years, creating a safe and joyful environment where little learners can explore, play, and grow with confidence.",
-      "Through sensory activities, music, storytelling, and guided interaction, children begin developing essential communication, creativity, and social skills in a warm and nurturing space.",
+      "All Nations Prep School exists to provide holistic education to children of diverse backgrounds in a safe, rich and God-fearing environment. Every section of the school is built around that one promise.",
+      "Children are known by name, cared for by teachers who pray with them, and given room to explore, ask and try. We teach the whole child — mind, body, character and faith.",
     ],
   },
   approach: {
-    heading: "Learning Approach",
-    body: "We believe young children learn best through playful experiences and meaningful exploration. Our educators provide gentle guidance, encouraging every child to express themselves freely while building confidence and curiosity.",
+    heading: "How We Teach",
+    body: "We take children as they come and teach them as they learn. Lessons move between listening, doing and playing, so that every child finds a way in — and our teachers stay close enough to notice when one needs more time.",
     bullets: [
-      "Play-based learning",
-      "Learning through play",
-      "Sensory exploration",
-      "Creative activities",
-      "Gentle daily routines",
+      "Learning through play and discovery",
+      "Small steps, clearly explained",
+      "Christian character woven through the day",
+      "Teamwork in every classroom",
+      "Steady, kind daily routines",
     ],
   },
   educators: {
-    heading: "Caring Educators",
+    heading: "Our Teachers",
     paragraphs: [
-      "Our experienced teachers create a loving and supportive atmosphere where children feel comfortable, valued, and encouraged every day.",
-      "Through personalized attention and interactive learning experiences, we help children build strong emotional, social, and developmental foundations during their early years.",
+      "Our teachers are the heart of the school. They greet each child by name, keep the classroom calm and ordered, and make it safe to get something wrong on the way to getting it right.",
+      "We hold ourselves accountable for every child's progress, and we tell parents honestly how their child is doing — at reporting time and whenever you ask.",
     ],
   },
   steps: {
-    heading: "Joyful First Learning Steps",
+    heading: "Holistic Education, Every Day",
     paragraphs: [
-      "The Playgroup program at Bloomy is designed to nurture creativity, confidence, and joyful learning from the very beginning.",
-      "Children participate in engaging activities that encourage imagination, communication, and early problem-solving skills in a safe and caring environment.",
+      "A day here is more than lessons. Children sing, pray, play outside, tidy up after themselves and learn how to be good to one another.",
+      "We draw children from many backgrounds and treat that as a gift: the classroom is where they learn that difference is normal and welcome.",
     ],
     bullets: [
-      "Creative play sessions",
-      "Storytelling & music",
-      "Group learning activities",
-      "Indoor & outdoor fun",
+      "Worship and Christian character",
+      "Reading, writing and numbers",
+      "Play, music and movement",
+      "Health, hygiene and care of the environment",
     ],
     closing:
-      "Every moment at Bloomy is thoughtfully designed to help little minds grow, explore, and shine with confidence, creativity, curiosity, and joyful learning experiences.",
+      "Train up a child in the way to go — our motto, and the measure we hold every day against.",
   },
   sideImages: [img("Yssvp3Qz4jLUicHbpAyPPWK6HiQ.png"), img("SvKZYU9yCLrZCjmce92oTEFhM.png")],
   factsBackground: img("W8hVfmKKhduFSeAGFhdKsEMhBo.png"),
   facts: {
-    startDate: { label: "Start Date", value: "Flexible Enrollment" },
-    ages: { label: "Students Ages" },
-    duration: { label: "Program Duration", value: "Half Day Program" },
-    style: { label: "Learning Style", value: "Play-Based & Interactive" },
+    startDate: { label: "Term Dates", value: "To be confirmed" },
+    ages: { label: "Ages" },
+    duration: { label: "School Day", value: "To be confirmed" },
+    style: { label: "Learning Style", value: "Holistic & Play-Based" },
   },
 };

@@ -1,48 +1,47 @@
 import type { Metadata } from "next";
-import { Nunito, Solway } from "next/font/google";
+import { Nunito } from "next/font/google";
 import Footer from "@/components/chrome/Footer";
 import Header from "@/components/chrome/Header";
 import PageTransition from "@/components/chrome/PageTransition";
 import "@/styles/globals.css";
 
+/* Arial Rounded MT is the school's typeface and is self-hosted in globals.css.
+   Nunito is the documented fallback in the brand package's rounded stack. */
 const nunito = Nunito({
   subsets: ["latin"],
-  weight: ["400", "500", "700", "900"],
+  weight: ["400", "700", "800"],
   style: ["normal", "italic"],
   display: "swap",
   variable: "--font-nunito",
 });
 
-const solway = Solway({
-  subsets: ["latin"],
-  weight: ["700", "800"],
-  display: "swap",
-  variable: "--font-solway",
-});
-
 export const metadata: Metadata = {
-  metadataBase: new URL("https://bloomy.example.com"),
+  metadataBase: new URL("https://allnationsprep.example.com"),
   title: {
-    default: "Bloomy – Kindergarten & Preschool",
-    template: "%s – Bloomy",
+    default: "All Nations Prep School — Daycare, Kindergarten & Primary in Kira, Kampala",
+    template: "%s — All Nations Prep School",
   },
   description:
-    "Bloomy is a warm and nurturing kindergarten dedicated to helping children grow academically, socially, and emotionally.",
+    "To be the school that provides holistic education to children of diverse backgrounds. Daycare, Kindergarten and Primary in Kira Town, Kampala.",
   openGraph: {
     type: "website",
-    title: "Bloomy – Kindergarten & Preschool",
+    title: "All Nations Prep School — Daycare, Kindergarten & Primary in Kira, Kampala",
     description:
-      "Bloomy is a warm and nurturing kindergarten dedicated to helping children grow academically, socially, and emotionally.",
-    images: ["https://framerusercontent.com/images/cqSWan9WnK7mc5zK9dIMBRM.png"],
+      "To be the school that provides holistic education to children of diverse backgrounds. Daycare, Kindergarten and Primary in Kira Town, Kampala.",
+    images: ["/brand/primary-logo-inky-banana.svg"],
   },
   icons: {
-    icon: "https://framerusercontent.com/images/NIt6BYclxnJLwr2RFcpB3GykZ0.svg",
+    icon: "/brand/logo-mark-inky-banana.svg",
   },
+};
+
+export const viewport = {
+  themeColor: "#023266",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${nunito.variable} ${solway.variable}`}>
+    <html lang="en" className={nunito.variable}>
       <body>
         <Header />
         <main id="main">

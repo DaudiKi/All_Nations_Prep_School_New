@@ -109,65 +109,95 @@ export const img = (file: string) => {
 };
 
 export const site = {
-  name: "Bloomy",
-  tagline: "Where little minds bloom and grow in a safe, joyful, and nurturing environment.",
-  announcement: "📚 Admissions Now Open – Limited Seats Available!",
-  phone: "+1 (555) 247-8391",
-  email: "hello@bloomyedu.com",
-  address: "123 Sunshine Street, New York, NY",
+  name: "All Nations Prep School",
+  shortName: "All Nations",
+
+  /* Quoted exactly from the brand book — do not paraphrase. */
+  motto: "Train up a child in the way to go",
+  vision:
+    "We exist to provide holistic education to children of diverse backgrounds in a safe, rich and God-fearing environment.",
+  mission:
+    "To be the school that provides holistic education to children of diverse backgrounds.",
+  values: [
+    "Christian character",
+    "Innovativeness",
+    "Accountability",
+    "Teamwork",
+    "Excellence",
+  ],
+  sections: ["Daycare", "Kindergarten", "Primary"],
+
+  tagline:
+    "We exist to provide holistic education to children of diverse backgrounds in a safe, rich and God-fearing environment.",
+  announcement: "Train up a child in the way to go",
+
+  /* Contact block as printed on the school stationery. */
+  phone: "+256 782 249 975",
+  phones: ["+256 782 249 975", "+256 757 787 880", "+256 772 470 667"],
+  email: "allnationsprep@gmail.com",
+  address: "Kasangati – Namugongo Road, Kira Town, Kampala, Uganda",
   mapUrl:
-    "https://www.google.com/maps/search/123+Sunshine+Street,+New+York,+NY/@40.7957336,-74.11513,12z",
-  copyright: "© 2026 Bloomy Kindergarten. All Rights Reserved.",
-  logoMark: img("spzCXEzQBQECFcSHhRdDfhzaFY.svg"),
-  logoWord: img("5wW5dGHvVnG9DrWJs9Ex7p0FsQ.svg"),
-  logoMarkLight: img("6fwXWOGRpkOziZLVEDqVWeagf1c.svg"),
-  logoWordLight: img("5xiclRFD2LSkkWhyHqyVdVbw8.svg"),
+    "https://www.google.com/maps/search/Kasangati+Namugongo+Road,+Kira+Town,+Kampala,+Uganda",
+  copyright: "© 2026 All Nations Prep School. All Rights Reserved.",
+
+  logoMark: "/brand/logo-mark-inky-banana.svg",
+  logoWord: "/brand/school-name-inky.svg",
+  logoMarkLight: "/brand/logo-mark-white-banana.svg",
+  logoWordLight: "/brand/school-name-white.svg",
 };
+
+/** The logo story, for the About page. Quoted from the brand book. */
+export const logoStory = [
+  "The A and N interlock as a puzzle — solutions, innovation and creative thinking.",
+  "Two differently shaped children share hands — diversity and teamwork.",
+  "The raised hands are worship to God.",
+  "The smile is welcome, care and safety.",
+  "The rounded type is soft and nurturing.",
+];
 
 export const nav = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
-  { label: "Programs", href: "/programs" },
+  { label: "Sections", href: "/programs" },
   { label: "Gallery", href: "/gallery" },
   { label: "Contact", href: "/contact" },
 ];
 
 export const footerMenus = [
   {
-    title: "Info",
+    title: "School",
     links: [
-      { label: "About Us", href: "/about" },
-      { label: "Programs", href: "/programs" },
+      { label: "About us", href: "/about" },
+      { label: "Our sections", href: "/programs" },
       { label: "Gallery", href: "/gallery" },
-      { label: "Blog", href: "/blog" },
+      { label: "News & circulars", href: "/blog" },
     ],
   },
   {
-    title: "Resources",
+    title: "Sections",
     links: [
-      {
-        label: "Blog Details",
-        href: "/blog/creative-ways-to-inspire-young-minds-through-play-and-discovery",
-      },
-      { label: "Program Details", href: "/programs/playgroup" },
-      { label: "Contact Us", href: "/contact" },
-      { label: "404", href: "/404" },
+      { label: "Daycare", href: "/programs/daycare" },
+      { label: "Kindergarten", href: "/programs/kindergarten" },
+      { label: "Primary", href: "/programs/primary" },
+      { label: "Contact us", href: "/contact" },
     ],
   },
   {
-    title: "Company",
+    title: "More",
     links: [
-      { label: "Teacher", href: "/teacher" },
+      { label: "Our staff", href: "/teacher" },
       { label: "Privacy policy", href: "/legal/privacy-policy" },
     ],
   },
 ];
 
+/* The school has not supplied social-media accounts yet. These stay as
+   clearly marked placeholders until it does — see Website.md §5. */
 export const socials = [
-  { label: "Facebook", href: "https://www.facebook.com/alevweb/", icon: "facebook" as const },
-  { label: "LinkedIn", href: "https://www.linkedin.com/", icon: "linkedin" as const },
-  { label: "Instagram", href: "https://www.instagram.com/alevweb1/", icon: "instagram" as const },
-  { label: "Telegram", href: "https://web.telegram.org/k/", icon: "telegram" as const },
+  { label: "Facebook", href: "#", icon: "facebook" as const, placeholder: true },
+  { label: "LinkedIn", href: "#", icon: "linkedin" as const, placeholder: true },
+  { label: "Instagram", href: "#", icon: "instagram" as const, placeholder: true },
+  { label: "Telegram", href: "#", icon: "telegram" as const, placeholder: true },
 ];
 
 /** The scrolling wave strips that separate the sections. */

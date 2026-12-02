@@ -6,22 +6,28 @@
   gap: 8px;
   flex: none;
   width: min-content;
-  padding: 12px 20px;
-  border-radius: 16px;
+  padding: 12px 24px;
+  border-radius: var(--radius-pill);
   white-space: pre;
   text-decoration: none;
-  font-family: var(--font-nunito), "Nunito", sans-serif;
+  font-family: var(--font-rounded);
   font-weight: 700;
   font-size: 16px;
-  letter-spacing: -0.3px;
-  line-height: 170%;
+  letter-spacing: 0.01em;
+  line-height: 1.5;
   cursor: pointer;
-  transition: background-color 0.4s var(--ease-framer), border-color 0.4s var(--ease-framer),
-    transform 0.4s var(--ease-framer);
+  transition: background-color 240ms var(--ease-brand), border-color 240ms var(--ease-brand),
+    color 240ms var(--ease-brand), transform 160ms var(--ease-brand),
+    box-shadow 160ms var(--ease-brand);
 }
 
 .button:hover {
   transform: translateY(-2px);
+}
+
+/* The brand button presses down on click: the solid shadow shrinks to 1px. */
+.button:active {
+  transform: translateY(2px);
 }
 
 /* The real label keeps the button's intrinsic size but is never painted. */
@@ -44,22 +50,51 @@
   display: inline-flex;
 }
 
+/* `brand` — Yellow Banana with an Inky Blue border and a solid pop shadow.
+   The one main action per view. */
 .solid {
-  background-color: var(--c-coral);
-  color: var(--c-white);
-  border: 0;
+  background-color: var(--yellow-banana);
+  color: var(--inky-blue);
+  border: 2px solid var(--inky-blue);
+  box-shadow: var(--shadow-pop);
 }
 
 .solid:hover {
-  background-color: #e94a34;
+  background-color: var(--yellow-banana-80);
+  box-shadow: 0 6px 0 0 var(--inky-blue), var(--shadow-md);
 }
 
+.solid:active {
+  box-shadow: 0 1px 0 0 var(--inky-blue);
+}
+
+/* `outline` — 2px ink border that fills on hover. Tertiary actions. */
 .outline {
   background-color: transparent;
-  color: var(--c-black);
-  border: 1px solid var(--c-border);
+  color: var(--ink);
+  border: 2px solid var(--ink);
 }
 
 .outline:hover {
-  border-color: var(--c-black);
+  background-color: var(--ink);
+  color: var(--surface);
+}
+
+/* `white` — the pill for Yellow Banana and Inky Blue panels, where the brand
+   button's own yellow would disappear. */
+.white {
+  background-color: var(--white);
+  color: var(--inky-blue);
+  border: 2px solid var(--inky-blue);
+  box-shadow: var(--shadow-pop);
+}
+
+.white:hover {
+  background-color: var(--inky-blue);
+  color: var(--white);
+  box-shadow: 0 6px 0 0 var(--inky-blue), var(--shadow-md);
+}
+
+.white:active {
+  box-shadow: 0 1px 0 0 var(--inky-blue);
 }

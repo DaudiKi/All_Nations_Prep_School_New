@@ -7,7 +7,7 @@
   gap: 24px;
   width: 100%;
   padding: 30px;
-  border-radius: 16px;
+  border-radius: var(--radius-tile);
   overflow: hidden;
   transition: transform 0.5s var(--ease-framer);
 }
@@ -20,7 +20,7 @@
   position: relative;
   width: 100%;
   aspect-ratio: 1.36032;
-  border-radius: 12px;
+  border-radius: var(--radius-md);
   overflow: hidden;
 }
 
@@ -48,7 +48,7 @@
 }
 
 .card:hover .title {
-  color: var(--c-coral);
+  color: var(--accent-text);
 }
 
 .meta {

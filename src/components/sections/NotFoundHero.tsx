@@ -24,10 +24,10 @@ export default function NotFoundHero() {
             <div className={styles.text}>
               <h1 className="t-h3">Page Not Found</h1>
               <p className="t-body">
-                Don&apos;t worry! The page may have been moved, deleted, or the link may be
-                incorrect.
+                This page may have been moved or removed, or the link may be wrong. Head back to
+                the home page, or ring the school on +256 782 249 975.
               </p>
-              <Button href="/" label="Back to Home" />
+              <Button href="/" label="Back to home" />
             </div>
           </div>
         </Appear>

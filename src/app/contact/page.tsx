@@ -11,21 +11,21 @@ import { img, site } from "@/data/site";
 import styles from "./contact.module.css";
 
 export const metadata: Metadata = {
-  title: "Contact Bloomy",
+  title: "Contact us",
   description:
-    "We’d love to hear from you and help you start your child’s joyful learning journey with Bloomy.",
+    "Kasangati – Namugongo Road, Kira Town, Kampala. Write to us, call us, or come and see the school.",
 };
 
 const helpCards = [
   {
-    title: "Admissions Support",
-    body: "Need help choosing the right program? Our team is happy to guide you through admissions.",
+    title: "Visit the school",
+    body: "Kasangati – Namugongo Road, Kira Town, Kampala, Uganda. Come and see the classrooms and meet the staff.",
     image: img("3sNZEXpw37aMPQpGsC5MY6GDplU.png"),
     ratio: 1019 / 827,
   },
   {
-    title: "Get In Touch",
-    body: "Have questions about programs, schedules, or facilities? Reach out anytime for expert guidance.",
+    title: "Call or write",
+    body: "+256 782 249 975 · +256 757 787 880 · +256 772 470 667 · allnationsprep@gmail.com",
     image: img("4LBkfXTwLTZlJJkiPKZ6sG6LS4.png"),
     ratio: 1033 / 827,
   },
@@ -35,8 +35,8 @@ export default function ContactPage() {
   return (
     <>
       <PageHero
-        title="Contact Bloomy"
-        subtitle="We’d love to hear from you and help you start your child’s joyful learning journey with Bloomy."
+        title="Contact Us"
+        subtitle="Write to us, call us, or come and see the school in Kira Town."
         badge={img("xarCGu0Sc24tclIratOx58Dw.svg")}
         width={{ desktop: "none" }}
         subtitleWidth={415}
@@ -48,10 +48,10 @@ export default function ContactPage() {
         <div className={styles.panel}>
           <div className={styles.panelInner}>
             <Appear className={styles.formHead} y={30} amount={0}>
-              <p className="t-label" style={{ color: "var(--c-black)" }}>
-                Contact Bloomy
+              <p className="t-label" style={{ color: "var(--ink)" }}>
+                All Nations Prep School
               </p>
-              <SplitText as="h2" className="t-h2" text="Send Us a Message" />
+              <SplitText as="h2" className="t-h2" text="Send us a message" />
             </Appear>
 
             <Appear className={styles.formCard} y={30} amount={0}>
@@ -91,14 +91,14 @@ export default function ContactPage() {
                 <SplitText
                   as="h2"
                   className={`t-h2 ta-start ${styles.helpTitle}`}
-                  text="Here To Help!"
+                  text="We are glad to hear from you"
                 />
                 <p className={`t-body ta-start ${styles.helpLede}`}>
-                  Have questions about admissions, programs, or enrollment? Our friendly team is
-                  always ready to assist you.
+                  Questions about Daycare, Kindergarten or Primary? Ring the school or write to us,
+                  and we will answer you plainly.
                 </p>
               </div>
-              <Button href={`tel:${site.phone}`} label="Call Us Now" />
+              <Button href={`tel:${site.phone}`} label="Call us" />
             </Appear>
           </div>
 
@@ -132,8 +132,8 @@ export default function ContactPage() {
         </div>
         <iframe
           className={styles.mapFrame}
-          title="Map showing the Bloomy campus"
-          src="https://maps.google.com/maps?q=123%20Sunshine%20Street%2C%20New%20York%2C%20NY&z=15&output=embed"
+          title="Map showing All Nations Prep School"
+          src="https://maps.google.com/maps?q=Kasangati%20Namugongo%20Road%2C%20Kira%20Town%2C%20Kampala%2C%20Uganda&z=14&output=embed"
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
         />

@@ -26,7 +26,7 @@
 }
 
 .body {
-  font-family: var(--font-nunito), "Nunito", sans-serif;
+  font-family: var(--font-rounded);
   font-weight: 400;
   font-size: 16px;
   letter-spacing: -0.3px;
@@ -46,8 +46,11 @@
 }
 
 .link {
-  color: var(--c-coral);
+  color: var(--ink);
   text-decoration: underline;
+  text-decoration-color: var(--yellow-banana);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 3px;
 }
 
 @media (max-width: 1199.98px) {

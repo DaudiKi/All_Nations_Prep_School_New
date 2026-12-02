@@ -26,7 +26,7 @@ export default function ProgramCard({
 
       <div className={styles.media}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={program.image} alt={`${program.title} programme at Bloomy`} />
+        <img src={program.image} alt={`${program.title} at All Nations Prep School`} />
       </div>
 
       <div className={`${styles.rule} ${styles.ruleV}`}>
@@ -45,16 +45,13 @@ export default function ProgramCard({
           <div className={styles.titleRow}>
             <h4 className={`t-h4 ${styles.title}`}>{program.title}</h4>
             <div className={styles.age}>
-              <p className="t-small">Age</p>
-              <p className="t-small">{program.ageFrom}</p>
-              <p className="t-small">–</p>
-              <p className="t-small">{program.ageTo}</p>
+              <p className="t-small">{program.ages}</p>
             </div>
           </div>
           <p className="t-small">{program.excerpt}</p>
         </div>
 
-        <Button href={`/programs/${program.slug}`} label="Discover More" variant="outline" />
+        <Button href={`/programs/${program.slug}`} label="Find out more" variant="outline" />
       </div>
     </article>
   );

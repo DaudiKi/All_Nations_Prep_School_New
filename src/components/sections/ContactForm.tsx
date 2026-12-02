@@ -31,7 +31,7 @@ const Field = ({
     <span className="t-small-med">{label}</span>
     <span className={`${styles.inputWrap} ${textarea ? styles.areaWrap : ""}`}>
       <DashedBorderOverlay
-        borderColor="var(--c-shadow)"
+        borderColor="var(--line-strong)"
         borderRadius={8}
         borderWidth={1}
         dashLength={3}
@@ -64,31 +64,31 @@ export default function ContactForm() {
   return (
     <form className={styles.form} onSubmit={onSubmit}>
       <div className={styles.row}>
-        <Field label="Parent Name" name="name" placeholder="Joven Jon" />
-        <Field label="Phone Number" name="phone" type="tel" placeholder="+1571 511 1659 1651" />
+        <Field label="Your name" name="name" placeholder="Parent or guardian" />
+        <Field label="Phone number" name="phone" type="tel" placeholder="+256 700 000 000" />
       </div>
       <div className={styles.row}>
-        <Field label="Email Address" name="email" type="email" placeholder="nfd@gmail.com" />
-        <Field label="Child's Name" name="child" placeholder="Jack Jon" />
+        <Field label="Email address" name="email" type="email" placeholder="you@example.com" />
+        <Field label="Child’s name" name="child" placeholder="Your child’s name" />
       </div>
       <div className={styles.row}>
-        <Field label="Child's Age" name="age" type="number" placeholder="05" />
-        <Field label="Program Interest" name="program" placeholder="KG-1" />
+        <Field label="Child’s age" name="age" type="number" placeholder="4" />
+        <Field label="Section" name="section" placeholder="Daycare, Kindergarten or Primary" />
       </div>
       <Field label="Message" name="message" placeholder="Type your message here..." required={false} textarea />
 
       <div className={styles.actions}>
         <label className={styles.checkbox}>
           <input type="checkbox" name="terms" required />
-          <span className="t-small-med">I agree to&nbsp;Terms &amp; Conditions</span>
+          <span className="t-small-med">I agree to the&nbsp;privacy policy</span>
         </label>
         <div className={styles.submit}>
-          <Button label="Send Message" type="submit" />
+          <Button label="Send message" type="submit" />
         </div>
       </div>
 
       <p className={styles.status} role="status" data-visible={sent}>
-        {sent ? "Thanks — we’ve received your message and will be in touch shortly." : ""}
+        {sent ? "✓ Thank you — we have your message and will reply shortly." : ""}
       </p>
     </form>
   );

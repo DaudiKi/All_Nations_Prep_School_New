@@ -9,17 +9,17 @@ import { img } from "@/data/site";
 import styles from "./teacher.module.css";
 
 export const metadata: Metadata = {
-  title: "Meet Our Caring Teachers",
+  title: "Our staff",
   description:
-    "Passionate educators dedicated to nurturing confidence, creativity, and a lifelong love for learning in every child.",
+    "The staff who teach and care for the children of All Nations Prep School.",
 };
 
 export default function TeacherPage() {
   return (
     <>
       <PageHero
-        title="Meet Our Caring Teachers"
-        subtitle="Passionate educators dedicated to nurturing confidence, creativity, and a lifelong love for learning in every child."
+        title="Our Staff"
+        subtitle="The staff who teach and care for our children. Names and roles will be added once the school supplies them."
         badge={img("nuP9Dc0UBcZJnkendwqsool2s.svg")}
         width={{ desktop: 595, tablet: 595, phone: "none" }}
         badgePlacement={{ left: "9%", top: "87%", width: 80 }}

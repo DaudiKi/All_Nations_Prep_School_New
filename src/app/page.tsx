@@ -32,7 +32,7 @@ export default function HomePage() {
       {/* ---- Programmes: the stacked cards ---- */}
       <section className={styles.service} aria-label="Services">
         <div className={styles.serviceInner}>
-          <SplitText as="h2" className="t-h2" text="Programs Designed for Growing Minds" />
+          <SplitText as="h2" className="t-h2" text="Daycare, Kindergarten & Primary" />
           <StackedPrograms items={programs.slice(0, 3)} topStart={180} step={85} />
 
           <span className={styles.serviceDecoLeft}>
@@ -58,7 +58,7 @@ export default function HomePage() {
       {/* ---- Activities ---- */}
       <section className={styles.activity} aria-label="Activities">
         <div className={styles.activityInner}>
-          <SplitText as="h2" className="t-h2" text="Our Activities" />
+          <SplitText as="h2" className="t-h2" text="What fills a day" />
           <div className={styles.activityGrid}>
             {activities.map((activity, i) => (
               <Appear key={activity.title} y={-30} delay={(i % 2) * 0.2} amount={0.5}>
@@ -80,11 +80,11 @@ export default function HomePage() {
             <SplitText
               as="h2"
               className={`t-h2 ta-start ${styles.blogTitle}`}
-              text="Useful Insights for Growing Families"
+              text="News & circulars"
             />
             <p className={`t-body ${styles.blogLede}`}>
-              Explore helpful parenting tips, early learning advice, and fun activities to support
-              your child’s development at home &amp; school.
+              Term circulars, school news and letters home. Published items will appear here as the
+              school sends them out.
             </p>
           </Appear>
 

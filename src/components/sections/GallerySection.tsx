@@ -14,7 +14,7 @@ export default function GallerySection() {
   const tile = (src: string, className: string, delay: number) => (
     <Appear className={`${styles.tile} ${className}`} y={30} delay={delay} amount={0.05}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={src} alt="Children learning and playing at Bloomy" />
+      <img src={src} alt="Children learning and playing at All Nations Prep School" />
     </Appear>
   );
 

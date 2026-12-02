@@ -6,7 +6,7 @@ import WaveDivider from "@/components/sections/WaveDivider";
 
 export const metadata: Metadata = {
   title: "Our Gallery",
-  description: "Capturing joyful moments, creativity, and learning at Bloomy.",
+  description: "Life at All Nations Prep School in Kira Town, Kampala.",
 };
 
 export default function GalleryPage() {
@@ -14,7 +14,7 @@ export default function GalleryPage() {
     <>
       <PageHero
         title="Our Gallery"
-        subtitle="Capturing joyful moments, creativity, and learning at Bloomy."
+        subtitle="Life at All Nations Prep School. These pictures are placeholders until the school supplies its own, with the families' consent."
         width={{ desktop: 680 }}
       />
       <GallerySection />

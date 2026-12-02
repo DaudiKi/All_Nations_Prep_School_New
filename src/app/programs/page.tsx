@@ -8,17 +8,17 @@ import { img } from "@/data/site";
 import styles from "./programs.module.css";
 
 export const metadata: Metadata = {
-  title: "Our Programs",
+  title: "Our sections",
   description:
-    "Thoughtfully designed programs that support creativity, confidence, and joyful learning at every stage of early childhood.",
+    "Daycare, Kindergarten and Primary at All Nations Prep School, Kira Town, Kampala.",
 };
 
 export default function ProgramsPage() {
   return (
     <>
       <PageHero
-        title="Our Programs"
-        subtitle="Thoughtfully designed programs that support creativity, confidence, and joyful learning at every stage of early childhood."
+        title="Our Sections"
+        subtitle="Daycare, Kindergarten and Primary — three sections, one promise: holistic education in a safe, rich and God-fearing environment."
         badge={img("xarCGu0Sc24tclIratOx58Dw.svg")}
         width={{ desktop: 566, tablet: 448, phone: 301 }}
         badgeDrift={{ x: 50, y: -20, duration: 6 }}

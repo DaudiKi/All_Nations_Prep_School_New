@@ -1,22 +1,32 @@
 import { img } from "./site";
 
 /* -------------------------------------------------------------------------- */
-/*  Team                                                                      */
+/*  Staff                                                                     */
+/*                                                                            */
+/*  PLACEHOLDERS. Staff names and roles are not in the brand package and must */
+/*  come from the school (Website.md §5). The photographs already in place    */
+/*  are the template's and will be replaced with the school's own.            */
 /* -------------------------------------------------------------------------- */
 
 export type Teacher = { name: string; role: string; photo: string };
 
-export const teachers: Teacher[] = [
-  { name: "Emma Johnson", role: "Lead Preschool Teacher", photo: img("XtK0BuwCzxgHLOlyTiMRN2LQYw.jpg") },
-  { name: "Sophia Martinez", role: "Nursery Coordinator", photo: img("cgUxHqnzsynfrQPy45i53uF2mrc.jpg") },
-  { name: "Daniel Lee", role: "Activity & Creative Arts Teacher", photo: img("CNVuhatHFZmXSdbsObzJpbrPC8.jpg") },
-  { name: "Liam Brown", role: "Special Education Teacher", photo: img("kHBKxaPgVyX9DYLeOOzwar6kgY.jpg") },
-  { name: "Olivia Wilson", role: "School Counselor", photo: img("XFXk5XyRvhv4OadQ82ZWLIyzMY.jpg") },
-  { name: "Ava Smith", role: "Kindergarten Teacher", photo: img("0XQujzFPB2tby8CldEX5ITajPA.jpg") },
-  { name: "Isabella Garcia", role: "Reading Specialist", photo: img("WAJCT2jSflfLDgPpW2aMQNOYQQc.jpg") },
-  { name: "Noah Davis", role: "First Grade Teacher", photo: img("U3wZ420cAggF0drigwF9xnLfdY.jpg") },
-  { name: "Mason Rodriguez", role: "Math Interventionist", photo: img("9EUgn8maGWMX5Y6zXxg6xvI.jpg") },
+const STAFF_PHOTOS = [
+  img("XtK0BuwCzxgHLOlyTiMRN2LQYw.jpg"),
+  img("cgUxHqnzsynfrQPy45i53uF2mrc.jpg"),
+  img("CNVuhatHFZmXSdbsObzJpbrPC8.jpg"),
+  img("kHBKxaPgVyX9DYLeOOzwar6kgY.jpg"),
+  img("XFXk5XyRvhv4OadQ82ZWLIyzMY.jpg"),
+  img("0XQujzFPB2tby8CldEX5ITajPA.jpg"),
+  img("WAJCT2jSflfLDgPpW2aMQNOYQQc.jpg"),
+  img("U3wZ420cAggF0drigwF9xnLfdY.jpg"),
+  img("9EUgn8maGWMX5Y6zXxg6xvI.jpg"),
 ];
+
+export const teachers: Teacher[] = STAFF_PHOTOS.map((photo, i) => ({
+  name: `Staff name ${i + 1}`,
+  role: "Name and role to be supplied",
+  photo,
+}));
 
 /** The three shown in the homepage / about carousel. */
 export const featuredTeachers: Teacher[] = [
@@ -27,62 +37,44 @@ export const featuredTeachers: Teacher[] = [
 
 /* -------------------------------------------------------------------------- */
 /*  Testimonials                                                              */
+/*                                                                            */
+/*  PLACEHOLDERS. Real testimonials must come from the school, with the       */
+/*  families' consent (Website.md §5). Nothing here is a real quotation.      */
 /* -------------------------------------------------------------------------- */
 
 export type Testimonial = { quote: string; name: string; avatar: string };
 
-export const testimonials: Testimonial[] = [
-  {
-    quote:
-      "“My son has grown so much in confidence and communication since joining Bloomy. We truly appreciate the supportive staff.”",
-    name: "Michael Thompson",
-    avatar: img("NwQhc3b6bpClX9YaRfHjBfCk.jpg"),
-  },
-  {
-    quote:
-      "“The play-based approach at Bloomy makes learning exciting. My child looks forward to school every day!”",
-    name: "Emily Rodriguez",
-    avatar: img("0NztCBS3yHRaYQYN1kDwEXYNfTs.jpg"),
-  },
-  {
-    quote:
-      "“Bloomy creates such a warm and welcoming environment. My daughter feels excited to go to school every morning.”",
-    name: "Jessica Miller",
-    avatar: img("zOsYOt7juOctuLGwYzFJAXl2xcQ.jpg"),
-  },
-  {
-    quote:
-      "“Bloomy has been a wonderful experience for our daughter. The teachers are caring, and the learning environment is both fun & structured.”",
-    name: "Sarah Williams",
-    avatar: img("jM45UqCvBeTrIJjniHvp5dqk40.jpg"),
-  },
-  {
-    quote:
-      "“The teachers truly care about each child’s growth. We’ve seen amazing improvement in our son’s social skills.”",
-    name: "Sarah Johnson",
-    avatar: img("PlNSKzCfy9XOYinuNkWC6RRif0.jpg"),
-  },
-  {
-    quote:
-      "“The communication between teachers and parents is excellent. We always feel involved in our child’s progress.”",
-    name: "Alex Parker",
-    avatar: img("2umzIm7iC3ZMnj8RHELhJSGpad0.jpg"),
-  },
+const TESTIMONIAL_AVATARS = [
+  img("NwQhc3b6bpClX9YaRfHjBfCk.jpg"),
+  img("0NztCBS3yHRaYQYN1kDwEXYNfTs.jpg"),
+  img("zOsYOt7juOctuLGwYzFJAXl2xcQ.jpg"),
+  img("jM45UqCvBeTrIJjniHvp5dqk40.jpg"),
+  img("PlNSKzCfy9XOYinuNkWC6RRif0.jpg"),
+  img("2umzIm7iC3ZMnj8RHELhJSGpad0.jpg"),
 ];
 
+export const testimonials: Testimonial[] = TESTIMONIAL_AVATARS.map((avatar, i) => ({
+  quote: `“Parent testimonial ${i + 1} — to be supplied by the school, with the family’s consent.”`,
+  name: "Parent name",
+  avatar,
+}));
+
 /* -------------------------------------------------------------------------- */
-/*  Activities                                                                */
+/*  What fills a day — DRAFT copy for the school to approve.                  */
+/*  Drawn from the brand package: the kindergarten assessment areas           */
+/*  (Classroom Progress, Social Interaction, The Environment, Health &        */
+/*  Hygiene) and the primary report subjects.                                 */
 /* -------------------------------------------------------------------------- */
 
 /** `tall` picks the 0.955 crop; the rest use the wider 1.108, which is what
  *  staggers the two columns against each other. */
 export const activities = [
-  { title: "Art & Craft", image: img("WpwksoG0YPJ6F4OxoM9lFtCaY.png"), tall: false },
+  { title: "Worship & Prayer", image: img("WpwksoG0YPJ6F4OxoM9lFtCaY.png"), tall: false },
   { title: "Music & Movement", image: img("v6k3cUT7PlzVaNj8E8P04cclqn4.png"), tall: true },
-  { title: "Story Time", image: img("MxmZhGb3UwlXsMiEQoXteyG8xnU.png"), tall: true },
+  { title: "Reading & Literacy", image: img("MxmZhGb3UwlXsMiEQoXteyG8xnU.png"), tall: true },
   { title: "Outdoor Play", image: img("UfpEA4VmLBwn4cI8Qqx9oXGSNA.png"), tall: false },
-  { title: "Little Explorers", image: img("6D6m8atVpiIPYwYa4NrwjxE0.png"), tall: false },
-  { title: "Learning Games", image: img("8UaQWRFgO5WyJY2n2ckllqYWu9s.png"), tall: true },
+  { title: "Health & Hygiene", image: img("6D6m8atVpiIPYwYa4NrwjxE0.png"), tall: false },
+  { title: "Numbers & Shapes", image: img("8UaQWRFgO5WyJY2n2ckllqYWu9s.png"), tall: true },
 ];
 
 /* -------------------------------------------------------------------------- */
@@ -92,7 +84,7 @@ export const activities = [
 export const gallery = {
   logoLeft: img("9KYjpL0wO9cErwnjBcllZd3sEnk.svg"),
   logoRight: img("k4GGERNAG2qcCd7YuOblUKmh49c.svg"),
-  title: "Moments of Joy & Learning",
+  title: "Life at All Nations",
   images: [
     img("DlEkyYrDcKG8y9LL9WweeXb0Ho.png"),
     img("mFvxVablMe0lhKOkfrk83uBBodI.png"),
@@ -106,35 +98,38 @@ export const gallery = {
 };
 
 /* -------------------------------------------------------------------------- */
-/*  Facilities (about page)                                                   */
+/*  The three sections of the school (About page stack)                       */
 /* -------------------------------------------------------------------------- */
 
-export const facilities = [
+export const sectionCards = [
   {
-    title: "Bright Classrooms",
-    body: "Spacious, colorful classrooms designed for interactive and joyful learning.",
+    title: "Daycare",
+    body: "Our youngest children, cared for and kept safe while they settle into the rhythm of school.",
     image: img("R6pqd1vNQ9qFbVd05JGeWAyNJjE.png"),
-    bg: "var(--c-sand)",
-    accent: "var(--c-amber)",
+    bg: "var(--yellow-banana-20)",
+    accent: "var(--yellow-banana)",
   },
   {
-    title: "Safe Playground",
-    body: "A secure outdoor area where children can play, explore, and stay active.",
+    title: "Kindergarten",
+    body: "Early learning through play, song and story — classroom progress, social interaction, the environment, health and hygiene.",
     image: img("4XOtiKI6iCscNEmb0mGy9XI04A.png"),
-    bg: "var(--c-lilac)",
-    accent: "var(--c-purple)",
+    bg: "var(--blue-sky-20)",
+    accent: "var(--blue-sky)",
   },
   {
-    title: "CCTV Security",
-    body: "24/7 monitored campus ensuring safety and peace of mind for parents.",
+    title: "Primary",
+    body: "P.1 to P.7: English, Mathematics, Literacy and Religious Education, taught in a God-fearing environment.",
     image: img("u5TTfeOO4XtRxAajUQlH2ApjI.png"),
-    bg: "var(--c-mint)",
-    accent: "var(--c-green)",
+    bg: "var(--inky-blue-20)",
+    accent: "var(--inky-blue)",
   },
 ];
 
-export const skills = [
-  { label: "Creativity", value: 90, color: "var(--c-green)" },
-  { label: "Confidence", value: 85, color: "var(--c-amber)" },
-  { label: "Social Skills", value: 80, color: "var(--c-purple)" },
+/** The five values, quoted from the brand book. */
+export const valuePills = [
+  { label: "Christian character", tone: "brand" as const },
+  { label: "Innovativeness", tone: "sky" as const },
+  { label: "Accountability", tone: "green" as const },
+  { label: "Teamwork", tone: "brand" as const },
+  { label: "Excellence", tone: "inky" as const },
 ];

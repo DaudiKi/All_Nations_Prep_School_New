@@ -7,7 +7,7 @@
   gap: 52px;
   width: 100%;
   padding: 32px;
-  border-radius: 16px;
+  border-radius: var(--radius-xl);
   overflow: hidden;
 }
 
@@ -17,7 +17,7 @@
   flex: 1 1 0;
   width: 1px;
   aspect-ratio: 1.49845;
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   overflow: hidden;
   order: 1;
 }

@@ -2,7 +2,7 @@ import Appear from "@/components/motion/Appear";
 import Drift from "@/components/motion/Drift";
 import SplitText from "@/components/motion/SplitText";
 import Button from "@/components/ui/Button";
-import { img } from "@/data/site";
+import { img, site } from "@/data/site";
 import styles from "./HomeHero.module.css";
 
 /**
@@ -21,20 +21,17 @@ export default function HomeHero() {
             <SplitText
               as="h1"
               className={`t-h1 ta-start ${styles.title}`}
-              text="Where Little Minds Bloom & Grow"
+              text="Train up a child in the way to go"
               trigger="load"
             />
             <Appear trigger="load" y={30} delay={0.6}>
-              <p className={`t-body ${styles.lede}`}>
-                A joyful and nurturing environment where children learn, play, and build a strong
-                foundation for their future.
-              </p>
+              <p className={`t-body ${styles.lede}`}>{site.vision}</p>
             </Appear>
           </div>
 
           <Appear trigger="load" y={30} delay={0.8} className={styles.buttons}>
-            <Button href="/contact" label="Reserve A Seat" />
-            <Button href="/programs" label="Explore Our Programs" variant="outline" />
+            <Button href="/contact" label="Talk to us" />
+            <Button href="/programs" label="Our sections" variant="outline" />
           </Appear>
 
           {/* The pencil and the sparkle bob around the headline forever. */}

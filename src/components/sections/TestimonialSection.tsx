@@ -7,11 +7,12 @@ import TestimonialCard from "./TestimonialCard";
 import { testimonials } from "@/data/content";
 import styles from "./TestimonialSection.module.css";
 
-const COLUMN_BG = ["var(--c-lilac)", "var(--c-mint)", "var(--c-sand)"];
+const COLUMN_BG = ["var(--blue-sky-20)", "var(--fruity-green-20)", "var(--yellow-banana-20)"];
 
 /**
- * "Trusted by Loving Families" — three columns of quotes drifting upwards at
- * different speeds, faded out at the top and bottom edges.
+ * Three columns of quotes drifting upwards at different speeds, faded out at
+ * the top and bottom edges. The quotes themselves are placeholders until the
+ * school supplies real ones with the families' consent.
  */
 export default function TestimonialSection() {
   const columns = [testimonials.slice(0, 2), testimonials.slice(2, 4), testimonials.slice(4, 6)];
@@ -20,11 +21,11 @@ export default function TestimonialSection() {
     <section className={styles.section} aria-label="Testimonials">
       <div className={styles.container}>
         <div className={styles.titleWrap}>
-          <SplitText as="h2" className="t-h2" text="Trusted by Loving Families" />
+          <SplitText as="h2" className="t-h2" text="What families say" />
           <Appear y={30} delay={0.1}>
             <p className={`t-body ${styles.lede}`}>
-              Hear from parents who have experienced the Bloomy difference where learning meets care,
-              and every child is valued.
+              Placeholder — these quotations will be replaced with real words from our families,
+              shared with their permission.
             </p>
           </Appear>
         </div>

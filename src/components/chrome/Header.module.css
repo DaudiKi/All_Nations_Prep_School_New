@@ -24,7 +24,8 @@
   justify-content: center;
   width: 100%;
   padding: 20px 30px;
-  background-color: var(--c-green);
+  background-color: var(--yellow-banana);
+  color: var(--inky-blue);
 }
 
 .announceInner {
@@ -40,7 +41,7 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  color: var(--c-white);
+  color: var(--inky-blue);
   transition: opacity 0.4s var(--ease-framer);
 }
 
@@ -89,25 +90,32 @@
 }
 
 .wordmark {
-  width: 103px;
+  width: 132px;
+  height: auto;
 }
 
 .links {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 4px;
   margin-right: auto;
-  margin-left: 90px;
+  margin-left: 72px;
 }
 
 .link {
   position: relative;
-  transition: color 0.4s var(--ease-framer);
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  transition: background-color 240ms var(--ease-brand), color 240ms var(--ease-brand);
 }
 
-.link:hover,
+.link:hover {
+  background: var(--line);
+}
+
 .link[data-current="true"] {
-  color: var(--c-coral);
+  background: var(--yellow-banana);
+  color: var(--inky-blue);
 }
 
 .cta {
@@ -130,7 +138,7 @@
   width: 24px;
   height: 2px;
   margin: 0 auto;
-  background: var(--c-black);
+  background: var(--ink);
   border-radius: 2px;
   transition: transform 0.35s var(--ease-framer), opacity 0.35s var(--ease-framer);
 }
@@ -149,8 +157,8 @@
 
 @media (max-width: 1199.98px) {
   .links {
-    margin-left: 32px;
-    gap: 16px;
+    margin-left: 24px;
+    gap: 4px;
   }
 }
 
@@ -196,13 +204,14 @@
   }
 
   .mobileLink[data-current="true"] {
-    color: var(--c-coral);
+    color: var(--inky-blue);
+    font-weight: 700;
   }
 }
 
-/* The pinwheel in the wordmark turns slowly, as in the design. */
+/* The badge is 131 x 155, so it keeps its own proportion. */
 .logoMark {
   flex: none;
   width: 36px;
-  height: 36px;
+  height: auto;
 }

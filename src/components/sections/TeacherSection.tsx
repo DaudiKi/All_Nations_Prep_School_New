@@ -31,7 +31,7 @@ export default function TeacherSection() {
           />
         </span>
 
-        <SplitText as="h2" className={`t-h2 ${styles.title}`} text="Guiding Little Minds With Care" />
+        <SplitText as="h2" className={`t-h2 ${styles.title}`} text="The people who teach here" />
 
         <div className={styles.cards}>
           {featuredTeachers.map((teacher, i) => (

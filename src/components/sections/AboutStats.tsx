@@ -3,7 +3,7 @@ import Drift from "@/components/motion/Drift";
 import SplitText from "@/components/motion/SplitText";
 import Counter from "@/components/ui/Counter";
 import { CertificateIcon } from "@/components/ui/Icons";
-import { img } from "@/data/site";
+import { img, site } from "@/data/site";
 import styles from "./AboutStats.module.css";
 
 /**
@@ -43,20 +43,17 @@ const Stat = ({
 );
 
 /**
- * "A Place Where Little Dreams Begin" — the intro, then the illustrated panel
+ * The welcome, the vision, then the illustrated panel
  * carrying the two statistics.
  */
 export default function AboutStats() {
   return (
-    <section className={styles.section} aria-label="About Bloomy">
+    <section className={styles.section} aria-label="About the school">
       <div className={styles.container}>
         <div className={styles.title}>
-          <SplitText as="h2" className={`t-h2 ${styles.heading}`} text="A Place Where Little Dreams Begin" />
+          <SplitText as="h2" className={`t-h2 ${styles.heading}`} text="Welcome to All Nations Prep School" />
           <Appear y={30} delay={0.1}>
-            <p className={`t-body ${styles.lede}`}>
-              Bloomy is a warm and nurturing kindergarten dedicated to helping children grow
-              academically, socially, and emotionally.
-            </p>
+            <p className={`t-body ${styles.lede}`}>{site.vision}</p>
           </Appear>
         </div>
 
@@ -65,15 +62,15 @@ export default function AboutStats() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img className={styles.panelBg} src={img("icqx0grmVS5Hdk8dRnZk77ZrBI.png")} alt="" />
             <Stat
-              to={15}
-              suffix="+"
-              label="Years of Excellence"
+              to={3}
+              suffix=""
+              label="Sections of the school"
               photo={img("UfE5kMk7yunMK7vA3kqT3Rua7hI.png")}
             />
             <Stat
               to={5}
-              suffix="k+"
-              label="Happy Students"
+              suffix=""
+              label="Values we live by"
               photo={img("HUWblIbnBeTTBS3qkgYdUXpZxQ.png")}
               gap
             />

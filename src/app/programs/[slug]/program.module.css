@@ -34,7 +34,7 @@
   height: auto;
   aspect-ratio: 1.6583850931677018;
   object-fit: cover;
-  border-radius: 8px;
+  border-radius: var(--radius-md);
 }
 
 .prose {
@@ -63,7 +63,7 @@
 
 .list li {
   display: list-item;
-  font-family: var(--font-nunito), "Nunito", sans-serif;
+  font-family: var(--font-rounded);
   font-weight: 400;
   font-size: 16px;
   letter-spacing: -0.3px;
@@ -84,7 +84,7 @@
   width: 1px;
   align-self: stretch;
   object-fit: cover;
-  border-radius: 16px;
+  border-radius: var(--radius-tile);
 }
 
 .pairTall {
@@ -94,7 +94,7 @@
   height: auto;
   aspect-ratio: 0.6731898238747553;
   object-fit: cover;
-  border-radius: 16px;
+  border-radius: var(--radius-tile);
 }
 
 .aside {
@@ -110,7 +110,7 @@
   gap: 25px;
   width: 100%;
   padding: 24px;
-  border-radius: 16px;
+  border-radius: var(--radius-tile);
 }
 
 .cardImage {
@@ -118,7 +118,7 @@
   height: auto;
   aspect-ratio: 1.1066666666666667;
   object-fit: cover;
-  border-radius: 12px;
+  border-radius: var(--radius-md);
 }
 
 .facts {

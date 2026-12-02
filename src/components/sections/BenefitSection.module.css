@@ -54,7 +54,7 @@
 .media img {
   width: 100%;
   height: auto;
-  border-radius: 16px;
+  border-radius: var(--radius-xl);
 }
 
 .text {
@@ -92,10 +92,33 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 4px;
+  gap: 8px;
   flex: 1 1 0;
   width: 1px;
   max-width: 245px;
+}
+
+/* The brand icon tile: a 64px square with the soft asymmetric corner. */
+.featureIcon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 64px;
+  height: 64px;
+  margin-bottom: 4px;
+  border-radius: 22px 22px 22px 6px;
+  background: var(--yellow-banana-20);
+  transition: transform 240ms var(--ease-brand);
+}
+
+.feature:hover .featureIcon {
+  transform: rotate(-6deg) scale(1.06);
+}
+
+.featureIcon img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
 }
 
 @media (max-width: 1199.98px) {

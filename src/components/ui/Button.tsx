@@ -6,15 +6,16 @@ import styles from "./Button.module.css";
 type ButtonProps = {
   href?: string;
   label: string;
-  /** `solid` is the coral call to action, `outline` the bordered secondary. */
-  variant?: "solid" | "outline";
+  /** `solid` is the brand Yellow Banana action, `outline` the bordered
+   *  secondary, `white` the pill for Yellow Banana and Inky Blue panels. */
+  variant?: "solid" | "outline" | "white";
   type?: "button" | "submit";
   className?: string;
   icon?: ReactNode;
 };
 
 /**
- * Pill button, 16px radius, 12/20 padding, with the per-letter roll on hover.
+ * Pill button with the per-letter roll on hover.
  * The real label stays in the DOM (visually hidden) so the control is still
  * announced and measured correctly.
  */

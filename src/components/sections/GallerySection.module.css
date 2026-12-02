@@ -91,7 +91,7 @@
 .tile {
   position: relative;
   overflow: hidden;
-  border-radius: 16px;
+  border-radius: var(--radius-tile);
   height: 100%;
   width: 100%;
 }

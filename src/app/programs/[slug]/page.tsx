@@ -53,7 +53,7 @@ export default async function ProgramDetailPage({ params }: Params) {
           <div className={styles.main}>
             <Appear className={styles.cover} y={30}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={program.image} alt={`${program.title} at Bloomy`} />
+              <img src={program.image} alt={`${program.title} at All Nations Prep School`} />
             </Appear>
 
             <Appear className={styles.prose} y={30} delay={0.05}>
@@ -119,9 +119,7 @@ export default async function ProgramDetailPage({ params }: Params) {
 
                 <div className={styles.fact}>
                   <p className="t-small">{facts.ages.label}</p>
-                  <p className="t-h5">
-                    {program.ageFrom} Years – {program.ageTo} Years
-                  </p>
+                  <p className="t-h5">{program.ages}</p>
                 </div>
                 <DashRule color={program.accent} />
 
@@ -136,7 +134,7 @@ export default async function ProgramDetailPage({ params }: Params) {
                   <p className="t-h5">{facts.style.value}</p>
                 </div>
 
-                <Button href="/contact" label="Join Program" />
+                <Button href="/contact" label="Ask about this section" />
               </div>
             </div>
           </Appear>

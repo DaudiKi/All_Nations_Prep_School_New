@@ -29,13 +29,13 @@ export default function Accordion({ items }: { items: AccordionItem[] }) {
               aria-expanded={isOpen}
               onClick={() => setOpen(i)}
             >
-              <span className="t-h5" style={{ color: "var(--c-white)" }}>
+              <span className="t-h5" style={{ color: "var(--inky-blue)" }}>
                 {item.title}
               </span>
             </button>
             <div className={styles.panel} data-open={isOpen}>
               <div className={styles.panelInner}>
-                <p className="t-small" style={{ color: "var(--c-offwhite)" }}>
+                <p className="t-small" style={{ color: "var(--inky-blue)" }}>
                   {item.body}
                 </p>
               </div>

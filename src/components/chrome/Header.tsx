@@ -5,7 +5,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
-import Drift from "@/components/motion/Drift";
 import Button from "@/components/ui/Button";
 import { PhoneIcon } from "@/components/ui/Icons";
 import { FRAMER_EASE } from "@/components/motion/easing";
@@ -51,18 +50,22 @@ export default function Header() {
       <nav className={styles.nav} aria-label="Main">
         <div className={styles.navInner}>
           <Link className={styles.logo} href="/" aria-label={`${site.name} home`}>
-            <Drift
+            {/* The brand book forbids altering the logo, so it sits still. */}
+            <Image
               className={styles.logoMark}
               src={site.logoMark}
-              to={{ rotate: 360 }}
-              mode="loop"
+              alt=""
+              width={131}
+              height={155}
+              unoptimized
+              priority
             />
             <Image
               className={styles.wordmark}
               src={site.logoWord}
-              alt={site.name}
-              width={103}
-              height={29}
+              alt=""
+              width={467}
+              height={151}
               unoptimized
               priority
             />
@@ -82,7 +85,7 @@ export default function Header() {
           </div>
 
           <div className={styles.cta}>
-            <Button href="/contact" label="Book a Visit" />
+            <Button href="/contact" label="Visit us" />
           </div>
 
           <button
@@ -110,7 +113,7 @@ export default function Header() {
             {item.label}
           </Link>
         ))}
-        <Button href="/contact" label="Book a Visit" />
+        <Button href="/contact" label="Visit us" />
       </div>
     </motion.header>
   );

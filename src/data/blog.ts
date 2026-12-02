@@ -1,122 +1,131 @@
 import { img } from "./site";
 
+/* --------------------------------------------------------------------------
+   News & circulars.
+
+   PLACEHOLDERS. The school has not supplied circulars, term dates or events
+   yet (Website.md §5), so these entries name the kinds of notice the school
+   sends — using its own document conventions — and say plainly that the text
+   is still to come. Dates read "Date to be confirmed" rather than inventing
+   a school calendar.
+   -------------------------------------------------------------------------- */
+
 export type Post = {
   slug: string;
   title: string;
   excerpt: string;
   date: string;
+  /** The kind of notice: Circular, News or Event. */
   readTime: string;
   image: string;
   /** Card background colour style. */
   bg: string;
 };
 
+const TBC = "Date to be confirmed";
+
 export const posts: Post[] = [
   {
-    slug: "creative-ways-to-inspire-young-minds-through-play-and-discovery",
-    title: "Creative Ways to Inspire Young Minds Through Play and Discovery",
+    slug: "end-of-term-circular",
+    title: "End of Term Circular",
     excerpt:
-      "Simple and engaging activities that help children learn, explore, and grow with confidence.",
-    date: "July 28, 2026",
-    readTime: "5 min read",
+      "The end-of-term letter to parents. Text to be supplied by the school office.",
+    date: TBC,
+    readTime: "Circular",
     image: img("tYgOKDTvIGXmZHO9cF3rQs5azI.png"),
-    bg: "var(--c-peach)",
+    bg: "var(--blue-sky-20)",
   },
   {
-    slug: "creative-activities-that-spark-young-imaginations",
-    title: "Creative Activities That Spark Young Imaginations",
-    excerpt:
-      "Playful ideas that keep curiosity alive and turn every day into a small adventure.",
-    date: "July 30, 2026",
-    readTime: "3 min read",
+    slug: "term-dates-and-school-calendar",
+    title: "Term Dates & School Calendar",
+    excerpt: "Opening and closing dates for the year. To be supplied by the school.",
+    date: TBC,
+    readTime: "Circular",
     image: img("fdUAFUjMe9vxQFESqjo7PZ7ts.png"),
-    bg: "var(--c-sand)",
+    bg: "var(--yellow-banana-20)",
   },
   {
-    slug: "helping-children-develop-healthy-daily-routines",
-    title: "Helping Children Develop Healthy Daily Routines",
+    slug: "admissions-and-registration",
+    title: "Admissions & Registration",
     excerpt:
-      "Gentle structure at home that helps little learners feel settled, safe, and ready to grow.",
-    date: "July 30, 2026",
-    readTime: "2 min read",
+      "How to register a child for Daycare, Kindergarten or Primary. Steps and requirements to be supplied.",
+    date: TBC,
+    readTime: "Circular",
     image: img("pM0U0n1cu1HatPVcykYuqwx8gk.png"),
-    bg: "var(--c-lilac)",
+    bg: "var(--fruity-green-20)",
   },
   {
-    slug: "the-importance-of-creative-learning-in-early-years",
-    title: "The Importance of Creative Learning in Early Years",
-    excerpt:
-      "Why imagination, play, and self-expression shape confident, curious young minds.",
-    date: "July 30, 2026",
-    readTime: "4 min read",
+    slug: "uniform-and-school-requirements",
+    title: "Uniform & School Requirements",
+    excerpt: "What each child needs to bring. List to be supplied by the school.",
+    date: TBC,
+    readTime: "Circular",
     image: img("voodniBjfKRIHq9H7TEgxNwoZ7M.png"),
-    bg: "var(--c-mint)",
+    bg: "var(--inky-blue-20)",
   },
   {
-    slug: "encouraging-confidence-through-positive-learning",
-    title: "Encouraging Confidence Through Positive Learning",
-    excerpt:
-      "Small moments of encouragement that help every child believe in what they can do.",
-    date: "July 30, 2026",
-    readTime: "4 min read",
+    slug: "parents-meeting",
+    title: "Parents’ Meeting",
+    excerpt: "Notice of the termly meeting with parents and guardians. Details to follow.",
+    date: TBC,
+    readTime: "Event",
     image: img("tSBtQAWHd7mOC5yo9JlRPJhkxQ.png"),
-    bg: "var(--c-mint)",
+    bg: "var(--fruity-green-20)",
   },
   {
-    slug: "playful-learning-ideas-for-growing-young-minds",
-    title: "Playful Learning Ideas for Growing Young Minds",
+    slug: "report-cards-and-assessment",
+    title: "Report Cards & Assessment",
     excerpt:
-      "Hands-on activities that blend discovery and joy into everyday learning.",
-    date: "July 30, 2026",
-    readTime: "3 min read",
+      "How we assess and report on each child's progress. Full note to be supplied by the school.",
+    date: TBC,
+    readTime: "News",
     image: img("TEMJqBXvQURQss9hYHtfakuYls.png"),
-    bg: "var(--c-sand)",
+    bg: "var(--yellow-banana-20)",
   },
   {
-    slug: "fun-classroom-moments-that-inspire-young-minds",
-    title: "Fun Classroom Moments That Inspire Young Minds",
-    excerpt:
-      "A look at the little classroom moments that spark big smiles and bigger ideas.",
-    date: "July 30, 2026",
-    readTime: "2 min read",
+    slug: "school-trip",
+    title: "School Trip",
+    excerpt: "Notice and consent form for the school trip. Details to be supplied.",
+    date: TBC,
+    readTime: "Event",
     image: img("oBaPb5l6gtn1y98zRh05fzFXUCI.png"),
-    bg: "var(--c-lilac)",
+    bg: "var(--blue-sky-20)",
   },
 ];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
 
-/** Article body shared by every post in the original design. */
+/** Article body shared by every notice. PLACEHOLDER — see the note above. */
 export const postBody = {
   heroLogo: img("2fufwDwHkvDbub9XZuH1nakIDsA.svg"),
-  heading: "Creative Learning for Curious Young Minds",
+  heading: "This notice has not been published yet",
   intro: [
-    "At Bloomy, we believe that children learn best through joyful experiences and meaningful exploration. Creative activities not only make learning fun but also help children build confidence, curiosity, and essential social skills during their early years.",
-    "Every playful moment becomes an opportunity for growth, helping young learners develop imagination, communication, and problem-solving abilities in a nurturing environment.",
+    "The school office will publish the full text of this circular here. Until then, this page stands as a placeholder so you can see how a notice will read.",
+    "Circulars and letters home carry the school's date format — for example 18th July, 2025 — and are signed off by the Headteacher.",
   ],
   quote: {
-    text: "“Play is the foundation where creativity, confidence, and lifelong learning begin.”",
-    author: "— Bloomy Kindergarten",
+    text: "“Train up a child in the way to go.”",
+    author: "— All Nations Prep School",
   },
   sections: [
     {
-      heading: "Learning Creatively Through Playful Experiences",
+      heading: "What will appear here",
       paragraphs: [
-        "Creative play allows children to express their thoughts, emotions, and ideas freely. Activities such as painting, storytelling, and music encourage imagination while strengthening cognitive and emotional development during their important early learning years.",
-        "At Bloomy, we create engaging experiences where children feel inspired to explore new ideas with confidence and joy.",
+        "The body of the circular as the school sends it: the subject line, the notice itself, any dates or amounts, and the sign-off.",
+        "Where a circular carries a form or a slip for parents to return, a download will be offered alongside the text.",
       ],
       images: [img("7tRCalcnFTIO3HM3ceeJ05HeLZU.png"), img("R8H3hunZXURUULL7Uq8HUzi50M.png")],
     },
     {
-      heading: "Building Confidence Through Positive Learning",
+      heading: "How to reach the office",
       paragraphs: [
-        "Positive learning experiences help children feel safe, supported, and excited to participate in everyday activities. At Bloomy, we encourage children to express themselves freely, ask questions, and explore new ideas with confidence.",
-        "Through interactive lessons, creative play, and supportive guidance, young learners gradually develop communication skills, independence, and emotional growth in a joyful environment.",
+        "Until notices are published here, please ring the school on +256 782 249 975, +256 757 787 880 or +256 772 470 667, or write to allnationsprep@gmail.com.",
+        "You are also welcome to call at the school in person: Kasangati – Namugongo Road, Kira Town, Kampala.",
       ],
       images: [],
     },
   ],
-  editor: { name: "Robert Fox", avatar: img("nsfIMOEqPvwiITHB8f52uEgS1w.png") },
+  editor: { name: "Office of the Headteacher", avatar: img("nsfIMOEqPvwiITHB8f52uEgS1w.png") },
   share: [
     { label: "Instagram", href: "https://instagram.com" },
     { label: "Linkedin", href: "https://linkedin.com" },

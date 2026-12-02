@@ -1,32 +1,136 @@
 /* ==========================================================================
-   Bloomy — design tokens, typography presets and base styles
-   Mirrors the colour styles / text styles of the original design.
+   All Nations Prep School — design tokens, typography presets, base styles
+   Palette, type scale, radii and shadows come from the school's design
+   system (tokens.json / tokens.css). The layout of the site is unchanged:
+   every component keeps reading the same custom properties and `t-*`
+   presets, so the skin swaps without the structure moving.
    ========================================================================== */
 
+/* ---- Arial Rounded MT — the school's single typeface -------------------- */
+@font-face {
+  font-family: "Arial Rounded MT";
+  src: url("/fonts/ArialRoundedMT-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Arial Rounded MT";
+  src: url("/fonts/ArialRoundedMT-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Arial Rounded MT";
+  src: url("/fonts/ArialRoundedMT-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
-  /* ---- Colour styles ---- */
-  --c-black: #000;
-  --c-grey: #3b3b3b;
-  --c-white: #fff;
-  --c-cream: #fffdf5;
-  --c-offwhite: #f6f7f9;
-  --c-coral: #fe5c45;
-  --c-green: #158b5b;
-  --c-mint: #c5fde6;
-  --c-peach: #ffe5dd;
-  --c-sand: #ffeed0;
-  --c-amber: #fcb736;
-  --c-lilac: #dbc6ff;
-  --c-purple: #ba3bf4;
-  --c-shadow: rgba(0, 0, 0, 0.2);
-  --c-border: rgba(0, 0, 0, 0.5);
+  /* ---- Brand palette -------------------------------------------------- */
+  --yellow-banana: #f1a719;
+  --yellow-banana-80: #f4b947;
+  --yellow-banana-60: #f7ca75;
+  --yellow-banana-40: #f9dca3;
+  --yellow-banana-20: #fcedd1;
+  --inky-blue: #023266;
+  --inky-blue-80: #355b85;
+  --inky-blue-60: #6784a3;
+  --inky-blue-40: #9aadc2;
+  --inky-blue-20: #ccd6e0;
+  --blue-sky: #028593;
+  --blue-sky-80: #359da9;
+  --blue-sky-60: #67b6be;
+  --blue-sky-40: #9aced4;
+  --blue-sky-20: #cce7e9;
+  --fruity-green: #019042;
+  --fruity-green-80: #33a66b;
+  --fruity-green-60: #66bc90;
+  --fruity-green-40: #99d3b5;
+  --fruity-green-20: #cce9da;
+  --cloudy-grey: #d6d6d6;
+  --grey-80: #646464;
+  --grey-60: #8b8b8b;
+  --grey-40: #b1b1b1;
+  --grey-10: #ebebeb;
+  --white: #ffffff;
+  --report-key-tries: #ed2324;
 
-  /* ---- Layout ---- */
-  --container: 1236px;
-  --page-gutter: 30px;
+  /* ---- Semantic roles ------------------------------------------------- */
+  --surface: var(--white);
+  --surface-alt: var(--cloudy-grey);
+  --surface-raised: var(--white);
+  --surface-brand: var(--yellow-banana);
+  --surface-inverse: var(--inky-blue);
+  --on-inverse: var(--white);
+  --ink: var(--inky-blue);
+  --ink-muted: var(--inky-blue-80);
+  --accent-text: var(--blue-sky);
+  --on-brand: var(--inky-blue);
+  --rule: var(--yellow-banana);
+  --line: var(--inky-blue-20);
+  --line-strong: var(--inky-blue-60);
+  --focus-ring: var(--inky-blue);
+  --danger: var(--report-key-tries);
+  --success: var(--fruity-green);
+  --info: var(--blue-sky);
+  --warning: var(--yellow-banana);
 
-  /* ---- Motion ---- */
+  /* ---- Shadows -------------------------------------------------------- */
+  --shadow-xs: 0 1px 2px #0232661a;
+  --shadow-sm: 0 1px 2px #02326614, 0 4px 10px -2px #0232661a;
+  --shadow-md: 0 2px 4px #02326614, 0 10px 24px -6px #02326629;
+  --shadow-lg: 0 4px 8px #02326614, 0 22px 44px -12px #02326638;
+  --shadow-xl: 0 8px 16px #0232661a, 0 36px 72px -18px #02326647;
+  --shadow-pop: 0 4px 0 0 #023266;
+  --shadow-focus: 0 0 0 3px #ffffff, 0 0 0 5px #023266;
+
+  /* ---- Radii ---------------------------------------------------------- */
+  --radius-xs: 6px;
+  --radius-sm: 11px;
+  --radius-md: 16px;
+  --radius-label: 22px;
+  --radius-tile: 29px;
+  --radius-xl: 40px;
+  --radius-panel: 93px;
+  --radius-pill: 999px;
+
+  /* ---- Role aliases used throughout the components --------------------
+     The build keeps the original variable names so no component needs to
+     change; each now resolves to a brand colour. ------------------------ */
+  --c-black: var(--ink);            /* headings and primary text */
+  --c-grey: var(--ink-muted);       /* secondary text            */
+  --c-white: var(--white);
+  --c-cream: var(--yellow-banana-20);   /* warm section ground   */
+  --c-offwhite: var(--inky-blue-20);    /* text on inky panels   */
+  --c-coral: var(--yellow-banana);      /* primary action / accent */
+  --c-green: var(--fruity-green);
+  --c-mint: var(--fruity-green-20);
+  --c-peach: var(--blue-sky-20);
+  --c-sand: var(--yellow-banana-20);
+  --c-amber: var(--yellow-banana);
+  --c-lilac: var(--blue-sky-20);
+  --c-purple: var(--blue-sky);
+  --c-shadow: rgba(2, 50, 102, 0.2);
+  --c-border: var(--line-strong);
+
+  /* ---- Type ----------------------------------------------------------- */
+  --font-rounded: "Arial Rounded MT", var(--font-nunito), "Nunito", "Varela Round", Arial,
+    sans-serif;
+
+  /* ---- Layout ---------------------------------------------------------- */
+  --container: 1200px;
+  --page-gutter: 24px;
+
+  /* ---- Motion ---------------------------------------------------------- */
   --ease-framer: cubic-bezier(0.44, 0, 0.56, 1);
+  --ease-brand: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 @media (max-width: 809.98px) {
@@ -44,15 +148,17 @@
 html {
   -webkit-text-size-adjust: 100%;
   scroll-behavior: smooth;
+  scroll-padding-top: 80px;
 }
 
 body {
   margin: 0;
-  background: var(--c-white);
-  color: var(--c-black);
-  font-family: var(--font-nunito), "Nunito", sans-serif;
-  font-weight: 500;
-  line-height: 170%;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-rounded);
+  font-weight: 400;
+  font-size: 17px;
+  line-height: 1.65;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -98,12 +204,25 @@ button {
 }
 
 ::selection {
-  background: var(--c-coral);
-  color: #fff;
+  background: var(--yellow-banana);
+  color: var(--inky-blue);
+}
+
+/* One focus ring everywhere: a page-colour gap, then the focus colour. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  box-shadow: var(--shadow-focus);
+  border-radius: var(--radius-xs);
 }
 
 /* ==========================================================================
-   Text styles
+   Text styles — the design system's "Web" scale
    ========================================================================== */
 
 .t-h1,
@@ -111,53 +230,60 @@ button {
 .t-h3,
 .t-h4,
 .t-h5 {
-  font-family: var(--font-solway), "Solway", serif;
-  font-weight: 700;
-  color: var(--c-black);
+  font-family: var(--font-rounded);
+  color: var(--ink);
 }
 
-/* H1 — Solway 700 · 80 / 64 / 42 · -4px · 115% */
+/* Display — hero titles only. Extra Bold, UPPERCASE. */
 .t-h1 {
-  font-size: 80px;
-  letter-spacing: -4px;
-  line-height: 115%;
+  font-size: 76px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 0.96;
+  text-transform: uppercase;
 }
 
-/* H2 — Solway 700 · 56 / 40 / 32 · -2px · 120% */
+/* Section titles — Extra Bold, UPPERCASE. */
 .t-h2 {
-  font-size: 56px;
-  letter-spacing: -2px;
-  line-height: 120%;
+  font-size: 48px;
+  font-weight: 800;
+  letter-spacing: 0;
+  line-height: 1.02;
+  text-transform: uppercase;
   text-align: center;
 }
 
-/* H3 — Solway 700 · 32 / 26 / 20 · -1px · 130% */
+/* Sub-section titles — Bold, Title Case. */
 .t-h3 {
-  font-size: 32px;
-  letter-spacing: -1px;
-  line-height: 130%;
-}
-
-/* H4 — Solway 700 · 36 / 30 / 24 · -0.5px · 140% */
-.t-h4 {
-  font-size: 36px;
-  letter-spacing: -0.5px;
-  line-height: 140%;
-}
-
-/* H5 — Solway 700 · 24 / 22 / 20 · 0 · 140% */
-.t-h5 {
-  font-size: 24px;
+  font-size: 28px;
+  font-weight: 700;
   letter-spacing: 0;
-  line-height: 140%;
+  line-height: 1.2;
+}
+
+/* Programme / large card names — Extra Bold, UPPERCASE. */
+.t-h4 {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 0;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+/* Card and list titles — Bold, Title Case. */
+.t-h5 {
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.25;
 }
 
 @media (max-width: 1199.98px) {
   .t-h1 {
-    font-size: 64px;
+    font-size: 60px;
   }
   .t-h2 {
-    font-size: 40px;
+    font-size: 38px;
   }
   .t-h3 {
     font-size: 26px;
@@ -166,7 +292,7 @@ button {
     font-size: 30px;
   }
   .t-h5 {
-    font-size: 22px;
+    font-size: 21px;
   }
 }
 
@@ -175,104 +301,95 @@ button {
     font-size: 42px;
   }
   .t-h2 {
-    font-size: 32px;
+    font-size: 30px;
   }
   .t-h3 {
-    font-size: 20px;
+    font-size: 24px;
   }
   .t-h4 {
-    font-size: 24px;
+    font-size: 26px;
   }
   .t-h5 {
     font-size: 20px;
   }
 }
 
-/* Body copy presets */
+/* Lead — the intro paragraph under a title. */
 .t-body-lg {
-  /* yjqeg5 — Nunito 500 · 20 / 16 · 170% */
-  font-family: var(--font-nunito), "Nunito", sans-serif;
-  font-weight: 500;
+  font-family: var(--font-rounded);
+  font-weight: 400;
   font-size: 20px;
-  line-height: 170%;
-  color: var(--c-black);
+  line-height: 1.55;
+  color: var(--ink);
 }
 
-@media (max-width: 1199.98px) {
+@media (max-width: 809.98px) {
   .t-body-lg {
-    font-size: 16px;
+    font-size: 17px;
   }
 }
 
+/* Default paragraph text. */
 .t-body {
-  /* 4smeo0 — Nunito 400 · 18 · 170% · #3b3b3b */
-  font-family: var(--font-nunito), "Nunito", sans-serif;
+  font-family: var(--font-rounded);
   font-weight: 400;
-  font-size: 18px;
-  line-height: 170%;
-  color: var(--c-grey);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink-muted);
 }
 
 .t-body-med {
-  /* 1lsebsl — Nunito 500 · 18 · 170% · #000 */
-  font-family: var(--font-nunito), "Nunito", sans-serif;
-  font-weight: 500;
-  font-size: 18px;
-  line-height: 170%;
-  color: var(--c-black);
+  font-family: var(--font-rounded);
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink);
 }
 
+/* Card copy — the system's feature-card text size. */
 .t-small {
-  /* ig2sv9 — Nunito 400 · 16 · -0.3px · 170% · #3b3b3b */
-  font-family: var(--font-nunito), "Nunito", sans-serif;
+  font-family: var(--font-rounded);
   font-weight: 400;
   font-size: 16px;
-  letter-spacing: -0.3px;
-  line-height: 170%;
-  color: var(--c-grey);
+  letter-spacing: 0;
+  line-height: 1.6;
+  color: var(--ink-muted);
 }
 
 .t-small-med {
-  /* 1ktxanl — Nunito 500 · 16 · -0.03em · 170% */
-  font-family: var(--font-nunito), "Nunito", sans-serif;
-  font-weight: 500;
+  font-family: var(--font-rounded);
+  font-weight: 400;
   font-size: 16px;
-  letter-spacing: -0.03em;
-  line-height: 170%;
-  color: var(--c-black);
+  letter-spacing: 0;
+  line-height: 1.6;
+  color: var(--ink);
 }
 
+/* Button and inline labels. */
 .t-label {
-  /* xipzoy — Nunito 700 · 16 · -0.3px · 170% */
-  font-family: var(--font-nunito), "Nunito", sans-serif;
+  font-family: var(--font-rounded);
   font-weight: 700;
   font-size: 16px;
-  letter-spacing: -0.3px;
-  line-height: 170%;
+  letter-spacing: 0.01em;
+  line-height: 1.5;
 }
 
 .t-announce {
-  /* 1de02mh — Nunito 700 · 18 · 170% · #fff */
-  font-family: var(--font-nunito), "Nunito", sans-serif;
+  font-family: var(--font-rounded);
   font-weight: 700;
-  font-size: 18px;
-  line-height: 170%;
-  color: var(--c-white);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--inky-blue);
 }
 
+/* Eyebrow — kicker above a section title. Bold, UPPERCASE, tracked. */
 .t-tiny {
-  /* 1diidhj — Nunito 500 · 14 / 10 · -0.3px · 170% */
-  font-family: var(--font-nunito), "Nunito", sans-serif;
-  font-weight: 500;
-  font-size: 14px;
-  letter-spacing: -0.3px;
-  line-height: 170%;
-}
-
-@media (max-width: 1199.98px) {
-  .t-tiny {
-    font-size: 10px;
-  }
+  font-family: var(--font-rounded);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.14em;
+  line-height: 1.2;
+  text-transform: uppercase;
 }
 
 /* Alignment overrides — declared after the type scale so they win. */

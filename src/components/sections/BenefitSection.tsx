@@ -5,21 +5,22 @@ import Accordion from "@/components/ui/Accordion";
 import { img } from "@/data/site";
 import styles from "./BenefitSection.module.css";
 
+/* The school's own values, in its own words. */
 const pillars = [
   {
-    title: "Early Learning Programs",
-    body: "Structured activities designed to develop essential academic and social skills.",
-    color: "var(--c-green)",
+    title: "Christian character",
+    body: "Worship, prayer and plain honesty are part of the ordinary school day — never an add-on.",
+    color: "var(--fruity-green-20)",
   },
   {
-    title: "Safe & Supportive Environment",
-    body: "A secure, caring campus where every child is seen, heard, and encouraged.",
-    color: "var(--c-purple)",
+    title: "Teamwork & diversity",
+    body: "Children come to us from many homes and backgrounds. Here they learn to work together, and that difference is welcome.",
+    color: "var(--blue-sky-20)",
   },
   {
-    title: "Child-Centered Approach",
-    body: "Learning shaped around each child’s pace, curiosity, and personality.",
-    color: "var(--c-amber)",
+    title: "Accountability & excellence",
+    body: "We hold ourselves to every child's progress, and we tell you honestly how your child is doing.",
+    color: "var(--yellow-banana-20)",
   },
 ];
 
@@ -42,27 +43,37 @@ export default function BenefitSection() {
               <SplitText
                 as="h2"
                 className={`t-h2 ta-start ${styles.heading}`}
-                text="Building bright futures through joyful learning"
+                text="Holistic education, in a safe and God-fearing place"
               />
               <Appear y={30} delay={0.1}>
                 <p className="t-body">
-                  At Bloomy, we create a safe, inspiring, and playful environment where children grow
-                  with confidence. Our programs are designed to nurture creativity, &amp; emotional
-                  development all while making learning fun.
+                  We teach the whole child — mind, body, character and faith. From Daycare through
+                  Kindergarten to Primary, children are known by name, kept safe, and given room to
+                  explore, ask and try.
                 </p>
               </Appear>
             </div>
 
             <Appear className={styles.features} y={30} delay={0.15}>
               <div className={styles.feature}>
-                <h5 className="t-h5">👩‍🏫</h5>
-                <h5 className="t-h5">Experienced Educators</h5>
-                <p className="t-small">Certified teachers focused on every child’s growth.</p>
+                <span className={styles.featureIcon}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="/brand/icons/children-inky-banana.svg" alt="" />
+                </span>
+                <h5 className="t-h5">Children of every background</h5>
+                <p className="t-small">
+                  Diversity and teamwork are in our name, and in the way every class is run.
+                </p>
               </div>
               <div className={styles.feature}>
-                <h5 className="t-h5">🎨</h5>
-                <h5 className="t-h5">Play-Based Learning</h5>
-                <p className="t-small">Structured learning blended with creative play.</p>
+                <span className={styles.featureIcon}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src="/brand/icons/puzzle-inky-banana.svg" alt="" />
+                </span>
+                <h5 className="t-h5">Innovativeness</h5>
+                <p className="t-small">
+                  We look for the way in that works for each child, not the one that suits us.
+                </p>
               </div>
             </Appear>
           </div>
@@ -73,7 +84,7 @@ export default function BenefitSection() {
             <SplitText
               as="h2"
               className={`t-h2 ta-start ${styles.heading}`}
-              text="A foundation built for bright beginnings"
+              text="What we hold ourselves to"
             />
             <Accordion items={pillars} />
           </Appear>

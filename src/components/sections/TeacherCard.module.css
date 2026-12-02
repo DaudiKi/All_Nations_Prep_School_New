@@ -7,7 +7,7 @@
   gap: 12px;
   width: 100%;
   padding: 20px;
-  border-radius: 16px;
+  border-radius: var(--radius-tile);
   background-color: var(--c-lilac);
   overflow: hidden;
   transition: transform 0.5s var(--ease-framer);

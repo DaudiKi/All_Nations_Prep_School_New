@@ -13,7 +13,7 @@
   width: 100%;
   aspect-ratio: 1.10766;
   overflow: hidden;
-  border-radius: 16px;
+  border-radius: var(--radius-tile);
 }
 
 .media[data-tall="true"] {
