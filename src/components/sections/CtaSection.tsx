@@ -14,21 +14,28 @@ export default function CtaSection() {
     <section className={styles.section} aria-label="Call to action">
       <Appear className={styles.container} y={30} scale={0.9} duration={0.8}>
         <div className={styles.card}>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className={styles.cardBg} src={img("5VGBx6yTjHgUVu1aVYI4E4mY.png")} alt="" />
-
           <div className={styles.inner}>
+            {/*
+              The lilac shape with its diagonal edge backs the inner 83% block,
+              which the card pushes to the right — not the whole card. Putting it
+              on the card stretched the diagonal across the full width.
+            */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img className={styles.innerBg} src={img("5VGBx6yTjHgUVu1aVYI4E4mY.png")} alt="" />
+
             <Appear className={styles.content} y={30} delay={0.1}>
-              <div className={styles.titleBlock}>
-                <p className="t-label" style={{ color: "var(--c-black)" }}>
-                  Let’s Connect
+              {/* The label, heading and lede sit together at 16px; only the
+                  button is 40px away. */}
+              <div className={styles.copy}>
+                <div className={styles.titleBlock}>
+                  <p className={`t-body-lg ${styles.label}`}>Let’s Connect</p>
+                  <SplitText as="h2" className={`t-h2 ta-start ${styles.title}`} text="Give Your Child a Bright Beginning" />
+                </div>
+                <p className={`t-small ${styles.lede}`}>
+                  Looking to give your child a joyful and nurturing start? Bloomy is now enrolling for
+                  the upcoming academic session!
                 </p>
-                <SplitText as="h2" className={`t-h2 ta-start ${styles.title}`} text="Give Your Child a Bright Beginning" />
               </div>
-              <p className={styles.lede}>
-                Looking to give your child a joyful and nurturing start? Bloomy is now enrolling for
-                the upcoming academic session!
-              </p>
               <Button href="/contact" label="Enroll Your Child" />
             </Appear>
           </div>

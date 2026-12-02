@@ -27,17 +27,18 @@
   overflow: hidden;
 }
 
-.cardBg {
+.innerBg {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
+  border-radius: inherit;
   object-fit: fill;
+  object-position: center;
 }
 
 .inner {
   position: relative;
-  z-index: 2;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -46,6 +47,9 @@
 }
 
 .content {
+  /* Positioned, like the export's Main Content: the background image is
+     absolute, so a static column would paint underneath it. */
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -72,7 +76,6 @@
   left: -142px;
   width: 33%;
   height: auto;
-  z-index: 1;
 }
 
 .sparkle {
@@ -81,7 +84,7 @@
   right: 75px;
   width: 80px;
   height: auto;
-  z-index: 2;
+  z-index: 1;
 }
 
 .corner {
@@ -90,7 +93,6 @@
   right: 0;
   width: 240px;
   height: auto;
-  z-index: 1;
 }
 
 @media (max-width: 1199.98px) {
@@ -150,15 +152,21 @@
   }
 }
 
-/*
- * The supporting line uses the 16px/500 style, not the 18px body style —
- * measured straight off the Framer export at a 1440px viewport.
- */
-.lede {
-  font-family: var(--font-nunito), "Nunito", sans-serif;
-  font-weight: 500;
-  font-size: 16px;
-  letter-spacing: 0;
-  line-height: 170%;
+/* The label, heading and lede are one group; the button sits 40px below it. */
+.copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  width: 100%;
+}
+
+/* 20px/500 in the export, full width — not the 16px/700 label style. */
+.label {
+  width: 100%;
   color: var(--c-black);
+}
+
+.lede {
+  width: 100%;
 }
