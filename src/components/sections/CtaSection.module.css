@@ -149,3 +149,16 @@
     width: 140px;
   }
 }
+
+/*
+ * The supporting line uses the 16px/500 style, not the 18px body style —
+ * measured straight off the Framer export at a 1440px viewport.
+ */
+.lede {
+  font-family: var(--font-nunito), "Nunito", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 170%;
+  color: var(--c-black);
+}

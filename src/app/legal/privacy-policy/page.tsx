@@ -77,16 +77,16 @@ export default function PrivacyPolicyPage() {
         <div className={styles.inner}>
           {sections.map((section, i) => (
             <Appear className={styles.block} key={section.heading} y={30} delay={i * 0.03} amount={0.1}>
-              <h4 className="t-h4">{section.heading}</h4>
+              <h3 className="t-h3">{section.heading}</h3>
               {section.body.map((p) => (
-                <p className="t-body" key={p}>
+                <p className={styles.body} key={p}>
                   {p}
                 </p>
               ))}
               {section.bullets ? (
                 <ul className={styles.list}>
                   {section.bullets.map((b) => (
-                    <li className="t-body" key={b}>
+                    <li className={styles.body} key={b}>
                       {b}
                     </li>
                   ))}

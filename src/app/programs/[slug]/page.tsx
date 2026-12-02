@@ -68,7 +68,7 @@ export default async function ProgramDetailPage({ params }: Params) {
               <p className="t-body">{approach.body}</p>
               <ul className={styles.list}>
                 {approach.bullets.map((b) => (
-                  <li className="t-body" key={b}>
+                  <li key={b}>
                     {b}
                   </li>
                 ))}
@@ -96,7 +96,7 @@ export default async function ProgramDetailPage({ params }: Params) {
               ))}
               <ul className={styles.list}>
                 {steps.bullets.map((b) => (
-                  <li className="t-body" key={b}>
+                  <li key={b}>
                     {b}
                   </li>
                 ))}

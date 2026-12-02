@@ -1,18 +1,22 @@
+/* The export runs the legal copy at the full container width, 16px type and
+   16px between blocks — not a narrow 816px measure. */
 .legal {
   position: relative;
   display: flex;
+  align-items: center;
   justify-content: center;
+  gap: 10px;
   width: 100%;
-  padding: 120px 30px;
+  padding: 100px 30px;
   background-color: var(--c-white);
 }
 
 .inner {
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: 16px;
   width: 100%;
-  max-width: 816px;
+  max-width: var(--container);
 }
 
 .block {
@@ -21,11 +25,19 @@
   gap: 16px;
 }
 
+.body {
+  font-family: var(--font-nunito), "Nunito", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  letter-spacing: -0.3px;
+  line-height: 170%;
+  color: var(--c-grey);
+}
+
 .list {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  padding-left: 22px;
+  display: block;
+  width: 100%;
+  padding-left: 17.8px;
   list-style: disc;
 }
 

@@ -25,7 +25,7 @@ export default function CtaSection() {
                 </p>
                 <SplitText as="h2" className={`t-h2 ta-start ${styles.title}`} text="Give Your Child a Bright Beginning" />
               </div>
-              <p className="t-body">
+              <p className={styles.lede}>
                 Looking to give your child a joyful and nurturing start? Bloomy is now enrolling for
                 the upcoming academic session!
               </p>

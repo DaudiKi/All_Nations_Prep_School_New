@@ -30,7 +30,7 @@ export default function BlogPage() {
 
       <section className={styles.blog} aria-label="Blog posts">
         <div className={styles.inner}>
-          <Appear y={30} amount={0.05}>
+          <Appear className={styles.featuredWrap} y={30} amount={0.05}>
             <Link
               className={styles.featured}
               href={`/blog/${featured.slug}`}

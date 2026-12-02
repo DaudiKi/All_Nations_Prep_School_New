@@ -16,10 +16,16 @@
   max-width: var(--container);
 }
 
+/* `.inner` centres its children, so the reveal wrapper needs its own width
+   or the card collapses to its content. */
+.featuredWrap {
+  width: 100%;
+}
+
 .featured {
   display: flex;
   align-items: center;
-  gap: 40px;
+  gap: 64px;
   width: 100%;
   padding: 30px;
   border-radius: 16px;

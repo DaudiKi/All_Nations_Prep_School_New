@@ -3,6 +3,7 @@ import Appear from "@/components/motion/Appear";
 import Drift from "@/components/motion/Drift";
 import SplitText from "@/components/motion/SplitText";
 import ContactForm from "@/components/sections/ContactForm";
+import CtaSection from "@/components/sections/CtaSection";
 import PageHero from "@/components/sections/PageHero";
 import WaveDivider from "@/components/sections/WaveDivider";
 import Button from "@/components/ui/Button";
@@ -140,6 +141,8 @@ export default function ContactPage() {
           <WaveDivider variant="hill" />
         </div>
       </section>
+
+      <CtaSection />
     </>
   );
 }

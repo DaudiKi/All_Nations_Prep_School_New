@@ -16,7 +16,7 @@ export default function TestimonialCard({
           <StarIcon key={i} className={styles.star} />
         ))}
       </div>
-      <p className="t-body-med">{item.quote}</p>
+      <p className="t-small">{item.quote}</p>
       <div className={styles.author}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={item.avatar} alt="" />
