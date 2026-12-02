@@ -29,12 +29,25 @@
 .deco1 {
   top: 4%;
   left: 4%;
-  aspect-ratio: 0.6978947368421052;
 }
 
 .deco2 {
   top: 22%;
   left: 99%;
+}
+
+/* The drifting artwork inside each positioned slot. */
+.deco {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.deco1 .deco {
+  aspect-ratio: 0.6978947368421052;
+}
+
+.deco2 .deco {
   aspect-ratio: 0.7020408163265306;
 }
 

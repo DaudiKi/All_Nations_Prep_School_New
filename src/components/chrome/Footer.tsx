@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import Appear from "@/components/motion/Appear";
+import Drift from "@/components/motion/Drift";
 import { MailIcon, PhoneIcon, PinIcon, SocialIcon } from "@/components/ui/Icons";
 import { footerMenus, site, socials } from "@/data/site";
 import styles from "./Footer.module.css";
@@ -13,7 +14,12 @@ export default function Footer() {
           <div className={styles.brand}>
             <div className={styles.brandHead}>
               <Link className={styles.logo} href="/" aria-label={`${site.name} home`}>
-                <Image src={site.logoMarkLight} alt="" width={45} height={45} unoptimized />
+                <Drift
+                  className={styles.logoMark}
+                  src={site.logoMarkLight}
+                  to={{ rotate: 360 }}
+                  mode="loop"
+                />
                 <Image src={site.logoWordLight} alt={site.name} width={148} height={41} unoptimized />
               </Link>
               <p className="t-small">{site.tagline}</p>

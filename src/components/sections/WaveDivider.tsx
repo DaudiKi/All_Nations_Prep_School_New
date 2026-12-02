@@ -8,7 +8,6 @@ type WaveDividerProps = {
   /** Flip the strip upside down (used where the wave hangs from above). */
   flip?: boolean;
   reverse?: boolean;
-  duration?: number;
   /** Background showing through behind the strip. */
   background?: string;
 };
@@ -21,14 +20,13 @@ export default function WaveDivider({
   variant = "cloud",
   flip = false,
   reverse = false,
-  duration = 40,
   background = "transparent",
 }: WaveDividerProps) {
   const wave = waves[variant];
 
   return (
     <div className={styles.wrap} style={{ background }}>
-      <Ticker direction="horizontal" duration={duration} reverse={reverse} repeat={2}>
+      <Ticker direction="horizontal" velocity={40} reverse={reverse} repeat={2}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           className={styles.strip}

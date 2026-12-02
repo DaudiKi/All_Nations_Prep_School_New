@@ -210,3 +210,10 @@
     gap: 12px;
   }
 }
+
+/* The pinwheel in the wordmark turns slowly, as in the design. */
+.logoMark {
+  flex: none;
+  width: 45px;
+  height: 45px;
+}

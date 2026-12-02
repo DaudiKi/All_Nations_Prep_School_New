@@ -1,7 +1,8 @@
 import Appear from "@/components/motion/Appear";
+import Drift from "@/components/motion/Drift";
 import SplitText from "@/components/motion/SplitText";
 import Button from "@/components/ui/Button";
-import { FRAMER } from "@/data/site";
+import { img } from "@/data/site";
 import styles from "./CtaSection.module.css";
 
 /**
@@ -14,7 +15,7 @@ export default function CtaSection() {
       <Appear className={styles.container} y={30} scale={0.9} duration={0.8}>
         <div className={styles.card}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className={styles.cardBg} src={`${FRAMER}/5VGBx6yTjHgUVu1aVYI4E4mY.png`} alt="" />
+          <img className={styles.cardBg} src={img("5VGBx6yTjHgUVu1aVYI4E4mY.png")} alt="" />
 
           <div className={styles.inner}>
             <Appear className={styles.content} y={30} delay={0.1}>
@@ -33,11 +34,15 @@ export default function CtaSection() {
           </div>
 
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className={styles.kid} src={`${FRAMER}/PzxjtzFXPwAoVTJi8QORcFDRw.png`} alt="" />
+          <img className={styles.kid} src={img("PzxjtzFXPwAoVTJi8QORcFDRw.png")} alt="" />
+<Drift
+            className={styles.sparkle}
+            src={img("0mOuRBxsXQ3DUi47WJAsPsvML4.png")}
+            to={{ y: 15, scale: 0.8 }}
+            duration={5}
+          />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className={styles.sparkle} src={`${FRAMER}/0mOuRBxsXQ3DUi47WJAsPsvML4.png`} alt="" />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className={styles.corner} src={`${FRAMER}/rTmLCEcl14z55LSISRGyNm8aoIg.png`} alt="" />
+          <img className={styles.corner} src={img("rTmLCEcl14z55LSISRGyNm8aoIg.png")} alt="" />
         </div>
       </Appear>
     </section>

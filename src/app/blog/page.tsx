@@ -6,7 +6,7 @@ import CtaSection from "@/components/sections/CtaSection";
 import PageHero from "@/components/sections/PageHero";
 import WaveDivider from "@/components/sections/WaveDivider";
 import { posts } from "@/data/blog";
-import { FRAMER } from "@/data/site";
+import { img } from "@/data/site";
 import styles from "./blog.module.css";
 
 export const metadata: Metadata = {
@@ -23,7 +23,9 @@ export default function BlogPage() {
       <PageHero
         title="Bloomy Blog"
         subtitle="Insights, tips, and practical ideas to support your child’s early learning journey, helping them grow with confidence, curiosity, and a strong foundation for future success."
-        badge={`${FRAMER}/xarCGu0Sc24tclIratOx58Dw.svg`}
+        badge={img("xarCGu0Sc24tclIratOx58Dw.svg")}
+        width={{ desktop: 719, tablet: 559, phone: 429 }}
+        badgeDrift={{ x: 50, y: 10, duration: 5, mode: "mirror" }}
       />
 
       <section className={styles.blog} aria-label="Blog posts">
@@ -60,7 +62,7 @@ export default function BlogPage() {
         </div>
       </section>
 
-      <WaveDivider variant="hill" duration={60} />
+      <WaveDivider variant="hill" />
       <CtaSection />
     </>
   );

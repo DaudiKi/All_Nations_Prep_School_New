@@ -23,14 +23,21 @@
   max-width: none;
 }
 
-.badge {
+/* The badge's slot carries the placement; the badge itself carries the drift. */
+.badgeSlot {
   position: absolute;
-  top: 88%;
-  left: 9%;
+  top: var(--badge-top, 88%);
+  bottom: var(--badge-bottom, auto);
+  left: var(--badge-left, 9%);
   z-index: 1;
-  width: 127px;
+  width: var(--badge-w, 127px);
+  transform: var(--badge-transform, translate(-50%, -50%));
+}
+
+.badge {
+  display: block;
+  width: 100%;
   height: auto;
-  transform: translate(-50%, -50%);
 }
 
 .container {
@@ -41,8 +48,14 @@
   align-items: center;
   justify-content: flex-start;
   gap: 16px;
+  flex: 1 1 0;
+  width: 1px;
+  max-width: var(--hero-w, 566px);
+}
+
+.subtitleWrap {
   width: 100%;
-  max-width: 566px;
+  max-width: var(--hero-sub-w, none);
 }
 
 .title {
@@ -62,11 +75,11 @@
     right: -200px;
     width: calc(100% + 400px);
   }
-  .badge {
-    width: 109px;
+  .badgeSlot {
+    width: var(--badge-w-tablet, var(--badge-w, 109px));
   }
   .container {
-    max-width: 448px;
+    max-width: var(--hero-w-tablet, var(--hero-w, 448px));
   }
 }
 
@@ -79,12 +92,13 @@
     right: -250px;
     width: calc(100% + 500px);
   }
-  .badge {
-    width: 72px;
-    top: 92%;
-    left: 14%;
+  .badgeSlot {
+    display: none;
   }
   .container {
-    max-width: 301px;
+    max-width: var(--hero-w-phone, var(--hero-w-tablet, var(--hero-w, 301px)));
+  }
+  .subtitleWrap {
+    max-width: none;
   }
 }

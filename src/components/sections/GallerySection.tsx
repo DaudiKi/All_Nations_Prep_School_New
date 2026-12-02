@@ -1,4 +1,5 @@
 import Appear from "@/components/motion/Appear";
+import Drift from "@/components/motion/Drift";
 import SplitText from "@/components/motion/SplitText";
 import { gallery } from "@/data/content";
 import styles from "./GallerySection.module.css";
@@ -20,10 +21,18 @@ export default function GallerySection() {
   return (
     <section className={styles.section} aria-label="Image gallery">
       <div className={styles.container}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className={styles.markLeft} src={gallery.logoLeft} alt="" />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className={styles.markRight} src={gallery.logoRight} alt="" />
+<Drift
+          className={styles.markLeft}
+          src={gallery.logoLeft}
+          to={{ y: -50, scale: 0.8 }}
+          duration={5}
+        />
+        <Drift
+          className={styles.markRight}
+          src={gallery.logoRight}
+          to={{ y: 50 }}
+          duration={5}
+        />
 
         <SplitText as="h2" className={`t-h2 ${styles.title}`} text={gallery.title} />
 

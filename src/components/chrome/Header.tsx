@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
+import Drift from "@/components/motion/Drift";
 import Button from "@/components/ui/Button";
 import { PhoneIcon } from "@/components/ui/Icons";
 import { FRAMER_EASE } from "@/components/motion/easing";
@@ -50,7 +51,12 @@ export default function Header() {
       <nav className={styles.nav} aria-label="Main">
         <div className={styles.navInner}>
           <Link className={styles.logo} href="/" aria-label={`${site.name} home`}>
-            <Image src={site.logoMark} alt="" width={36} height={36} unoptimized priority />
+            <Drift
+              className={styles.logoMark}
+              src={site.logoMark}
+              to={{ rotate: 360 }}
+              mode="loop"
+            />
             <Image
               className={styles.wordmark}
               src={site.logoWord}

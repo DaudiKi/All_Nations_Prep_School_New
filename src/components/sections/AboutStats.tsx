@@ -1,43 +1,50 @@
 import Appear from "@/components/motion/Appear";
+import Drift from "@/components/motion/Drift";
 import SplitText from "@/components/motion/SplitText";
 import Counter from "@/components/ui/Counter";
 import { CertificateIcon } from "@/components/ui/Icons";
-import { FRAMER } from "@/data/site";
+import { img } from "@/data/site";
 import styles from "./AboutStats.module.css";
 
-const StatCard = ({
+/**
+ * One statistic: a card whose dashed-outlined artwork is its background,
+ * overlapping the left edge of the photograph beside it.
+ */
+const Stat = ({
   to,
   suffix,
   label,
-  illustration,
+  photo,
+  gap = false,
 }: {
   to: number;
   suffix: string;
   label: string;
-  illustration: string;
+  photo: string;
+  gap?: boolean;
 }) => (
-  <div className={styles.statGroup}>
-    <div className={styles.statCard}>
+  <div className={styles.half} data-gap={gap ? "true" : "false"}>
+    <div className={styles.card}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className={styles.statBg} src={`${FRAMER}/fSFfemaYzfOCuJCFaAXlmrf8SA.png`} alt="" />
-      <span className={styles.statIcon}>
+      <img className={styles.cardBg} src={img("fSFfemaYzfOCuJCFaAXlmrf8SA.png")} alt="" />
+      <span className={styles.icon}>
         <CertificateIcon />
       </span>
-      <div className={styles.statText}>
-        <p className={`t-h2 ${styles.statNumber}`}>
+      <div className={styles.text}>
+        <p className={`t-h2 ${styles.number}`}>
           <Counter to={to} suffix={suffix} />
         </p>
         <p className="t-body">{label}</p>
       </div>
     </div>
     {/* eslint-disable-next-line @next/next/no-img-element */}
-    <img className={styles.statArt} src={illustration} alt="" />
+    <img className={styles.photo} src={photo} alt="" />
   </div>
 );
 
 /**
- * "A Place Where Little Dreams Begin" — the intro panel with the two
- * illustrated statistic cards either side of the central photograph.
+ * "A Place Where Little Dreams Begin" — the intro, then the illustrated panel
+ * carrying the two statistics.
  */
 export default function AboutStats() {
   return (
@@ -56,31 +63,41 @@ export default function AboutStats() {
         <Appear className={styles.panelWrap} y={30}>
           <div className={styles.panel}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className={styles.panelBg} src={`${FRAMER}/icqx0grmVS5Hdk8dRnZk77ZrBI.png`} alt="" />
-
-            <StatCard
+            <img className={styles.panelBg} src={img("icqx0grmVS5Hdk8dRnZk77ZrBI.png")} alt="" />
+            <Stat
               to={15}
               suffix="+"
               label="Years of Excellence"
-              illustration={`${FRAMER}/UfE5kMk7yunMK7vA3kqT3Rua7hI.png`}
+              photo={img("UfE5kMk7yunMK7vA3kqT3Rua7hI.png")}
             />
-
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className={styles.centreArt} src={`${FRAMER}/aZmSKaTDGnzLSsetY2OVijtMH8.png`} alt="" />
-
-            <StatCard
-              to={2}
+            <Stat
+              to={5}
               suffix="k+"
               label="Happy Students"
-              illustration={`${FRAMER}/HUWblIbnBeTTBS3qkgYdUXpZxQ.png`}
+              photo={img("HUWblIbnBeTTBS3qkgYdUXpZxQ.png")}
+              gap
             />
           </div>
-
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className={styles.deco1} src={`${FRAMER}/qBmY3JaYy9zp7z4moB38kL0hGo.png`} alt="" />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className={styles.deco2} src={`${FRAMER}/0mOuRBxsXQ3DUi47WJAsPsvML4.png`} alt="" />
         </Appear>
+
+        {/* Confetti, bird and sun, each bobbing on its own ten-second loop. */}
+        <Drift
+          className={styles.confetti}
+          src={img("aZmSKaTDGnzLSsetY2OVijtMH8.png")}
+          to={{ x: 0, y: 15, scale: 0.8 }}
+        />
+        <span className={styles.birdSlot}>
+          <Drift
+            className={styles.deco}
+            src={img("qBmY3JaYy9zp7z4moB38kL0hGo.png")}
+            to={{ x: 25, y: 15, scale: 0.8 }}
+          />
+        </span>
+        <Drift
+          className={styles.sun}
+          src={img("0mOuRBxsXQ3DUi47WJAsPsvML4.png")}
+          to={{ x: 0, y: 15, scale: 0.8 }}
+        />
       </div>
     </section>
   );

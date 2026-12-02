@@ -1,8 +1,9 @@
 import Appear from "@/components/motion/Appear";
+import Drift from "@/components/motion/Drift";
 import SplitText from "@/components/motion/SplitText";
 import TeacherCard from "./TeacherCard";
 import { featuredTeachers } from "@/data/content";
-import { FRAMER } from "@/data/site";
+import { img } from "@/data/site";
 import styles from "./TeacherSection.module.css";
 
 /**
@@ -13,10 +14,22 @@ export default function TeacherSection() {
   return (
     <section className={styles.section} aria-label="Teaching team">
       <div className={styles.container}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className={styles.deco1} src={`${FRAMER}/w7XnwO5gj3TTVffhkPzCJGT5OM.png`} alt="" />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className={styles.deco2} src={`${FRAMER}/9GF0Y7zzNo3bcLjbpeY9YnNnOE.png`} alt="" />
+<span className={styles.deco1}>
+          <Drift
+            className={styles.deco}
+            src={img("w7XnwO5gj3TTVffhkPzCJGT5OM.png")}
+            to={{ y: 60 }}
+            duration={7}
+          />
+        </span>
+        <span className={styles.deco2}>
+          <Drift
+            className={styles.deco}
+            src={img("9GF0Y7zzNo3bcLjbpeY9YnNnOE.png")}
+            to={{ x: 10, y: -50 }}
+            duration={7}
+          />
+        </span>
 
         <SplitText as="h2" className={`t-h2 ${styles.title}`} text="Guiding Little Minds With Care" />
 

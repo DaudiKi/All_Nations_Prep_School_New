@@ -1,7 +1,8 @@
 import Appear from "@/components/motion/Appear";
+import Drift from "@/components/motion/Drift";
 import SplitText from "@/components/motion/SplitText";
 import Accordion from "@/components/ui/Accordion";
-import { FRAMER } from "@/data/site";
+import { img } from "@/data/site";
 import styles from "./BenefitSection.module.css";
 
 const pillars = [
@@ -33,7 +34,7 @@ export default function BenefitSection() {
         <div className={styles.block}>
           <Appear className={styles.media} y={30}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`${FRAMER}/9HX1CNsxDla7wAvIpFX7MgAC74.png`} alt="" />
+            <img src={img("9HX1CNsxDla7wAvIpFX7MgAC74.png")} alt="" />
           </Appear>
 
           <div className={styles.text}>
@@ -79,9 +80,21 @@ export default function BenefitSection() {
 
           <Appear className={styles.media} y={30} delay={0.1}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`${FRAMER}/AgadltgZTI3Y65hDroldEw7rMM.png`} alt="" />
+            <img src={img("AgadltgZTI3Y65hDroldEw7rMM.png")} alt="" />
           </Appear>
         </div>
+
+        {/* The paint blob top-left and the confetti spilling off the bottom-right. */}
+        <Drift
+          className={styles.blob}
+          src={img("V8Ciw8C0BcGO2x1YoGeJ1H27TP8.png")}
+          to={{ x: -25, y: 15, scale: 0.8 }}
+        />
+        <Drift
+          className={styles.confetti}
+          src={img("5YYFGfzRc2yeu7uuMw0Xyodz2Xg.png")}
+          to={{ x: -25, y: 15, scale: 0.8 }}
+        />
       </div>
     </section>
   );

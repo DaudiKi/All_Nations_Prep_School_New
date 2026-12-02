@@ -9,6 +9,14 @@
   display: flex;
   flex: none;
   will-change: transform;
+  animation-duration: var(--ticker-duration);
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+/* Hovering slows the travel, as the design's ticker does. */
+.ticker:hover .lane {
+  animation-duration: calc(var(--ticker-duration) * var(--ticker-hover));
 }
 
 .track {
@@ -24,14 +32,11 @@
 .ticker[data-direction="horizontal"] .lane {
   flex-direction: row;
   align-items: flex-end;
-  animation: scroll-x var(--ticker-duration) linear infinite;
+  animation-name: scroll-x;
 }
 .ticker[data-direction="horizontal"] .track {
   flex-direction: row;
   align-items: flex-end;
-}
-.ticker[data-direction="horizontal"][data-reverse="true"] .lane {
-  animation-direction: reverse;
 }
 
 /* --- vertical --- */
@@ -47,13 +52,14 @@
   flex-direction: column;
   align-items: center;
   height: max-content;
-  animation: scroll-y var(--ticker-duration) linear infinite;
+  animation-name: scroll-y;
 }
 .ticker[data-direction="vertical"] .track {
   flex-direction: column;
   align-items: center;
 }
-.ticker[data-direction="vertical"][data-reverse="true"] .lane {
+
+.ticker[data-reverse="true"] .lane {
   animation-direction: reverse;
 }
 
@@ -62,7 +68,7 @@
     transform: translateX(0);
   }
   to {
-    transform: translateX(calc(-50% - var(--ticker-gap) / 2));
+    transform: translateX(calc(var(--ticker-distance) * -1));
   }
 }
 
@@ -71,7 +77,7 @@
     transform: translateY(0);
   }
   to {
-    transform: translateY(calc(-50% - var(--ticker-gap) / 2));
+    transform: translateY(calc(var(--ticker-distance) * -1));
   }
 }
 

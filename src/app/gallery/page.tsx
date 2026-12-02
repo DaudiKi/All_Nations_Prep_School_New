@@ -3,7 +3,6 @@ import CtaSection from "@/components/sections/CtaSection";
 import GallerySection from "@/components/sections/GallerySection";
 import PageHero from "@/components/sections/PageHero";
 import WaveDivider from "@/components/sections/WaveDivider";
-import { FRAMER } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Our Gallery",
@@ -16,10 +15,10 @@ export default function GalleryPage() {
       <PageHero
         title="Our Gallery"
         subtitle="Capturing joyful moments, creativity, and learning at Bloomy."
-        badge={`${FRAMER}/xarCGu0Sc24tclIratOx58Dw.svg`}
+        width={{ desktop: 680 }}
       />
       <GallerySection />
-      <WaveDivider variant="hill" duration={60} />
+      <WaveDivider variant="hill" />
       <CtaSection />
     </>
   );

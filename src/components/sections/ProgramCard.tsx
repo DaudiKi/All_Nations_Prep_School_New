@@ -1,5 +1,5 @@
 import Button from "@/components/ui/Button";
-import DashedGrid from "@/components/ui/DashedGrid";
+import DashedBorderOverlay from "@/components/ui/DashedBorderOverlay";
 import Ticker from "@/components/ui/Ticker";
 import type { Program } from "@/data/programs";
 import styles from "./ProgramCard.module.css";
@@ -22,7 +22,7 @@ export default function ProgramCard({
       style={{ backgroundColor: program.bg }}
       aria-label="Program service"
     >
-      <DashedGrid radius={16} rows={4} columns={7} color="rgba(0, 0, 0, 0.07)" />
+      <DashedBorderOverlay borderColor={program.accent} borderRadius={16} borderWidth={2} speed={0.4} />
 
       <div className={styles.media}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -30,12 +30,12 @@ export default function ProgramCard({
       </div>
 
       <div className={`${styles.rule} ${styles.ruleV}`}>
-        <Ticker direction="vertical" duration={14} gap={4} repeat={48}>
+        <Ticker direction="vertical" velocity={20} gap={4} repeat={48}>
           <span className={styles.dashV} style={{ backgroundColor: program.accent }} />
         </Ticker>
       </div>
       <div className={`${styles.rule} ${styles.ruleH}`}>
-        <Ticker direction="horizontal" duration={14} gap={4} repeat={48}>
+        <Ticker direction="horizontal" velocity={20} gap={4} repeat={48}>
           <span className={styles.dashH} style={{ backgroundColor: program.accent }} />
         </Ticker>
       </div>

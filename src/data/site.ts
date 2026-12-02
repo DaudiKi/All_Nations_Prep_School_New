@@ -1,4 +1,97 @@
+/** Original CDN, still used for the handful of assets not bundled locally. */
 export const FRAMER = "https://framerusercontent.com/images";
+
+/**
+ * The artwork that ships with the project, served from `public/img`.
+ * Everything else falls back to the CDN the design originally pulled from.
+ */
+const LOCAL_IMAGES = new Set([
+  "0NztCBS3yHRaYQYN1kDwEXYNfTs.jpg",
+  "0XQujzFPB2tby8CldEX5ITajPA.jpg",
+  "2umzIm7iC3ZMnj8RHELhJSGpad0.jpg",
+  "309UjyYI3umaDK4LYUkawD8KZ1I.png",
+  "3sNZEXpw37aMPQpGsC5MY6GDplU.png",
+  "4LBkfXTwLTZlJJkiPKZ6sG6LS4.png",
+  "4XOtiKI6iCscNEmb0mGy9XI04A.png",
+  "5Kg7FgcNN05PNOr6x9hRAfgTeKM.png",
+  "5VGBx6yTjHgUVu1aVYI4E4mY-f83ea15f754c78.png",
+  "5wW5dGHvVnG9DrWJs9Ex7p0FsQ.svg",
+  "5xiclRFD2LSkkWhyHqyVdVbw8.svg",
+  "6D6m8atVpiIPYwYa4NrwjxE0.png",
+  "6fwXWOGRpkOziZLVEDqVWeagf1c.svg",
+  "7tRCalcnFTIO3HM3ceeJ05HeLZU.png",
+  "8UaQWRFgO5WyJY2n2ckllqYWu9s.png",
+  "9EUgn8maGWMX5Y6zXxg6xvI.jpg",
+  "9GF0Y7zzNo3bcLjbpeY9YnNnOE.png",
+  "9HX1CNsxDla7wAvIpFX7MgAC74-943be7dc54951.png",
+  "AgadltgZTI3Y65hDroldEw7rMM.png",
+  "B0kvQQIlK5XgY1Uw9rt6dIclw.png",
+  "CNVuhatHFZmXSdbsObzJpbrPC8.jpg",
+  "CvDzuxWtH6tnYbXnnGRctJK3h4.png",
+  "DlEkyYrDcKG8y9LL9WweeXb0Ho.png",
+  "FCaEORe4cnpLOpjQuQiQb3L4eAE.png",
+  "GUResqjjdtkvv7i4FIDMNI3Yy1Y.jpg",
+  "HIBvYeGCr8v7EAaGqI8by3rcbY-f8f23c448a65f8.png",
+  "HIBvYeGCr8v7EAaGqI8by3rcbY.png",
+  "HUWblIbnBeTTBS3qkgYdUXpZxQ-1c1552ffcf8b38.png",
+  "MxmZhGb3UwlXsMiEQoXteyG8xnU.png",
+  "NIt6BYclxnJLwr2RFcpB3GykZ0.svg",
+  "NwQhc3b6bpClX9YaRfHjBfCk.jpg",
+  "PlNSKzCfy9XOYinuNkWC6RRif0.jpg",
+  "R1k7Vfbt9pB7oES03zFmWRM9tmQ.svg",
+  "R6pqd1vNQ9qFbVd05JGeWAyNJjE.png",
+  "R8H3hunZXURUULL7Uq8HUzi50M.png",
+  "S8wYOGhuYRrviKkszrpsZMw5Jo.png",
+  "SvKZYU9yCLrZCjmce92oTEFhM.png",
+  "SxXeSWAQZZK1wRlyzuHtRFBg3mE.png",
+  "TEMJqBXvQURQss9hYHtfakuYls.png",
+  "U3wZ420cAggF0drigwF9xnLfdY.jpg",
+  "UDdfush8xUxfsjTrukqKN5gVKU.png",
+  "UfE5kMk7yunMK7vA3kqT3Rua7hI-575b10610bf618.png",
+  "UfpEA4VmLBwn4cI8Qqx9oXGSNA.png",
+  "W8hVfmKKhduFSeAGFhdKsEMhBo.png",
+  "WAJCT2jSflfLDgPpW2aMQNOYQQc.jpg",
+  "Wmr16h3rPWHdQ7Fcwa3iDJ5WK4.png",
+  "WpwksoG0YPJ6F4OxoM9lFtCaY.png",
+  "XFXk5XyRvhv4OadQ82ZWLIyzMY.jpg",
+  "XtK0BuwCzxgHLOlyTiMRN2LQYw.jpg",
+  "Yssvp3Qz4jLUicHbpAyPPWK6HiQ.png",
+  "ZaLMDgN6k7kTVB54H7bLOLF0.png",
+  "cgUxHqnzsynfrQPy45i53uF2mrc.jpg",
+  "dz6Ml4S5L8BHYhKzmPHcFBp0.png",
+  "fSFfemaYzfOCuJCFaAXlmrf8SA-e5646b4209de18.png",
+  "fdUAFUjMe9vxQFESqjo7PZ7ts.png",
+  "h6mmvtSlJFwqYKRtfyLf1mn24.png",
+  "iX0LKql23jFrB8vPcaEh5Zs.png",
+  "jM45UqCvBeTrIJjniHvp5dqk40.jpg",
+  "k1aIviXPJTFgIol5ErwJHE2OSfs.png",
+  "kHBKxaPgVyX9DYLeOOzwar6kgY.jpg",
+  "mFvxVablMe0lhKOkfrk83uBBodI.png",
+  "nbtUr5ftMaQkhNIhh10G8zIoN8-748474307b2aa8.png",
+  "njN9iFmR8sA4mEWH8y4g56xfhoQ.png",
+  "nsfIMOEqPvwiITHB8f52uEgS1w.png",
+  "o4kV0rjz8VUatJ3y2WKpE0oIQc.png",
+  "oBaPb5l6gtn1y98zRh05fzFXUCI.png",
+  "oMW8x2Vgc3BmCK3Eb2Cr86CZVk.png",
+  "oPozb5aoHU6k9MWji5RaofJj17M.png",
+  "pM0U0n1cu1HatPVcykYuqwx8gk.png",
+  "sDvqSMwvt06yyfdwC7d73bZigA.png",
+  "spzCXEzQBQECFcSHhRdDfhzaFY.svg",
+  "tSBtQAWHd7mOC5yo9JlRPJhkxQ.png",
+  "tYgOKDTvIGXmZHO9cF3rQs5azI.png",
+  "tmObnur9PDV6s8oDxeisNtwuVI.png",
+  "u5TTfeOO4XtRxAajUQlH2ApjI.png",
+  "v6k3cUT7PlzVaNj8E8P04cclqn4.png",
+  "voodniBjfKRIHq9H7TEgxNwoZ7M.png",
+  "w7XnwO5gj3TTVffhkPzCJGT5OM.png",
+  "yvQN7Oiy0fncaHaiHapOtzqbZs.png",
+  "zJw4bot23FjzxfmsFS0QymU9dnA.svg",
+  "zOsYOt7juOctuLGwYzFJAXl2xcQ.jpg"
+]);
+
+/** Resolve an image file name to a local path, or to the CDN if we lack it. */
+export const img = (file: string) =>
+  LOCAL_IMAGES.has(file) ? `/img/${file}` : `${FRAMER}/${file}`;
 
 export const site = {
   name: "Bloomy",
@@ -10,10 +103,10 @@ export const site = {
   mapUrl:
     "https://www.google.com/maps/search/123+Sunshine+Street,+New+York,+NY/@40.7957336,-74.11513,12z",
   copyright: "© 2026 Bloomy Kindergarten. All Rights Reserved.",
-  logoMark: `${FRAMER}/spzCXEzQBQECFcSHhRdDfhzaFY.svg`,
-  logoWord: `${FRAMER}/5wW5dGHvVnG9DrWJs9Ex7p0FsQ.svg`,
-  logoMarkLight: `${FRAMER}/6fwXWOGRpkOziZLVEDqVWeagf1c.svg`,
-  logoWordLight: `${FRAMER}/5xiclRFD2LSkkWhyHqyVdVbw8.svg`,
+  logoMark: img("spzCXEzQBQECFcSHhRdDfhzaFY.svg"),
+  logoWord: img("5wW5dGHvVnG9DrWJs9Ex7p0FsQ.svg"),
+  logoMarkLight: img("6fwXWOGRpkOziZLVEDqVWeagf1c.svg"),
+  logoWordLight: img("5xiclRFD2LSkkWhyHqyVdVbw8.svg"),
 };
 
 export const nav = [
@@ -64,7 +157,7 @@ export const socials = [
 
 /** The scrolling wave strips that separate the sections. */
 export const waves = {
-  cloud: { src: `${FRAMER}/iX0LKql23jFrB8vPcaEh5Zs.png`, ratio: 9.411764705882353 },
-  grass: { src: `${FRAMER}/S8wYOGhuYRrviKkszrpsZMw5Jo.png`, ratio: 11.713450292397662 },
-  hill: { src: `${FRAMER}/HIBvYeGCr8v7EAaGqI8by3rcbY.png`, ratio: 11.7 },
+  cloud: { src: img("iX0LKql23jFrB8vPcaEh5Zs.png"), ratio: 9.411764705882353 },
+  grass: { src: img("S8wYOGhuYRrviKkszrpsZMw5Jo.png"), ratio: 11.713450292397662 },
+  hill: { src: img("HIBvYeGCr8v7EAaGqI8by3rcbY.png"), ratio: 11.7 },
 };

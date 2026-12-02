@@ -76,6 +76,7 @@
   aspect-ratio: 0.919093851132686;
 }
 
+/* The masked photograph. It sits below the floating artwork, as in the design. */
 .art {
   position: absolute;
   bottom: -90px;
@@ -84,7 +85,6 @@
   max-width: none;
   height: auto;
   aspect-ratio: 1.287187839305103;
-  z-index: 1;
 }
 
 .float3 {
@@ -93,6 +93,27 @@
   left: 930px;
   z-index: 1;
   width: 70px;
+  height: auto;
+  aspect-ratio: 1;
+}
+
+/* The yellow squiggle over the top-left of the photograph. */
+.scribble {
+  position: absolute;
+  top: -78px;
+  left: 543px;
+  width: 100px;
+  height: auto;
+  aspect-ratio: 1.3373493975903614;
+}
+
+/* The blue flower that turns slowly beside the photograph. */
+.badge {
+  position: absolute;
+  bottom: 110px;
+  left: 1268px;
+  z-index: 1;
+  width: 110px;
   height: auto;
   aspect-ratio: 1;
 }
@@ -133,7 +154,9 @@
   }
   .float1,
   .float2,
-  .float3 {
+  .float3,
+  .scribble,
+  .badge {
     display: none;
   }
 }

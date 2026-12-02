@@ -31,6 +31,10 @@ const SHOWN = { opacity: 1, rotateY: 0 };
  * flat one character after the next. Words are kept on `white-space: nowrap`
  * spans so the split never breaks a word across two lines.
  *
+ * Timings come from the design: each character runs for 0.2s on the signature
+ * ease, 0.05s apart, with no head start. The hero plays on mount; section
+ * headings play the first time they touch the viewport.
+ *
  * The viewport is watched on the heading rather than on the characters: a
  * character rotated to 90deg has a zero-width box, so a per-character
  * threshold would never be met.
@@ -41,13 +45,13 @@ export default function SplitText({
   className,
   style,
   trigger = "scroll",
-  delay = 0.1,
-  stagger = 0.02,
-  duration = 0.45,
+  delay = 0,
+  stagger = 0.05,
+  duration = 0.2,
 }: SplitTextProps) {
   const Tag = as as ElementType;
   const ref = useRef<HTMLElement>(null);
-  const inView = useInView(ref, { once: true, amount: 0.3 });
+  const inView = useInView(ref, { once: true, amount: 0 });
   const play = trigger === "load" || inView;
 
   const words = text.split(" ");

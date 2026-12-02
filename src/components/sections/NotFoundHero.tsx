@@ -1,7 +1,7 @@
 import HideFooter from "@/components/chrome/HideFooter";
 import Appear from "@/components/motion/Appear";
 import Button from "@/components/ui/Button";
-import { FRAMER } from "@/data/site";
+import { img } from "@/data/site";
 import styles from "./NotFoundHero.module.css";
 
 /**
@@ -15,7 +15,7 @@ export default function NotFoundHero() {
       <div className={styles.container}>
         <Appear trigger="load" y={0} scale={0.8} duration={0.8} className={styles.image}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`${FRAMER}/6e8x7a5Fi2RcviMwpEKBg6gu9XY.svg`} alt="404" />
+          <img src={img("6e8x7a5Fi2RcviMwpEKBg6gu9XY.svg")} alt="404" />
         </Appear>
 
         <Appear trigger="load" y={30} delay={0.4} className={styles.title}>

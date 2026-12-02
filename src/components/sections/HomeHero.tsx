@@ -1,7 +1,8 @@
 import Appear from "@/components/motion/Appear";
+import Drift from "@/components/motion/Drift";
 import SplitText from "@/components/motion/SplitText";
 import Button from "@/components/ui/Button";
-import { FRAMER } from "@/data/site";
+import { img } from "@/data/site";
 import styles from "./HomeHero.module.css";
 
 /**
@@ -22,8 +23,6 @@ export default function HomeHero() {
               className={`t-h1 ta-start ${styles.title}`}
               text="Where Little Minds Bloom & Grow"
               trigger="load"
-              delay={0.15}
-              stagger={0.02}
             />
             <Appear trigger="load" y={30} delay={0.6}>
               <p className={`t-body ${styles.lede}`}>
@@ -38,16 +37,42 @@ export default function HomeHero() {
             <Button href="/programs" label="Explore Our Programs" variant="outline" />
           </Appear>
 
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className={styles.float1} src={`${FRAMER}/ZaLMDgN6k7kTVB54H7bLOLF0.png`} alt="" />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className={styles.float2} src={`${FRAMER}/B0kvQQIlK5XgY1Uw9rt6dIclw.png`} alt="" />
+          {/* The pencil and the sparkle bob around the headline forever. */}
+          <Drift
+            className={styles.float1}
+            src={img("ZaLMDgN6k7kTVB54H7bLOLF0.png")}
+            to={{ x: -25, y: 15, scale: 1 }}
+          />
+          <Drift
+            className={styles.float2}
+            src={img("B0kvQQIlK5XgY1Uw9rt6dIclw.png")}
+            to={{ x: 0, y: 15, scale: 0.8 }}
+          />
         </div>
 
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className={styles.art} src={`${FRAMER}/nbtUr5ftMaQkhNIhh10G8zIoN8.png`} alt="" />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className={styles.float3} src={`${FRAMER}/R1k7Vfbt9pB7oES03zFmWRM9tmQ.svg`} alt="" />
+        <img className={styles.art} src={img("nbtUr5ftMaQkhNIhh10G8zIoN8.png")} alt="" />
+
+        {/* The starburst and the blue flower spin; the scribble pulses. */}
+        <Drift
+          className={styles.float3}
+          src={img("R1k7Vfbt9pB7oES03zFmWRM9tmQ.svg")}
+          to={{ rotate: 360 }}
+          mode="loop"
+        />
+        <Drift
+          className={styles.scribble}
+          src="/img/deco-scribble.svg"
+          from={{ rotate: -4, scale: 1 }}
+          to={{ rotate: 0, scale: 1.1 }}
+          duration={1.5}
+        />
+        <Drift
+          className={styles.badge}
+          src="/img/deco-badge.svg"
+          to={{ rotate: 360 }}
+          mode="loop"
+        />
       </div>
     </section>
   );

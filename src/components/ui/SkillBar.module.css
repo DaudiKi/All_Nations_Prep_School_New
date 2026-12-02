@@ -24,9 +24,8 @@
 
 .fill {
   position: relative;
-  z-index: 1;
+  z-index: 0;
   height: 16px;
   border-radius: 37px;
-  background-color: var(--c-green);
   will-change: width;
 }

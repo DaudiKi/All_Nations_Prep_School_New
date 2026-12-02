@@ -1,4 +1,4 @@
-import { FRAMER } from "./site";
+import { img } from "./site";
 
 export type Program = {
   slug: string;
@@ -21,7 +21,7 @@ export const programs: Program[] = [
     ageTo: 3,
     excerpt:
       "A gentle introduction to structured learning through sensory play, music, storytelling, and social interaction.",
-    image: `${FRAMER}/oMW8x2Vgc3BmCK3Eb2Cr86CZVk.png`,
+    image: img("oMW8x2Vgc3BmCK3Eb2Cr86CZVk.png"),
     bg: "var(--c-lilac)",
     accent: "var(--c-purple)",
   },
@@ -32,7 +32,7 @@ export const programs: Program[] = [
     ageTo: 4,
     excerpt:
       "Building early literacy, numeracy, and communication skills through interactive activities and guided play.",
-    image: `${FRAMER}/tmObnur9PDV6s8oDxeisNtwuVI.png`,
+    image: img("tmObnur9PDV6s8oDxeisNtwuVI.png"),
     bg: "var(--c-mint)",
     accent: "var(--c-green)",
   },
@@ -43,7 +43,7 @@ export const programs: Program[] = [
     ageTo: 5,
     excerpt:
       "Developing foundational academic skills, creativity, and teamwork in a fun and supportive environment.",
-    image: `${FRAMER}/o4kV0rjz8VUatJ3y2WKpE0oIQc.png`,
+    image: img("o4kV0rjz8VUatJ3y2WKpE0oIQc.png"),
     bg: "var(--c-sand)",
     accent: "var(--c-amber)",
   },
@@ -54,9 +54,9 @@ export const programs: Program[] = [
     ageTo: 6,
     excerpt:
       "Preparing children for primary school through structured learning, creativity, and confidence-building activities.",
-    image: `${FRAMER}/h6mmvtSlJFwqYKRtfyLf1mn24.png`,
-    bg: "var(--c-peach)",
-    accent: "var(--c-coral)",
+    image: img("h6mmvtSlJFwqYKRtfyLf1mn24.png"),
+    bg: "var(--c-lilac)",
+    accent: "var(--c-purple)",
   },
   {
     slug: "creative-arts",
@@ -65,18 +65,18 @@ export const programs: Program[] = [
     ageTo: 5,
     excerpt:
       "A creative program focused on art, music, storytelling, and self-expression to inspire imagination and confidence.",
-    image: `${FRAMER}/SxXeSWAQZZK1wRlyzuHtRFBg3mE.png`,
-    bg: "var(--c-lilac)",
-    accent: "var(--c-purple)",
+    image: img("SxXeSWAQZZK1wRlyzuHtRFBg3mE.png"),
+    bg: "var(--c-sand)",
+    accent: "var(--c-amber)",
   },
   {
     slug: "little-explorers",
     title: "Little Explorers",
     ageFrom: 3,
-    ageTo: 4,
+    ageTo: 5,
     excerpt:
       "Hands-on discovery activities that encourage curiosity, creativity, and problem-solving through playful exploration.",
-    image: `${FRAMER}/CvDzuxWtH6tnYbXnnGRctJK3h4.png`,
+    image: img("CvDzuxWtH6tnYbXnnGRctJK3h4.png"),
     bg: "var(--c-mint)",
     accent: "var(--c-green)",
   },
@@ -86,7 +86,7 @@ export const getProgram = (slug: string) => programs.find((p) => p.slug === slug
 
 /** Copy shared by every programme detail page. */
 export const programDetail = {
-  heroLogo: `${FRAMER}/DWEcQoU7ZlWatrV5Xz5SpuLe43Y.svg`,
+  heroLogo: img("DWEcQoU7ZlWatrV5Xz5SpuLe43Y.svg"),
   intro: {
     heading: "Gentle Beginnings for Curious Little Minds",
     paragraphs: [
@@ -127,8 +127,8 @@ export const programDetail = {
     closing:
       "Every moment at Bloomy is thoughtfully designed to help little minds grow, explore, and shine with confidence, creativity, curiosity, and joyful learning experiences.",
   },
-  sideImages: [`${FRAMER}/Yssvp3Qz4jLUicHbpAyPPWK6HiQ.png`, `${FRAMER}/SvKZYU9yCLrZCjmce92oTEFhM.png`],
-  factsBackground: `${FRAMER}/W8hVfmKKhduFSeAGFhdKsEMhBo.png`,
+  sideImages: [img("Yssvp3Qz4jLUicHbpAyPPWK6HiQ.png"), img("SvKZYU9yCLrZCjmce92oTEFhM.png")],
+  factsBackground: img("W8hVfmKKhduFSeAGFhdKsEMhBo.png"),
   facts: {
     startDate: { label: "Start Date", value: "Flexible Enrollment" },
     ages: { label: "Students Ages" },

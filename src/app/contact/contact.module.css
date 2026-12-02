@@ -1,81 +1,177 @@
-.formSection,
-.help {
+/* ---- Form section ---- */
+
+.formSection {
   position: relative;
   display: flex;
+  align-items: center;
   justify-content: center;
+  gap: 72px;
   width: 100%;
   padding: 120px 30px;
   background-color: var(--c-white);
+  overflow: clip;
 }
 
-.formInner,
-.helpInner {
+/* The peach card the whole form sits inside. */
+.panel {
   position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 0;
+  width: 1px;
+  max-width: var(--container);
+  padding: 88px 40px 40px;
+  border-radius: 16px;
+  background-color: var(--c-peach);
+  overflow: clip;
+}
+
+.panelInner {
   display: flex;
   flex-direction: column;
   align-items: center;
+  flex: 1 1 0;
+  width: 1px;
   gap: 72px;
-  width: 100%;
-  max-width: var(--container);
 }
 
 .formHead {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 8px;
+  gap: 16px;
+  width: 100%;
 }
 
-.formWrap {
+/* The white card holding the photograph and the fields. */
+.formCard {
   display: flex;
-  align-items: stretch;
-  gap: 40px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   width: 100%;
-  padding: 24px;
+  padding: 32px;
   border-radius: 16px;
-  background-color: var(--c-cream);
+  background-color: var(--c-white);
+}
+
+.formRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 44px;
+  width: 100%;
 }
 
 .formImage {
   flex: 1 1 0;
   width: 1px;
-  max-width: 420px;
-  object-fit: cover;
+  max-width: 484px;
+  height: auto;
   border-radius: 12px;
+  object-fit: cover;
 }
 
-.formBody {
+.formFrame {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
   flex: 1 1 0;
   width: 1px;
 }
 
-.formWave {
-  width: 100%;
+/* The paper plane in the panel's top-right corner. */
+.plane {
+  position: absolute;
+  top: 70px;
+  right: 50px;
+  z-index: 1;
+  width: 80px;
   height: auto;
+  aspect-ratio: 1.2680412371134021;
 }
 
 /* ---- Here to help ---- */
 
-.helpInner {
-  flex-direction: row;
+.help {
+  position: relative;
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 48px;
+  justify-content: center;
+  gap: 72px;
+  width: 100%;
+  padding: 120px 30px;
+  background-color: var(--c-cream);
+  overflow: clip;
+}
+
+.helpInner {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 72px;
+  width: 100%;
+  max-width: var(--container);
+}
+
+/* The paper plane trailing a dashed line, under the intro column. */
+.plane2 {
+  position: absolute;
+  bottom: 6px;
+  left: 117px;
+  z-index: 1;
+  width: 300px;
+  height: auto;
+  aspect-ratio: 1.42152466;
+}
+
+.helpIntroCol {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  flex: 1 1 0;
+  width: 1px;
+  max-width: 380px;
 }
 
 .helpIntro {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 24px;
-  flex: 1 1 0;
-  width: 1px;
-  max-width: 480px;
+  gap: 36px;
+  width: 100%;
+}
+
+.helpText {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  width: 100%;
+}
+
+.helpTitle,
+.helpLede {
+  width: 100%;
 }
 
 .helpCards {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(50px, 1fr));
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
   gap: 24px;
+  flex: 1 1 0;
+  width: 1px;
+}
+
+.helpSlot {
+  display: flex;
   flex: 1 1 0;
   width: 1px;
 }
@@ -83,19 +179,27 @@
 .helpCard {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 16px;
-  height: 100%;
-  padding: 24px;
+  align-items: center;
+  justify-content: center;
+  gap: 31px;
+  width: 100%;
+  padding: 30px;
   border-radius: 16px;
+  background-color: var(--c-lilac);
+}
+
+.helpCard h5 {
+  width: 100%;
+}
+
+.helpCard p {
+  width: 100%;
 }
 
 .helpCard img {
   width: 100%;
   height: auto;
-  aspect-ratio: 1.2321644498186215;
-  object-fit: cover;
-  border-radius: 12px;
+  object-fit: contain;
 }
 
 /* ---- Map ---- */
@@ -104,15 +208,18 @@
   position: relative;
   display: flex;
   flex-direction: column;
+  align-items: center;
+  justify-content: center;
   width: 100%;
   height: 780px;
   background-color: var(--c-white);
-  overflow: hidden;
+  overflow: clip;
 }
 
 .mapFrame {
+  flex: 1 1 0;
   width: 100%;
-  height: 100%;
+  height: 1px;
   border: 0;
   filter: grayscale(0) hue-rotate(90deg) invert(0) saturate(1.49) sepia(0.29);
 }
@@ -121,16 +228,16 @@
   position: absolute;
   top: 0;
   left: 0;
-  right: 0;
   z-index: 1;
+  width: 100%;
 }
 
 .mapWaveBottom {
   position: absolute;
   bottom: 0;
   left: 0;
-  right: 0;
   z-index: 1;
+  width: 100%;
 }
 
 @media (max-width: 1199.98px) {
@@ -138,32 +245,58 @@
   .help {
     padding: 80px 30px;
   }
-  .formInner,
-  .helpInner {
+  .panelInner {
     gap: 60px;
   }
-  .helpInner {
+  .formRow {
     flex-direction: column;
     align-items: flex-start;
-  }
-  .helpIntro,
-  .helpCards {
-    width: 100%;
-    max-width: none;
-  }
-  .formWrap {
-    flex-direction: column;
-  }
-  .formImage,
-  .formBody {
-    width: 100%;
-    max-width: none;
+    gap: 32px;
   }
   .formImage {
-    aspect-ratio: 1.6;
+    flex: none;
+    width: 100%;
+    max-width: none;
+    height: 450px;
+  }
+  .formFrame {
+    flex: none;
+    width: 100%;
+  }
+  .helpInner {
+    flex-direction: column;
+    gap: 60px;
+  }
+  /* The paper plane trailing a dashed line, under the intro column. */
+.plane2 {
+  position: absolute;
+  bottom: 6px;
+  left: 117px;
+  z-index: 1;
+  width: 300px;
+  height: auto;
+  aspect-ratio: 1.42152466;
+}
+
+.helpIntroCol {
+    flex: none;
+    width: 100%;
+    max-width: none;
+  }
+  .helpCards {
+    flex: none;
+    flex-direction: column;
+    width: 100%;
+  }
+  .helpSlot {
+    flex: none;
+    width: 100%;
+  }
+  .plane2 {
+    display: none;
   }
   .map {
-    height: 560px;
+    height: 600px;
   }
 }
 
@@ -172,12 +305,36 @@
   .help {
     padding: 60px 20px;
   }
-  .formInner,
-  .helpInner {
+  .panel {
+    padding: 16px;
+  }
+  .panelInner {
     gap: 40px;
   }
-  .helpCards {
-    grid-template-columns: 1fr;
+  .formHead {
+    gap: 12px;
+  }
+  .formCard {
+    padding: 12px;
+  }
+  .formRow {
+    gap: 24px;
+  }
+  .formImage {
+    height: 300px;
+  }
+  .plane {
+    display: none;
+  }
+  .helpInner {
+    align-items: center;
+    gap: 40px;
+  }
+  .helpIntro {
+    align-items: center;
+  }
+  .helpTitle {
+    text-align: center;
   }
   .map {
     height: 440px;

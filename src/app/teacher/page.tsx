@@ -5,7 +5,7 @@ import PageHero from "@/components/sections/PageHero";
 import TeacherCard from "@/components/sections/TeacherCard";
 import WaveDivider from "@/components/sections/WaveDivider";
 import { teachers } from "@/data/content";
-import { FRAMER } from "@/data/site";
+import { img } from "@/data/site";
 import styles from "./teacher.module.css";
 
 export const metadata: Metadata = {
@@ -20,7 +20,10 @@ export default function TeacherPage() {
       <PageHero
         title="Meet Our Caring Teachers"
         subtitle="Passionate educators dedicated to nurturing confidence, creativity, and a lifelong love for learning in every child."
-        badge={`${FRAMER}/nuP9Dc0UBcZJnkendwqsool2s.svg`}
+        badge={img("nuP9Dc0UBcZJnkendwqsool2s.svg")}
+        width={{ desktop: 595, tablet: 595, phone: "none" }}
+        badgePlacement={{ left: "9%", top: "87%", width: 80 }}
+        badgeDrift={{ x: 50, y: -20, duration: 6 }}
       />
 
       <section className={styles.team} aria-label="Teaching team">
@@ -33,7 +36,7 @@ export default function TeacherPage() {
         </div>
       </section>
 
-      <WaveDivider variant="hill" duration={60} />
+      <WaveDivider variant="hill" />
       <CtaSection />
     </>
   );

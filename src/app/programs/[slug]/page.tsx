@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 /** Horizontal dashed rule, animated, used between the fact rows. */
 const DashRule = ({ color }: { color: string }) => (
   <div className={styles.dashRule}>
-    <Ticker direction="horizontal" duration={16} gap={4} repeat={60}>
+    <Ticker direction="horizontal" velocity={20} gap={4} repeat={60}>
       <span className={styles.dash} style={{ backgroundColor: color }} />
     </Ticker>
   </div>
@@ -40,7 +40,13 @@ export default async function ProgramDetailPage({ params }: Params) {
 
   return (
     <>
-      <PageHero title={program.title} badge={programDetail.heroLogo} narrow />
+      <PageHero
+        title={program.title}
+        badge={programDetail.heroLogo}
+        width={{ desktop: "none" }}
+        badgePlacement={{ left: "93%", top: "81%", width: 80, widthTablet: 95 }}
+        badgeDrift={{ x: 20, y: -50, rotate: 20, duration: 6 }}
+      />
 
       <section className={styles.details} aria-label="Program details">
         <div className={styles.container}>
@@ -137,7 +143,7 @@ export default async function ProgramDetailPage({ params }: Params) {
         </div>
       </section>
 
-      <WaveDivider variant="hill" duration={60} />
+      <WaveDivider variant="hill" />
       <CtaSection />
     </>
   );

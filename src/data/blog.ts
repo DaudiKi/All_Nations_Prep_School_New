@@ -1,4 +1,4 @@
-import { FRAMER } from "./site";
+import { img } from "./site";
 
 export type Post = {
   slug: string;
@@ -19,7 +19,7 @@ export const posts: Post[] = [
       "Simple and engaging activities that help children learn, explore, and grow with confidence.",
     date: "July 28, 2026",
     readTime: "5 min read",
-    image: `${FRAMER}/tYgOKDTvIGXmZHO9cF3rQs5azI.png`,
+    image: img("tYgOKDTvIGXmZHO9cF3rQs5azI.png"),
     bg: "var(--c-peach)",
   },
   {
@@ -29,7 +29,7 @@ export const posts: Post[] = [
       "Playful ideas that keep curiosity alive and turn every day into a small adventure.",
     date: "July 30, 2026",
     readTime: "3 min read",
-    image: `${FRAMER}/fdUAFUjMe9vxQFESqjo7PZ7ts.png`,
+    image: img("fdUAFUjMe9vxQFESqjo7PZ7ts.png"),
     bg: "var(--c-sand)",
   },
   {
@@ -39,7 +39,7 @@ export const posts: Post[] = [
       "Gentle structure at home that helps little learners feel settled, safe, and ready to grow.",
     date: "July 30, 2026",
     readTime: "2 min read",
-    image: `${FRAMER}/pM0U0n1cu1HatPVcykYuqwx8gk.png`,
+    image: img("pM0U0n1cu1HatPVcykYuqwx8gk.png"),
     bg: "var(--c-lilac)",
   },
   {
@@ -49,7 +49,7 @@ export const posts: Post[] = [
       "Why imagination, play, and self-expression shape confident, curious young minds.",
     date: "July 30, 2026",
     readTime: "4 min read",
-    image: `${FRAMER}/voodniBjfKRIHq9H7TEgxNwoZ7M.png`,
+    image: img("voodniBjfKRIHq9H7TEgxNwoZ7M.png"),
     bg: "var(--c-mint)",
   },
   {
@@ -59,7 +59,7 @@ export const posts: Post[] = [
       "Small moments of encouragement that help every child believe in what they can do.",
     date: "July 30, 2026",
     readTime: "4 min read",
-    image: `${FRAMER}/tSBtQAWHd7mOC5yo9JlRPJhkxQ.png`,
+    image: img("tSBtQAWHd7mOC5yo9JlRPJhkxQ.png"),
     bg: "var(--c-mint)",
   },
   {
@@ -69,7 +69,7 @@ export const posts: Post[] = [
       "Hands-on activities that blend discovery and joy into everyday learning.",
     date: "July 30, 2026",
     readTime: "3 min read",
-    image: `${FRAMER}/TEMJqBXvQURQss9hYHtfakuYls.png`,
+    image: img("TEMJqBXvQURQss9hYHtfakuYls.png"),
     bg: "var(--c-sand)",
   },
   {
@@ -79,7 +79,7 @@ export const posts: Post[] = [
       "A look at the little classroom moments that spark big smiles and bigger ideas.",
     date: "July 30, 2026",
     readTime: "2 min read",
-    image: `${FRAMER}/oBaPb5l6gtn1y98zRh05fzFXUCI.png`,
+    image: img("oBaPb5l6gtn1y98zRh05fzFXUCI.png"),
     bg: "var(--c-lilac)",
   },
 ];
@@ -88,7 +88,7 @@ export const getPost = (slug: string) => posts.find((p) => p.slug === slug);
 
 /** Article body shared by every post in the original design. */
 export const postBody = {
-  heroLogo: `${FRAMER}/2fufwDwHkvDbub9XZuH1nakIDsA.svg`,
+  heroLogo: img("2fufwDwHkvDbub9XZuH1nakIDsA.svg"),
   heading: "Creative Learning for Curious Young Minds",
   intro: [
     "At Bloomy, we believe that children learn best through joyful experiences and meaningful exploration. Creative activities not only make learning fun but also help children build confidence, curiosity, and essential social skills during their early years.",
@@ -105,7 +105,7 @@ export const postBody = {
         "Creative play allows children to express their thoughts, emotions, and ideas freely. Activities such as painting, storytelling, and music encourage imagination while strengthening cognitive and emotional development during their important early learning years.",
         "At Bloomy, we create engaging experiences where children feel inspired to explore new ideas with confidence and joy.",
       ],
-      images: [`${FRAMER}/7tRCalcnFTIO3HM3ceeJ05HeLZU.png`, `${FRAMER}/R8H3hunZXURUULL7Uq8HUzi50M.png`],
+      images: [img("7tRCalcnFTIO3HM3ceeJ05HeLZU.png"), img("R8H3hunZXURUULL7Uq8HUzi50M.png")],
     },
     {
       heading: "Building Confidence Through Positive Learning",
@@ -116,7 +116,7 @@ export const postBody = {
       images: [],
     },
   ],
-  editor: { name: "Robert Fox", avatar: `${FRAMER}/nsfIMOEqPvwiITHB8f52uEgS1w.png` },
+  editor: { name: "Robert Fox", avatar: img("nsfIMOEqPvwiITHB8f52uEgS1w.png") },
   share: [
     { label: "Instagram", href: "https://instagram.com" },
     { label: "Linkedin", href: "https://linkedin.com" },

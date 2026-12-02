@@ -199,3 +199,10 @@
     color: var(--c-coral);
   }
 }
+
+/* The pinwheel in the wordmark turns slowly, as in the design. */
+.logoMark {
+  flex: none;
+  width: 36px;
+  height: 36px;
+}

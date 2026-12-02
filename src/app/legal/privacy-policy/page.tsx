@@ -3,7 +3,7 @@ import Appear from "@/components/motion/Appear";
 import CtaSection from "@/components/sections/CtaSection";
 import PageHero from "@/components/sections/PageHero";
 import WaveDivider from "@/components/sections/WaveDivider";
-import { FRAMER } from "@/data/site";
+import { img } from "@/data/site";
 import styles from "./privacy.module.css";
 
 export const metadata: Metadata = {
@@ -67,7 +67,10 @@ export default function PrivacyPolicyPage() {
       <PageHero
         title="Privacy Policy"
         subtitle="Effective Date: July 22, 2026"
-        badge={`${FRAMER}/xarCGu0Sc24tclIratOx58Dw.svg`}
+        badge={img("xarCGu0Sc24tclIratOx58Dw.svg")}
+        width={{ desktop: 700, tablet: "none" }}
+        badgePlacement={{ left: "8%" }}
+        badgeDrift={{ x: 50, y: -20, duration: 8 }}
       />
 
       <section className={styles.legal} aria-label="Privacy policy">
@@ -102,7 +105,7 @@ export default function PrivacyPolicyPage() {
         </div>
       </section>
 
-      <WaveDivider variant="hill" duration={60} />
+      <WaveDivider variant="hill" />
       <CtaSection />
     </>
   );
