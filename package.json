@@ -1,11 +1,12 @@
 {
-  "name": "bloomy-kindergarten",
+  "name": "all-nations-prep-school",
   "version": "1.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "preview": "PREVIEW=1 next build && node scripts/relativise-export.mjs"
   },
   "dependencies": {
     "framer-motion": "^11.18.2",

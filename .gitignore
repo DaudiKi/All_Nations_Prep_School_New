@@ -5,3 +5,7 @@ out
 *.tsbuildinfo
 next-env.d.ts
 .env*.local
+
+# Static preview build (regenerate with: PREVIEW=1 npm run build && node scripts/relativise-export.mjs)
+/out
+/preview-build
