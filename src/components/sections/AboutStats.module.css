@@ -92,7 +92,7 @@
   justify-content: center;
   gap: 0;
   width: 100%;
-  max-width: 1140px;
+  max-width: var(--container);
   padding: 100px 88px;
 }
 
@@ -176,7 +176,10 @@
   align-items: flex-start;
   justify-content: center;
   gap: 4px;
-  width: min-content;
+  /* `min-content` squeezed "Years of Excellence" onto two lines; the export
+     keeps it on one. */
+  width: max-content;
+  max-width: 100%;
 }
 
 .number {
