@@ -5,7 +5,9 @@
   justify-content: center;
   gap: 16px;
   width: 100%;
-  padding: 120px 30px;
+  /* The extra 80px at the bottom lowers the cloud strip below, so it sits
+     just above the next section. BenefitSection gives the same 80px back. */
+  padding: 120px 30px 200px;
   background-color: var(--c-cream);
   overflow: clip;
 }
@@ -189,7 +191,7 @@
 
 @media (max-width: 1199.98px) {
   .section {
-    padding: 80px 30px;
+    padding: 80px 30px 128px;
   }
   .container {
     gap: 60px;
@@ -227,7 +229,7 @@
 
 @media (max-width: 809.98px) {
   .section {
-    padding: 60px 20px;
+    padding: 60px 20px 96px;
   }
   .confetti,
   .birdSlot,
