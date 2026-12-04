@@ -9,9 +9,13 @@ export const FRAMER = "https://framerusercontent.com/images";
  * by id. Matching on the full file name used to miss every hashed copy and
  * send those images back to the CDN.
  *
- * Three of these were rebuilt from a screenshot, because the CDN they live on
+ * Six of these were rebuilt from screenshots, because the CDN they live on
  * is unreachable from the build container: the girl, the cloud and the sun in
- * the call-to-action card (PzxjtzFX, rTmLCEcl, 0mOuRBxs). They carry the
+ * the call-to-action card (PzxjtzFX, rTmLCEcl, 0mOuRBxs), and the three pieces
+ * of the "Welcome" stats section: the blob panel behind the cards (icqx0grm,
+ * recovered as a silhouette and recoloured Blue Sky 20%), the confetti
+ * squiggle (aZmSKaTD) and the school-bag mascot (qBmY3JaY), both redrawn as
+ * SVG. They carry the
  * original file names, so dropping the real exports in over them needs no
  * code change.
  */
@@ -68,6 +72,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   "XtK0BuwCzxgHLOlyTiMRN2LQYw": "XtK0BuwCzxgHLOlyTiMRN2LQYw.jpg",
   "Yssvp3Qz4jLUicHbpAyPPWK6HiQ": "Yssvp3Qz4jLUicHbpAyPPWK6HiQ.png",
   "ZaLMDgN6k7kTVB54H7bLOLF0": "ZaLMDgN6k7kTVB54H7bLOLF0.png",
+  "aZmSKaTDGnzLSsetY2OVijtMH8": "aZmSKaTDGnzLSsetY2OVijtMH8.svg",
   "cgUxHqnzsynfrQPy45i53uF2mrc": "cgUxHqnzsynfrQPy45i53uF2mrc.jpg",
   "deco": "deco-scribble.svg",
   "dz6Ml4S5L8BHYhKzmPHcFBp0": "dz6Ml4S5L8BHYhKzmPHcFBp0.png",
@@ -75,6 +80,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   "fdUAFUjMe9vxQFESqjo7PZ7ts": "fdUAFUjMe9vxQFESqjo7PZ7ts.png",
   "h6mmvtSlJFwqYKRtfyLf1mn24": "h6mmvtSlJFwqYKRtfyLf1mn24.png",
   "iX0LKql23jFrB8vPcaEh5Zs": "iX0LKql23jFrB8vPcaEh5Zs.png",
+  "icqx0grmVS5Hdk8dRnZk77ZrBI": "icqx0grmVS5Hdk8dRnZk77ZrBI.png",
   "jM45UqCvBeTrIJjniHvp5dqk40": "jM45UqCvBeTrIJjniHvp5dqk40.jpg",
   "k1aIviXPJTFgIol5ErwJHE2OSfs": "k1aIviXPJTFgIol5ErwJHE2OSfs.png",
   "kHBKxaPgVyX9DYLeOOzwar6kgY": "kHBKxaPgVyX9DYLeOOzwar6kgY.jpg",
@@ -87,6 +93,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   "oMW8x2Vgc3BmCK3Eb2Cr86CZVk": "oMW8x2Vgc3BmCK3Eb2Cr86CZVk.png",
   "oPozb5aoHU6k9MWji5RaofJj17M": "oPozb5aoHU6k9MWji5RaofJj17M.png",
   "pM0U0n1cu1HatPVcykYuqwx8gk": "pM0U0n1cu1HatPVcykYuqwx8gk.png",
+  "qBmY3JaYy9zp7z4moB38kL0hGo": "qBmY3JaYy9zp7z4moB38kL0hGo.svg",
   "rTmLCEcl14z55LSISRGyNm8aoIg": "rTmLCEcl14z55LSISRGyNm8aoIg.png",
   "sDvqSMwvt06yyfdwC7d73bZigA": "sDvqSMwvt06yyfdwC7d73bZigA.png",
   "spzCXEzQBQECFcSHhRdDfhzaFY": "spzCXEzQBQECFcSHhRdDfhzaFY.svg",
