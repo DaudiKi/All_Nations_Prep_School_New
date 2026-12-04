@@ -19,9 +19,9 @@
 }
 
 /* Floating illustrations, bobbing on a ten-second mirrored loop. */
-/* Both are measured from the photo they belong to, as in the original: the
-   butterfly's art ends just below the frame's top edge, the sticks start just
-   above the frame's bottom edge. */
+/* Both are measured from the photo they belong to. The butterfly's art ends
+   just below the frame's top edge; the sticks sit down and to the right of the
+   frame's bottom-right corner, clear of the green outline. */
 .blob {
   position: absolute;
   top: -58px;
@@ -34,8 +34,8 @@
 
 .confetti {
   position: absolute;
-  right: 19px;
-  bottom: -61px;
+  right: -21px;
+  bottom: -101px;
   z-index: 1;
   width: 146px;
   height: auto;
