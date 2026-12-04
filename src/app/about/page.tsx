@@ -113,7 +113,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <WaveDivider variant="cloudWhite" />
+      <WaveDivider variant="cloud" />
 
       <section className={styles.facilities} aria-label="Our sections">
         <div className={styles.facilitiesInner}>
@@ -166,7 +166,7 @@ export default function AboutPage() {
       </section>
 
       <TeacherSection />
-      <WaveDivider variant="cloudWhite" background="var(--c-cream)" />
+      <WaveDivider variant="cloud" background="var(--c-cream)" />
 
       <GallerySection />
       <WaveDivider variant="cloud" />
