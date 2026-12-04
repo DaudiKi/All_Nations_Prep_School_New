@@ -203,4 +203,8 @@ export const socials = [
 /** The scrolling wave strips that separate the sections. */
 export const waves = {
   cloud: { src: img("iX0LKql23jFrB8vPcaEh5Zs.png"), ratio: 9.411764705882353 },
+  /* The same cloud with a near-white base, for the places where it meets a white
+     section. The cream-based one above blends into the cream sections; this one
+     blends into white. Both use the same sky-blue back. */
+  cloudWhite: { src: "/img/cloud-sky-white.png", ratio: 9.411764705882353 },
 };

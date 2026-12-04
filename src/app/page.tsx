@@ -27,7 +27,7 @@ export default function HomePage() {
       <WaveDivider variant="cloud" flip reverse background="var(--c-white)" />
 
       <BenefitSection />
-      <WaveDivider variant="cloud" />
+      <WaveDivider variant="cloudWhite" />
 
       {/* ---- Programmes: the stacked cards ---- */}
       <section className={styles.service} aria-label="Services">
@@ -53,7 +53,7 @@ export default function HomePage() {
           </span>
         </div>
       </section>
-      <WaveDivider variant="cloud" />
+      <WaveDivider variant="cloudWhite" />
 
       {/* ---- Activities ---- */}
       <section className={styles.activity} aria-label="Activities">
@@ -71,7 +71,7 @@ export default function HomePage() {
       <WaveDivider variant="cloud" />
 
       <TeacherSection />
-      <WaveDivider variant="cloud" background="var(--c-cream)" />
+      <WaveDivider variant="cloudWhite" background="var(--c-cream)" />
 
       {/* ---- Blog ---- */}
       <section className={styles.blog} aria-label="Latest blog posts">
