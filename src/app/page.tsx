@@ -24,7 +24,7 @@ export default function HomePage() {
       <WaveDivider variant="cloud" />
 
       <AboutStats />
-      <WaveDivider variant="cloud" flip reverse background="var(--c-cream)" />
+      <WaveDivider variant="cloud" flip reverse background="var(--c-white)" />
 
       <BenefitSection />
       <WaveDivider variant="grass" />
