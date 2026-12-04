@@ -74,15 +74,18 @@ export default function AboutStats() {
               photo={img("HUWblIbnBeTTBS3qkgYdUXpZxQ.png")}
               gap
             />
+
+            {/* The confetti is anchored to the blob's top-left corner, so it lives
+                inside the panel: its offsets are measured from there. */}
+            <Drift
+              className={styles.confetti}
+              src={img("aZmSKaTDGnzLSsetY2OVijtMH8.png")}
+              to={{ x: 0, y: 15, scale: 0.8 }}
+            />
           </div>
         </Appear>
 
-        {/* Confetti, bird and sun, each bobbing on its own ten-second loop. */}
-        <Drift
-          className={styles.confetti}
-          src={img("aZmSKaTDGnzLSsetY2OVijtMH8.png")}
-          to={{ x: 0, y: 15, scale: 0.8 }}
-        />
+        {/* The bird and the sun, each bobbing on its own ten-second loop. */}
         <span className={styles.birdSlot}>
           <Drift
             className={styles.deco}
