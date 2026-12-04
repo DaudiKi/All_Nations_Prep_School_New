@@ -102,8 +102,8 @@ export default function DashedBorder({
             y={stroke / 2}
             width={size.width - stroke}
             height={size.height - stroke}
-            rx={radius}
-            ry={radius}
+            rx={Math.max(0, radius - stroke / 2)}
+            ry={Math.max(0, radius - stroke / 2)}
             fill="none"
             stroke={borderColor}
             strokeWidth={stroke}

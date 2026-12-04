@@ -22,7 +22,7 @@ export default function ProgramCard({
       style={{ backgroundColor: program.bg }}
       aria-label="Program service"
     >
-      <DashedBorderOverlay borderColor={program.accent} borderRadius={16} borderWidth={2} speed={0.4} />
+      <DashedBorderOverlay borderColor={program.accent} borderRadius={40} borderWidth={2} speed={0.4} />
 
       <div className={styles.media}>
         {/* eslint-disable-next-line @next/next/no-img-element */}

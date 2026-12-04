@@ -77,7 +77,7 @@ export default function AboutPage() {
           <Appear className={styles.values} y={30} amount={0.3}>
             <DashedBorderOverlay
               borderColor="var(--blue-sky)"
-              borderRadius={16}
+              borderRadius={40}
               borderWidth={2}
               speed={0.4}
             />
@@ -126,7 +126,7 @@ export default function AboutPage() {
                   <article className={styles.facility} style={{ backgroundColor: item.bg }}>
                     <DashedBorderOverlay
                       borderColor={item.accent}
-                      borderRadius={12}
+                      borderRadius={16}
                       borderWidth={2}
                       speed={0.4}
                     />

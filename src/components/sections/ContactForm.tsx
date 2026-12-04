@@ -32,7 +32,7 @@ const Field = ({
     <span className={`${styles.inputWrap} ${textarea ? styles.areaWrap : ""}`}>
       <DashedBorderOverlay
         borderColor="var(--line-strong)"
-        borderRadius={8}
+        borderRadius={16}
         borderWidth={1}
         dashLength={3}
         gapLength={6}
