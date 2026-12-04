@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 100" fill="none">
+  <defs>
+    <linearGradient id="bl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4db4f4"/><stop offset="1" stop-color="#1d73c9"/>
+    </linearGradient>
+    <linearGradient id="gr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#32a24c"/><stop offset="1" stop-color="#15753c"/>
+    </linearGradient>
+    <pattern id="pg" width="3" height="3" patternUnits="userSpaceOnUse">
+      <rect width="3" height="3" fill="#f2f3ef"/><path d="M0 2.6h3" stroke="#a9adab" stroke-width=".9"/>
+    </pattern>
+  </defs>
+  <ellipse cx="66" cy="92" rx="50" ry="5.5" fill="#000" opacity=".13"/>
+  <!-- green book underneath -->
+  <path d="M8 58 54 40 82 56 38 74Z" fill="url(#gr)"/>
+  <path d="M8 58 38 74 38 85 8 69Z" fill="url(#pg)"/>
+  <path d="M38 74 82 56 82 67 38 85Z" fill="#14683a"/>
+  <g stroke="#ecc73c" stroke-width="2.6" stroke-linecap="round">
+    <path d="M50 77.5 50 83"/><path d="M57 74.6 57 80.2"/><path d="M64 71.7 64 77.3"/>
+  </g>
+  <!-- blue book on top -->
+  <path d="M34 38 80 15 124 36 78 62Z" fill="url(#bl)"/>
+  <path d="M34 38 78 62 78 73 34 49Z" fill="url(#pg)"/>
+  <path d="M78 62 124 36 124 47 78 73Z" fill="#0f4f94"/>
+  <path d="M82 18 118 35" stroke="#9bd8fb" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  <!-- the red A, laid on the cover -->
+  <g transform="matrix(0.46 0.26 -0.5 0.25 79 38)">
+    <path d="M-11 13 0 -13 11 13 M-6.5 4H6.5" stroke="#e5202e" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

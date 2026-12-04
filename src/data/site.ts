@@ -18,7 +18,10 @@ export const FRAMER = "https://framerusercontent.com/images";
  * SVG. The home page's other decorations were rebuilt the same way: the
  * butterfly (V8Ciw8C0), the orange sticks (5YYFGfzR), the books (TiniVwaP) and
  * the bee (x3JkEkyY) as SVG, and the swirl (66SBbfhk) as a recovered
- * silhouette recoloured Blue Sky 60%. They carry the
+ * silhouette recoloured Blue Sky 60%. The gallery's rainbow (9KYjpL0w) and
+ * books (k4GGERNA), the magnifying glass on every page hero (xarCGu0S) and the
+ * pencil and pen on the contact panel (4XUVsQ3V) are SVG redraws too, and the
+ * About hero's butterfly (qokiwbPG) reuses the butterfly above. They carry the
  * original file names, so dropping the real exports in over them needs no
  * code change.
  */
@@ -31,6 +34,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   "3sNZEXpw37aMPQpGsC5MY6GDplU": "3sNZEXpw37aMPQpGsC5MY6GDplU.png",
   "4LBkfXTwLTZlJJkiPKZ6sG6LS4": "4LBkfXTwLTZlJJkiPKZ6sG6LS4.png",
   "4XOtiKI6iCscNEmb0mGy9XI04A": "4XOtiKI6iCscNEmb0mGy9XI04A.png",
+  "4XUVsQ3V5ZEJcwfUiGqFHS2fpdE": "4XUVsQ3V5ZEJcwfUiGqFHS2fpdE.svg",
   "5Kg7FgcNN05PNOr6x9hRAfgTeKM": "5Kg7FgcNN05PNOr6x9hRAfgTeKM.png",
   "5VGBx6yTjHgUVu1aVYI4E4mY": "5VGBx6yTjHgUVu1aVYI4E4mY-f83ea15f754c78.png",
   "5YYFGfzRc2yeu7uuMw0Xyodz2Xg": "5YYFGfzRc2yeu7uuMw0Xyodz2Xg.svg",
@@ -44,6 +48,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   "9EUgn8maGWMX5Y6zXxg6xvI": "9EUgn8maGWMX5Y6zXxg6xvI.jpg",
   "9GF0Y7zzNo3bcLjbpeY9YnNnOE": "9GF0Y7zzNo3bcLjbpeY9YnNnOE.png",
   "9HX1CNsxDla7wAvIpFX7MgAC74": "9HX1CNsxDla7wAvIpFX7MgAC74-943be7dc54951.png",
+  "9KYjpL0wO9cErwnjBcllZd3sEnk": "9KYjpL0wO9cErwnjBcllZd3sEnk.svg",
   "AgadltgZTI3Y65hDroldEw7rMM": "AgadltgZTI3Y65hDroldEw7rMM.png",
   "B0kvQQIlK5XgY1Uw9rt6dIclw": "B0kvQQIlK5XgY1Uw9rt6dIclw.png",
   "CNVuhatHFZmXSdbsObzJpbrPC8": "CNVuhatHFZmXSdbsObzJpbrPC8.jpg",
@@ -90,6 +95,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   "icqx0grmVS5Hdk8dRnZk77ZrBI": "icqx0grmVS5Hdk8dRnZk77ZrBI.png",
   "jM45UqCvBeTrIJjniHvp5dqk40": "jM45UqCvBeTrIJjniHvp5dqk40.jpg",
   "k1aIviXPJTFgIol5ErwJHE2OSfs": "k1aIviXPJTFgIol5ErwJHE2OSfs.png",
+  "k4GGERNAG2qcCd7YuOblUKmh49c": "k4GGERNAG2qcCd7YuOblUKmh49c.svg",
   "kHBKxaPgVyX9DYLeOOzwar6kgY": "kHBKxaPgVyX9DYLeOOzwar6kgY.jpg",
   "mFvxVablMe0lhKOkfrk83uBBodI": "mFvxVablMe0lhKOkfrk83uBBodI.png",
   "nbtUr5ftMaQkhNIhh10G8zIoN8": "nbtUr5ftMaQkhNIhh10G8zIoN8-748474307b2aa8.png",
@@ -101,6 +107,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   "oPozb5aoHU6k9MWji5RaofJj17M": "oPozb5aoHU6k9MWji5RaofJj17M.png",
   "pM0U0n1cu1HatPVcykYuqwx8gk": "pM0U0n1cu1HatPVcykYuqwx8gk.png",
   "qBmY3JaYy9zp7z4moB38kL0hGo": "qBmY3JaYy9zp7z4moB38kL0hGo.svg",
+  "qokiwbPGcxB1StRVyzlM78958g": "V8Ciw8C0BcGO2x1YoGeJ1H27TP8.svg",
   "rTmLCEcl14z55LSISRGyNm8aoIg": "rTmLCEcl14z55LSISRGyNm8aoIg.png",
   "sDvqSMwvt06yyfdwC7d73bZigA": "sDvqSMwvt06yyfdwC7d73bZigA.png",
   "spzCXEzQBQECFcSHhRdDfhzaFY": "spzCXEzQBQECFcSHhRdDfhzaFY.svg",
@@ -112,6 +119,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   "voodniBjfKRIHq9H7TEgxNwoZ7M": "voodniBjfKRIHq9H7TEgxNwoZ7M.png",
   "w7XnwO5gj3TTVffhkPzCJGT5OM": "w7XnwO5gj3TTVffhkPzCJGT5OM.png",
   "x3JkEkyYHvtICH3RtnrkKM9fj0g": "x3JkEkyYHvtICH3RtnrkKM9fj0g.svg",
+  "xarCGu0Sc24tclIratOx58Dw": "xarCGu0Sc24tclIratOx58Dw.svg",
   "yvQN7Oiy0fncaHaiHapOtzqbZs": "yvQN7Oiy0fncaHaiHapOtzqbZs.png",
   "zJw4bot23FjzxfmsFS0QymU9dnA": "zJw4bot23FjzxfmsFS0QymU9dnA.svg",
   "zOsYOt7juOctuLGwYzFJAXl2xcQ": "zOsYOt7juOctuLGwYzFJAXl2xcQ.jpg",
