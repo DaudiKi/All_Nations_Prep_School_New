@@ -12,16 +12,27 @@ import { nav, site } from "@/data/site";
 import styles from "./Header.module.css";
 
 /**
- * Site header: announcement strip above a transparent nav bar.
- * On load the whole header drops in from -160px over one second.
+ * Site header: announcement strip above a nav bar, fixed to the top of the
+ * window at every width. On load the whole header drops in from -160px over
+ * one second. Once the page scrolls, the announcement strip folds away and the
+ * nav bar settles onto a white ground, so it stays readable over any section.
  */
 export default function Header() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
     setOpen(false);
   }, [pathname]);
+
+  useEffect(() => {
+    // Read once on mount too, so a reload part-way down the page starts right.
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -33,6 +44,7 @@ export default function Header() {
   return (
     <motion.header
       className={styles.header}
+      data-scrolled={scrolled}
       initial={{ opacity: 0.001, y: -160 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 1, ease: FRAMER_EASE }}
