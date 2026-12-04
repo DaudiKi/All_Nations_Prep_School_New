@@ -9,13 +9,16 @@ export const FRAMER = "https://framerusercontent.com/images";
  * by id. Matching on the full file name used to miss every hashed copy and
  * send those images back to the CDN.
  *
- * Six of these were rebuilt from screenshots, because the CDN they live on
+ * Eleven of these were rebuilt from screenshots, because the CDN they live on
  * is unreachable from the build container: the girl, the cloud and the sun in
  * the call-to-action card (PzxjtzFX, rTmLCEcl, 0mOuRBxs), and the three pieces
  * of the "Welcome" stats section: the blob panel behind the cards (icqx0grm,
  * recovered as a silhouette and recoloured Blue Sky 20%), the confetti
  * squiggle (aZmSKaTD) and the school-bag mascot (qBmY3JaY), both redrawn as
- * SVG. They carry the
+ * SVG. The home page's other decorations were rebuilt the same way: the
+ * butterfly (V8Ciw8C0), the orange sticks (5YYFGfzR), the books (TiniVwaP) and
+ * the bee (x3JkEkyY) as SVG, and the swirl (66SBbfhk) as a recovered
+ * silhouette recoloured Blue Sky 60%. They carry the
  * original file names, so dropping the real exports in over them needs no
  * code change.
  */
@@ -30,8 +33,10 @@ const LOCAL_IMAGES: Record<string, string> = {
   "4XOtiKI6iCscNEmb0mGy9XI04A": "4XOtiKI6iCscNEmb0mGy9XI04A.png",
   "5Kg7FgcNN05PNOr6x9hRAfgTeKM": "5Kg7FgcNN05PNOr6x9hRAfgTeKM.png",
   "5VGBx6yTjHgUVu1aVYI4E4mY": "5VGBx6yTjHgUVu1aVYI4E4mY-f83ea15f754c78.png",
+  "5YYFGfzRc2yeu7uuMw0Xyodz2Xg": "5YYFGfzRc2yeu7uuMw0Xyodz2Xg.svg",
   "5wW5dGHvVnG9DrWJs9Ex7p0FsQ": "5wW5dGHvVnG9DrWJs9Ex7p0FsQ.svg",
   "5xiclRFD2LSkkWhyHqyVdVbw8": "5xiclRFD2LSkkWhyHqyVdVbw8.svg",
+  "66SBbfhkjy7ZkfTmknxtUP9Bck": "66SBbfhkjy7ZkfTmknxtUP9Bck.png",
   "6D6m8atVpiIPYwYa4NrwjxE0": "6D6m8atVpiIPYwYa4NrwjxE0.png",
   "6fwXWOGRpkOziZLVEDqVWeagf1c": "6fwXWOGRpkOziZLVEDqVWeagf1c.svg",
   "7tRCalcnFTIO3HM3ceeJ05HeLZU": "7tRCalcnFTIO3HM3ceeJ05HeLZU.png",
@@ -60,10 +65,12 @@ const LOCAL_IMAGES: Record<string, string> = {
   "SvKZYU9yCLrZCjmce92oTEFhM": "SvKZYU9yCLrZCjmce92oTEFhM.png",
   "SxXeSWAQZZK1wRlyzuHtRFBg3mE": "SxXeSWAQZZK1wRlyzuHtRFBg3mE.png",
   "TEMJqBXvQURQss9hYHtfakuYls": "TEMJqBXvQURQss9hYHtfakuYls.png",
+  "TiniVwaPaojpxp4972rfpZ3qQ": "TiniVwaPaojpxp4972rfpZ3qQ.svg",
   "U3wZ420cAggF0drigwF9xnLfdY": "U3wZ420cAggF0drigwF9xnLfdY.jpg",
   "UDdfush8xUxfsjTrukqKN5gVKU": "UDdfush8xUxfsjTrukqKN5gVKU.png",
   "UfE5kMk7yunMK7vA3kqT3Rua7hI": "UfE5kMk7yunMK7vA3kqT3Rua7hI-575b10610bf618.png",
   "UfpEA4VmLBwn4cI8Qqx9oXGSNA": "UfpEA4VmLBwn4cI8Qqx9oXGSNA.png",
+  "V8Ciw8C0BcGO2x1YoGeJ1H27TP8": "V8Ciw8C0BcGO2x1YoGeJ1H27TP8.svg",
   "W8hVfmKKhduFSeAGFhdKsEMhBo": "W8hVfmKKhduFSeAGFhdKsEMhBo.png",
   "WAJCT2jSflfLDgPpW2aMQNOYQQc": "WAJCT2jSflfLDgPpW2aMQNOYQQc.jpg",
   "Wmr16h3rPWHdQ7Fcwa3iDJ5WK4": "Wmr16h3rPWHdQ7Fcwa3iDJ5WK4.png",
@@ -104,6 +111,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   "v6k3cUT7PlzVaNj8E8P04cclqn4": "v6k3cUT7PlzVaNj8E8P04cclqn4.png",
   "voodniBjfKRIHq9H7TEgxNwoZ7M": "voodniBjfKRIHq9H7TEgxNwoZ7M.png",
   "w7XnwO5gj3TTVffhkPzCJGT5OM": "w7XnwO5gj3TTVffhkPzCJGT5OM.png",
+  "x3JkEkyYHvtICH3RtnrkKM9fj0g": "x3JkEkyYHvtICH3RtnrkKM9fj0g.svg",
   "yvQN7Oiy0fncaHaiHapOtzqbZs": "yvQN7Oiy0fncaHaiHapOtzqbZs.png",
   "zJw4bot23FjzxfmsFS0QymU9dnA": "zJw4bot23FjzxfmsFS0QymU9dnA.svg",
   "zOsYOt7juOctuLGwYzFJAXl2xcQ": "zOsYOt7juOctuLGwYzFJAXl2xcQ.jpg",

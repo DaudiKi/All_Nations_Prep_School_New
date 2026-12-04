@@ -32,7 +32,7 @@ export default function HomePage() {
       {/* ---- Programmes: the stacked cards ---- */}
       <section className={styles.service} aria-label="Services">
         <div className={styles.serviceInner}>
-          <SplitText as="h2" className="t-h2" text="Daycare, Kindergarten & Primary" />
+          <SplitText as="h2" className={`t-h2 ${styles.serviceTitle}`} text="Daycare, Kindergarten & Primary" />
           <StackedPrograms items={programs.slice(0, 3)} topStart={180} step={85} />
 
           <span className={styles.serviceDecoLeft}>

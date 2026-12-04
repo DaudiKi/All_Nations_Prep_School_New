@@ -31,6 +31,12 @@
 
 /* ---- Floating illustrations ---- */
 
+/* Two lines, as in the original, so the books beside the heading stay clear of it. */
+.serviceTitle {
+  max-width: 800px;
+  text-wrap: balance;
+}
+
 .serviceDecoLeft {
   position: absolute;
   top: 9%;
