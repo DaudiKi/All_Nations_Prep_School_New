@@ -62,7 +62,7 @@ export default function BlogPage() {
         </div>
       </section>
 
-      <WaveDivider variant="hill" />
+      <WaveDivider variant="cloud" />
       <CtaSection />
     </>
   );

@@ -128,7 +128,7 @@ export default async function BlogPostPage({ params }: Params) {
         </div>
       </section>
 
-      <WaveDivider variant="hill" />
+      <WaveDivider variant="cloud" />
       <CtaSection />
     </>
   );

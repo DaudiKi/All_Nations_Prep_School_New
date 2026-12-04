@@ -203,6 +203,4 @@ export const socials = [
 /** The scrolling wave strips that separate the sections. */
 export const waves = {
   cloud: { src: img("iX0LKql23jFrB8vPcaEh5Zs.png"), ratio: 9.411764705882353 },
-  grass: { src: img("S8wYOGhuYRrviKkszrpsZMw5Jo.png"), ratio: 11.713450292397662 },
-  hill: { src: img("HIBvYeGCr8v7EAaGqI8by3rcbY.png"), ratio: 11.7 },
 };

@@ -80,7 +80,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <WaveDivider variant="grass" background="var(--c-white)" />
+      <WaveDivider variant="cloud" background="var(--c-white)" />
 
       {/* ---- Ways to reach us ---- */}
       <section className={styles.help} aria-label="Contact information">
@@ -128,7 +128,7 @@ export default function ContactPage() {
       {/* ---- Where to find us ---- */}
       <section className={styles.map} aria-label="Map and location">
         <div className={styles.mapWaveTop}>
-          <WaveDivider variant="hill" flip />
+          <WaveDivider variant="cloud" flip />
         </div>
         <iframe
           className={styles.mapFrame}
@@ -138,7 +138,7 @@ export default function ContactPage() {
           referrerPolicy="no-referrer-when-downgrade"
         />
         <div className={styles.mapWaveBottom}>
-          <WaveDivider variant="hill" />
+          <WaveDivider variant="cloud" />
         </div>
       </section>
 

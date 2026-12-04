@@ -18,7 +18,7 @@ export default function GalleryPage() {
         width={{ desktop: 680 }}
       />
       <GallerySection />
-      <WaveDivider variant="hill" />
+      <WaveDivider variant="cloud" />
       <CtaSection />
     </>
   );

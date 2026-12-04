@@ -36,7 +36,7 @@ export default function TeacherPage() {
         </div>
       </section>
 
-      <WaveDivider variant="hill" />
+      <WaveDivider variant="cloud" />
       <CtaSection />
     </>
   );

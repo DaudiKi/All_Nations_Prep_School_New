@@ -141,7 +141,7 @@ export default async function ProgramDetailPage({ params }: Params) {
         </div>
       </section>
 
-      <WaveDivider variant="hill" />
+      <WaveDivider variant="cloud" />
       <CtaSection />
     </>
   );

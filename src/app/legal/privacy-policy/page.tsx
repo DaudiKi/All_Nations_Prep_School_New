@@ -108,7 +108,7 @@ export default function PrivacyPolicyPage() {
         </div>
       </section>
 
-      <WaveDivider variant="hill" />
+      <WaveDivider variant="cloud" />
       <CtaSection />
     </>
   );

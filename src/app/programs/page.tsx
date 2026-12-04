@@ -30,7 +30,7 @@ export default function ProgramsPage() {
         </div>
       </section>
 
-      <WaveDivider variant="hill" />
+      <WaveDivider variant="cloud" />
       <CtaSection />
     </>
   );
