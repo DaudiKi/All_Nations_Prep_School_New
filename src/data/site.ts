@@ -93,7 +93,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   "aZmSKaTDGnzLSsetY2OVijtMH8": "aZmSKaTDGnzLSsetY2OVijtMH8.svg",
   "cgUxHqnzsynfrQPy45i53uF2mrc": "cgUxHqnzsynfrQPy45i53uF2mrc.jpg",
   "deco": "deco-scribble.svg",
-  "dz6Ml4S5L8BHYhKzmPHcFBp0": "dz6Ml4S5L8BHYhKzmPHcFBp0.png",
+  "dz6Ml4S5L8BHYhKzmPHcFBp0": "photos/hero-wave.webp",
   "fSFfemaYzfOCuJCFaAXlmrf8SA": "fSFfemaYzfOCuJCFaAXlmrf8SA-e5646b4209de18.png",
   "fdUAFUjMe9vxQFESqjo7PZ7ts": "photos/blog-term-dates.webp",
   "h6mmvtSlJFwqYKRtfyLf1mn24": "h6mmvtSlJFwqYKRtfyLf1mn24.png",
