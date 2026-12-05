@@ -1,0 +1,336 @@
+{
+  "_about": "Which school photo goes in which slot. `photo` is the review number of the picture; `fx`/`fy` are where its subject sits (0-1) so the crop keeps it; `band` is the width in px of any frame baked into the slot's original artwork (0 = none). `orig` is the existing slot artwork whose shape (and frame) is reused; without it the slot is a plain rectangle of `size`. `frame` lists the frame's colours (hex) when it is not the usual lilac with a purple dash.",
+  "slots": [
+    {
+      "slug": "home-hero",
+      "orig": "nbtUr5ftMaQkhNIhh10G8zIoN8-748474307b2aa8.png",
+      "photo": "p60",
+      "fx": 0.55,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "stats-left",
+      "orig": "UfE5kMk7yunMK7vA3kqT3Rua7hI-575b10610bf618.png",
+      "photo": "p06",
+      "fx": 0.55,
+      "fy": 0.5,
+      "band": 14
+    },
+    {
+      "slug": "stats-right",
+      "orig": "HUWblIbnBeTTBS3qkgYdUXpZxQ-1c1552ffcf8b38.png",
+      "photo": "p15",
+      "fx": 0.5,
+      "fy": 0.45,
+      "band": 14
+    },
+    {
+      "slug": "benefit-holistic",
+      "orig": "9HX1CNsxDla7wAvIpFX7MgAC74-943be7dc54951.png",
+      "photo": "p38",
+      "fx": 0.5,
+      "fy": 0.5,
+      "band": 14,
+      "frame": [
+        "7A35F0"
+      ]
+    },
+    {
+      "slug": "benefit-excellence",
+      "orig": "AgadltgZTI3Y65hDroldEw7rMM.png",
+      "photo": "p14",
+      "fx": 0.5,
+      "fy": 0.5,
+      "band": 14,
+      "frame": [
+        "158B5B"
+      ]
+    },
+    {
+      "slug": "service-daycare",
+      "orig": "oMW8x2Vgc3BmCK3Eb2Cr86CZVk.png",
+      "photo": "p05",
+      "fx": 0.5,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "service-kindergarten",
+      "orig": "tmObnur9PDV6s8oDxeisNtwuVI.png",
+      "photo": "p16",
+      "fx": 0.6,
+      "fy": 0.45,
+      "band": 0
+    },
+    {
+      "slug": "service-primary",
+      "orig": "o4kV0rjz8VUatJ3y2WKpE0oIQc.png",
+      "photo": "p11",
+      "fx": 0.5,
+      "fy": 0.55,
+      "band": 0
+    },
+    {
+      "slug": "activity-worship",
+      "orig": "WpwksoG0YPJ6F4OxoM9lFtCaY.png",
+      "photo": "p01",
+      "fx": 0.5,
+      "fy": 0.5,
+      "band": 14
+    },
+    {
+      "slug": "activity-music",
+      "orig": "v6k3cUT7PlzVaNj8E8P04cclqn4.png",
+      "photo": "p46",
+      "fx": 0.5,
+      "fy": 0.5,
+      "band": 14
+    },
+    {
+      "slug": "activity-reading",
+      "orig": "MxmZhGb3UwlXsMiEQoXteyG8xnU.png",
+      "photo": "p04",
+      "fx": 0.45,
+      "fy": 0.45,
+      "band": 14
+    },
+    {
+      "slug": "activity-outdoor",
+      "orig": "UfpEA4VmLBwn4cI8Qqx9oXGSNA.png",
+      "photo": "p52",
+      "fx": 0.6,
+      "fy": 0.5,
+      "band": 14
+    },
+    {
+      "slug": "activity-health",
+      "orig": "6D6m8atVpiIPYwYa4NrwjxE0.png",
+      "photo": "p48",
+      "fx": 0.6,
+      "fy": 0.5,
+      "band": 14
+    },
+    {
+      "slug": "activity-numbers",
+      "orig": "8UaQWRFgO5WyJY2n2ckllqYWu9s.png",
+      "photo": "p49",
+      "fx": 0.55,
+      "fy": 0.5,
+      "band": 14
+    },
+    {
+      "slug": "about-story",
+      "orig": "UDdfush8xUxfsjTrukqKN5gVKU.png",
+      "photo": "p29",
+      "fx": 0.4,
+      "fy": 0.5,
+      "band": 14
+    },
+    {
+      "slug": "about-daycare",
+      "orig": "R6pqd1vNQ9qFbVd05JGeWAyNJjE.png",
+      "photo": "p20",
+      "fx": 0.7,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "about-kindergarten",
+      "orig": "4XOtiKI6iCscNEmb0mGy9XI04A.png",
+      "photo": "p19",
+      "fx": 0.5,
+      "fy": 0.55,
+      "band": 0
+    },
+    {
+      "slug": "about-primary",
+      "orig": "u5TTfeOO4XtRxAajUQlH2ApjI.png",
+      "photo": "p27",
+      "fx": 0.5,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "gallery-a",
+      "orig": "DlEkyYrDcKG8y9LL9WweeXb0Ho.png",
+      "photo": "p31",
+      "fx": 0.5,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "gallery-b",
+      "orig": "mFvxVablMe0lhKOkfrk83uBBodI.png",
+      "photo": "p13",
+      "fx": 0.55,
+      "fy": 0.55,
+      "band": 0
+    },
+    {
+      "slug": "gallery-c",
+      "orig": "sDvqSMwvt06yyfdwC7d73bZigA.png",
+      "photo": "p43",
+      "fx": 0.5,
+      "fy": 0.55,
+      "band": 0
+    },
+    {
+      "slug": "gallery-d",
+      "orig": null,
+      "size": [
+        900,
+        1688
+      ],
+      "photo": "p38",
+      "fx": 0.505,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "gallery-e",
+      "orig": "FCaEORe4cnpLOpjQuQiQb3L4eAE.png",
+      "photo": "p24",
+      "fx": 0.5,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "gallery-f",
+      "orig": "309UjyYI3umaDK4LYUkawD8KZ1I.png",
+      "photo": "p17",
+      "fx": 0.45,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "gallery-g",
+      "orig": "oPozb5aoHU6k9MWji5RaofJj17M.png",
+      "photo": "p30",
+      "fx": 0.5,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "gallery-h",
+      "orig": "5Kg7FgcNN05PNOr6x9hRAfgTeKM.png",
+      "photo": "p54",
+      "fx": 0.5,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "program-side-wide",
+      "orig": "Yssvp3Qz4jLUicHbpAyPPWK6HiQ.png",
+      "photo": "p28",
+      "fx": 0.55,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "program-side-tall",
+      "orig": "SvKZYU9yCLrZCjmce92oTEFhM.png",
+      "photo": "p63",
+      "fx": 0.8,
+      "fy": 0.65,
+      "band": 0
+    },
+    {
+      "slug": "program-facts",
+      "orig": "W8hVfmKKhduFSeAGFhdKsEMhBo.png",
+      "photo": "p62",
+      "fx": 0.5,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "contact-form",
+      "orig": "yvQN7Oiy0fncaHaiHapOtzqbZs.png",
+      "photo": "p47",
+      "fx": 0.55,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "blog-end-of-term",
+      "orig": "tYgOKDTvIGXmZHO9cF3rQs5azI.png",
+      "photo": "p56",
+      "fx": 0.55,
+      "fy": 0.45,
+      "band": 0
+    },
+    {
+      "slug": "blog-term-dates",
+      "orig": "fdUAFUjMe9vxQFESqjo7PZ7ts.png",
+      "photo": "p19",
+      "fx": 0.5,
+      "fy": 0.55,
+      "band": 0
+    },
+    {
+      "slug": "blog-admissions",
+      "orig": "pM0U0n1cu1HatPVcykYuqwx8gk.png",
+      "photo": "p18",
+      "fx": 0.65,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "blog-uniform",
+      "orig": "voodniBjfKRIHq9H7TEgxNwoZ7M.png",
+      "photo": "p57",
+      "fx": 0.45,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "blog-parents",
+      "orig": "tSBtQAWHd7mOC5yo9JlRPJhkxQ.png",
+      "photo": "p23",
+      "fx": 0.5,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "blog-reports",
+      "orig": "TEMJqBXvQURQss9hYHtfakuYls.png",
+      "photo": "p07",
+      "fx": 0.55,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "blog-trip",
+      "orig": "oBaPb5l6gtn1y98zRh05fzFXUCI.png",
+      "photo": "p51",
+      "fx": 0.45,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "blog-extra-1",
+      "orig": "7tRCalcnFTIO3HM3ceeJ05HeLZU.png",
+      "photo": "p33",
+      "fx": 0.55,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "blog-extra-2",
+      "orig": "R8H3hunZXURUULL7Uq8HUzi50M.png",
+      "photo": "p44",
+      "fx": 0.6,
+      "fy": 0.5,
+      "band": 0
+    },
+    {
+      "slug": "staff-1",
+      "orig": "XtK0BuwCzxgHLOlyTiMRN2LQYw.jpg",
+      "photo": "p36",
+      "fx": 0.57,
+      "fy": 0.32,
+      "band": 0,
+      "square": true
+    }
+  ]
+}

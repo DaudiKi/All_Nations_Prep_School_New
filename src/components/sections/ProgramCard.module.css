@@ -89,14 +89,17 @@
 .titleRow {
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 16px;
+  gap: 4px 16px;
   width: 100%;
 }
 
+/* Sized to its text, so a long name pushes the age onto the next line
+   instead of the two printing over each other. */
 .title {
-  flex: 1 1 0;
-  width: 1px;
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .age {
