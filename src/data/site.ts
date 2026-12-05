@@ -68,7 +68,7 @@ const LOCAL_IMAGES: Record<string, string> = {
   "NIt6BYclxnJLwr2RFcpB3GykZ0": "NIt6BYclxnJLwr2RFcpB3GykZ0.svg",
   "NwQhc3b6bpClX9YaRfHjBfCk": "NwQhc3b6bpClX9YaRfHjBfCk.jpg",
   "PlNSKzCfy9XOYinuNkWC6RRif0": "PlNSKzCfy9XOYinuNkWC6RRif0.jpg",
-  "PzxjtzFXPwAoVTJi8QORcFDRw": "PzxjtzFXPwAoVTJi8QORcFDRw.png",
+  "PzxjtzFXPwAoVTJi8QORcFDRw": "photos/cta-photo.webp",
   "R1k7Vfbt9pB7oES03zFmWRM9tmQ": "R1k7Vfbt9pB7oES03zFmWRM9tmQ.svg",
   "R6pqd1vNQ9qFbVd05JGeWAyNJjE": "photos/about-daycare.webp",
   "R8H3hunZXURUULL7Uq8HUzi50M": "photos/blog-extra-2.webp",

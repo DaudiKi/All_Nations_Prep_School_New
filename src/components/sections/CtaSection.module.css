@@ -76,12 +76,23 @@
 
 }
 
+/* A photograph, not a cut-out. Its box runs from the card's left edge (the
+   17% the inner block is pushed in) to the top of the yellow shape's diagonal,
+   and is clipped along that diagonal so the pupil seems to sit behind the
+   yellow panel. 20.48% = 17 / 83; the diagonal's top is 21.6% in, so the box
+   is 20.48 + 21.6 = 42.08% wide, and 43% leaves 0.9% to tuck under the yellow
+   so no pale seam shows. The clip's two right-hand points are the diagonal's
+   top and bottom, as a share of that 43%. */
 .kid {
   position: absolute;
+  top: 0;
   bottom: 0;
-  left: -142px;
-  width: 33%;
-  height: auto;
+  left: -20.48%;
+  width: 43%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  clip-path: polygon(0 0, 98.8% 0, 48.6% 100%, 0 100%);
 }
 
 .sparkle {
@@ -114,9 +125,6 @@
   .content {
     gap: 32px;
     max-width: 315px;
-  }
-  .kid {
-    left: -106px;
   }
   .sparkle {
     bottom: 50px;
