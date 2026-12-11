@@ -1,4 +1,5 @@
 .form {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -47,7 +48,8 @@
 }
 
 .inputWrap input,
-.inputWrap textarea {
+.inputWrap textarea,
+.inputWrap select {
   position: relative;
   z-index: 1;
   flex: 1 1 0;
@@ -70,9 +72,36 @@
   resize: vertical;
 }
 
+/* The dashed border is the field's only outline, so focus gets a clear ring
+   of its own for keyboard users. */
 .inputWrap input:focus-visible,
-.inputWrap textarea:focus-visible {
-  outline: none;
+.inputWrap textarea:focus-visible,
+.inputWrap select:focus-visible {
+  outline: 2px solid var(--inky-blue);
+  outline-offset: 2px;
+}
+
+/* A native dropdown, dressed like the text fields, with its own chevron. */
+.inputWrap select {
+  appearance: none;
+  padding-right: 36px;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23023266' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+
+.inputWrap select:invalid {
+  color: var(--c-grey);
+}
+
+/* The bot trap: present in the form, invisible to people. */
+.trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
 }
 
 .inputWrap input::placeholder,
@@ -130,6 +159,18 @@
 
 .status[data-visible="true"] {
   opacity: 1;
+}
+
+.status[data-tone="error"] {
+  color: #b3261e;
+  font-weight: 500;
+}
+
+.status a,
+.checkbox a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 @media (max-width: 1199.98px) {

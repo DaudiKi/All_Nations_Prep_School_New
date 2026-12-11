@@ -12,6 +12,8 @@ type ButtonProps = {
   type?: "button" | "submit";
   className?: string;
   icon?: ReactNode;
+  /** Only for `<button>`: greys it out and blocks clicks, e.g. while sending. */
+  disabled?: boolean;
 };
 
 /**
@@ -26,6 +28,7 @@ export default function Button({
   type = "button",
   className,
   icon,
+  disabled,
 }: ButtonProps) {
   const cls = `has-roll ${styles.button} ${styles[variant]}${className ? ` ${className}` : ""}`;
 
@@ -56,7 +59,7 @@ export default function Button({
   }
 
   return (
-    <button className={cls} type={type} aria-label={label}>
+    <button className={cls} type={type} aria-label={label} disabled={disabled}>
       {inner}
     </button>
   );

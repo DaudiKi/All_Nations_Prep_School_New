@@ -25,6 +25,12 @@
   transform: translateY(-2px);
 }
 
+.button:disabled {
+  opacity: 0.6;
+  cursor: progress;
+  transform: none;
+}
+
 /* The brand button presses down on click: the solid shadow shrinks to 1px. */
 .button:active {
   transform: translateY(2px);
