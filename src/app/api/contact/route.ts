@@ -82,8 +82,9 @@ export async function POST(request: Request) {
   const { enquiry, error } = validate(body);
   if (!enquiry) return NextResponse.json({ ok: false, error }, { status: 400 });
 
-  const user = process.env.GMAIL_USER;
-  const pass = process.env.GMAIL_APP_PASSWORD;
+  const user = process.env.GMAIL_USER?.trim();
+  // Google shows App Passwords in four spaced groups; the spaces are not part of it.
+  const pass = process.env.GMAIL_APP_PASSWORD?.replace(/\s+/g, "");
   if (!user || !pass) {
     console.error("Contact form: GMAIL_USER or GMAIL_APP_PASSWORD is not set.");
     return NextResponse.json(
