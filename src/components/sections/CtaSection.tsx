@@ -32,8 +32,8 @@ export default function CtaSection() {
                   <SplitText as="h2" className={`t-h2 ta-start ${styles.title}`} text="Bring your child to All Nations" />
                 </div>
                 <p className={`t-small ${styles.lede}`}>
-                  Write to us, call us, or visit the school at Kasangati – Namugongo Road in Kira
-                  Town. We would be glad to show you round and answer your questions.
+                  Write to us, call us, or visit the school on Kasangati Road in Kira,
+                  Kampala. We would be glad to show you round and answer your questions.
                 </p>
               </div>
               <Button href="/contact" label="Talk to us" variant="white" />

@@ -160,13 +160,13 @@ export const site = {
     "We exist to provide holistic education to children of diverse backgrounds in a safe, rich and God-fearing environment.",
   announcement: "Train up a child in the way to go",
 
-  /* Contact block as printed on the school stationery. */
-  phone: "+256 782 249 975",
-  phones: ["+256 782 249 975", "+256 757 787 880", "+256 772 470 667"],
+  /* Contact block, as supplied by the school. */
+  phone: "+256 779 537 303",
+  phones: ["+256 779 537 303"],
   email: "allnationsprep@gmail.com",
-  address: "Kasangati – Namugongo Road, Kira Town, Kampala, Uganda",
+  address: "Kira, Kasangati Road, Kampala, Uganda",
   mapUrl:
-    "https://www.google.com/maps/search/Kasangati+Namugongo+Road,+Kira+Town,+Kampala,+Uganda",
+    "https://www.google.com/maps/search/Kasangati+Road,+Kira,+Kampala,+Uganda",
   copyright: "© 2026 All Nations Prep School. All Rights Reserved.",
 
   logoMark: "/brand/logo-mark-inky-banana.svg",

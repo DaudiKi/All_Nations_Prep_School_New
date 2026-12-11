@@ -1,7 +1,7 @@
 # All Nations Prep School
 
 The website for All Nations Prep School — a Daycare, Kindergarten and Primary
-school in Kira Town, Kampala. A Next.js (App Router, React 19, TypeScript)
+school in Kira, Kampala. A Next.js (App Router, React 19, TypeScript)
 site built on the Bloomy kindergarten layout, carrying the school's own brand,
 words and photographs.
 

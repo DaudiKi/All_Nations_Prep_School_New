@@ -25,7 +25,7 @@ export default function NotFoundHero() {
               <h1 className="t-h3">Page Not Found</h1>
               <p className="t-body">
                 This page may have been moved or removed, or the link may be wrong. Head back to
-                the home page, or ring the school on +256 782 249 975.
+                the home page, or ring the school on +256 779 537 303.
               </p>
               <Button href="/" label="Back to home" />
             </div>

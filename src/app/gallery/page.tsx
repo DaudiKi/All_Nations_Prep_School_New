@@ -6,7 +6,7 @@ import WaveDivider from "@/components/sections/WaveDivider";
 
 export const metadata: Metadata = {
   title: "Our Gallery",
-  description: "Life at All Nations Prep School in Kira Town, Kampala.",
+  description: "Life at All Nations Prep School in Kira, Kampala.",
 };
 
 export default function GalleryPage() {

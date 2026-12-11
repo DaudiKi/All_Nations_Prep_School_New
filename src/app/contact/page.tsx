@@ -13,19 +13,19 @@ import styles from "./contact.module.css";
 export const metadata: Metadata = {
   title: "Contact us",
   description:
-    "Kasangati – Namugongo Road, Kira Town, Kampala. Write to us, call us, or come and see the school.",
+    "Kira, Kasangati Road, Kampala. Write to us, call us, or come and see the school.",
 };
 
 const helpCards = [
   {
     title: "Visit the school",
-    body: "Kasangati – Namugongo Road, Kira Town, Kampala, Uganda. Come and see the classrooms and meet the staff.",
+    body: "Kira, Kasangati Road, Kampala, Uganda. Come and see the classrooms and meet the staff.",
     image: img("3sNZEXpw37aMPQpGsC5MY6GDplU.png"),
     ratio: 1019 / 827,
   },
   {
     title: "Call or write",
-    body: "+256 782 249 975 · +256 757 787 880 · +256 772 470 667 · allnationsprep@gmail.com",
+    body: "+256 779 537 303 · allnationsprep@gmail.com",
     image: img("4LBkfXTwLTZlJJkiPKZ6sG6LS4.png"),
     ratio: 1033 / 827,
   },
@@ -36,7 +36,7 @@ export default function ContactPage() {
     <>
       <PageHero
         title="Contact Us"
-        subtitle="Write to us, call us, or come and see the school in Kira Town."
+        subtitle="Write to us, call us, or come and see the school in Kira."
         badge={img("xarCGu0Sc24tclIratOx58Dw.svg")}
         width={{ desktop: "none" }}
         subtitleWidth={415}
@@ -133,7 +133,7 @@ export default function ContactPage() {
         <iframe
           className={styles.mapFrame}
           title="Map showing All Nations Prep School"
-          src="https://maps.google.com/maps?q=Kasangati%20Namugongo%20Road%2C%20Kira%20Town%2C%20Kampala%2C%20Uganda&z=14&output=embed"
+          src="https://maps.google.com/maps?q=Kasangati%20Road%2C%20Kira%2C%20Kampala%2C%20Uganda&z=14&output=embed"
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
         />

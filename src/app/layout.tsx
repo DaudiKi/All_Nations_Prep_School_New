@@ -22,12 +22,12 @@ export const metadata: Metadata = {
     template: "%s — All Nations Prep School",
   },
   description:
-    "To be the school that provides holistic education to children of diverse backgrounds. Daycare, Kindergarten and Primary in Kira Town, Kampala.",
+    "To be the school that provides holistic education to children of diverse backgrounds. Daycare, Kindergarten and Primary in Kira, Kampala.",
   openGraph: {
     type: "website",
     title: "All Nations Prep School — Daycare, Kindergarten & Primary in Kira, Kampala",
     description:
-      "To be the school that provides holistic education to children of diverse backgrounds. Daycare, Kindergarten and Primary in Kira Town, Kampala.",
+      "To be the school that provides holistic education to children of diverse backgrounds. Daycare, Kindergarten and Primary in Kira, Kampala.",
     images: ["/brand/primary-logo-inky-banana.svg"],
   },
   icons: {

@@ -49,8 +49,8 @@ export default function AboutPage() {
                   text="A school for children of every background"
                 />
                 <p className="t-body">
-                  All Nations Prep School is a Daycare, Kindergarten and Primary school in Kira
-                  Town, Kampala. Our name is our promise: children come to us from many homes and
+                  All Nations Prep School is a Daycare, Kindergarten and Primary school in Kira,
+                  Kampala. Our name is our promise: children come to us from many homes and
                   many backgrounds, and every one of them is taught, known and cared for here.
                 </p>
               </div>

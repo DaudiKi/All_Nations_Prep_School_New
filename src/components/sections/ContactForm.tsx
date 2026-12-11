@@ -181,7 +181,7 @@ export default function ContactForm() {
           <>
             {error || "Your message could not be sent."} Please try again, or email us at{" "}
             <a href="mailto:allnationsprep@gmail.com">allnationsprep@gmail.com</a> or call{" "}
-            <a href="tel:+256782249975">+256 782 249 975</a>.
+            <a href="tel:+256779537303">+256 779 537 303</a>.
           </>
         )}
       </p>

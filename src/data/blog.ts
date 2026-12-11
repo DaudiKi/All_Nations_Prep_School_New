@@ -119,8 +119,8 @@ export const postBody = {
     {
       heading: "How to reach the office",
       paragraphs: [
-        "Until notices are published here, please ring the school on +256 782 249 975, +256 757 787 880 or +256 772 470 667, or write to allnationsprep@gmail.com.",
-        "You are also welcome to call at the school in person: Kasangati – Namugongo Road, Kira Town, Kampala.",
+        "Until notices are published here, please ring the school on +256 779 537 303, or write to allnationsprep@gmail.com.",
+        "You are also welcome to call at the school in person: Kira, Kasangati Road, Kampala.",
       ],
       images: [],
     },

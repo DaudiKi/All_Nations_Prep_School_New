@@ -10,7 +10,7 @@ import styles from "./programs.module.css";
 export const metadata: Metadata = {
   title: "Our sections",
   description:
-    "Daycare, Kindergarten and Primary at All Nations Prep School, Kira Town, Kampala.",
+    "Daycare, Kindergarten and Primary at All Nations Prep School, Kira, Kampala.",
 };
 
 export default function ProgramsPage() {
