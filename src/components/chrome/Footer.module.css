@@ -231,6 +231,16 @@
     flex-direction: column;
     gap: 12px;
   }
+  /* A finger needs a taller target than a mouse: each link becomes a 36px
+     row, with the list's gap taken up by the rows themselves. */
+  .menu ul {
+    gap: 0;
+  }
+  .menuLink {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+  }
 }
 
 /* The pinwheel in the wordmark turns slowly, as in the design. */

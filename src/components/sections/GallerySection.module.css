@@ -164,23 +164,38 @@
     flex-direction: column;
     height: auto;
   }
+  /* Stacked in a column, their desktop "flex: 1 1 0" turned into a zero
+     height basis plus growth, which opened a blank gap and stretched the tall
+     photo. Fixed heights here, so nothing grows. */
+  /* Heights follow the screen width, so tiles keep a sensible shape from a
+     small phone up to a large one, instead of turning into thin strips. */
   .quad {
+    flex: none;
     width: 100%;
     height: auto;
-    grid-template-rows: repeat(2, 150px);
+    grid-template-rows: repeat(2, clamp(150px, 42vw, 320px));
   }
   .tall {
+    flex: none;
     width: 100%;
     max-width: none;
-    height: 240px;
+    height: clamp(260px, 80vw, 560px);
+  }
+  /* Here the tall portrait shows as a wide strip; keep the face in it. */
+  .tall img {
+    object-position: center 22%;
   }
   .right {
     width: 100%;
     max-width: none;
-    grid-template-rows: 180px min-content;
+    grid-template-rows: auto min-content;
   }
   .rightTall {
-    height: 180px;
+    height: clamp(180px, 48vw, 360px);
+  }
+  /* Faces sit in the upper part of these portraits. */
+  .tile img {
+    object-position: center 30%;
   }
   .markLeft {
     display: none;

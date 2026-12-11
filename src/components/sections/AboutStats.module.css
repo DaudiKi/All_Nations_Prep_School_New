@@ -212,14 +212,27 @@
   .panelBg {
     display: none;
   }
+  /* The heading is narrower and centred here, and the sun's desktop spot sat
+     on its first letter; it moves out to the left edge. */
+  .sun {
+    left: 2%;
+  }
+  /* Stacked, each card used to be as wide as the photo is tall, so it hid
+     nearly all of the photo, faces included. Here the card is a fixed share
+     of the row and overlaps only the photo's left edge. */
   .half,
   .half[data-gap="true"] {
     flex: none;
     width: 100%;
-    padding-left: 140px;
+    padding-left: 34%;
   }
   .card {
+    width: 46%;
+    aspect-ratio: auto;
     padding: 24px;
+  }
+  .text {
+    width: 100%;
   }
   .icon {
     width: 24px;
@@ -242,8 +255,7 @@
   .panel {
     max-width: 390px;
   }
-  .half,
-  .half[data-gap="true"] {
-    padding-left: 100px;
+  .card {
+    padding: 20px 18px;
   }
 }

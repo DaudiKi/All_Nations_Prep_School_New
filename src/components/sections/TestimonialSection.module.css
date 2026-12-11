@@ -90,7 +90,9 @@
   .container {
     gap: 60px;
   }
-  .column:last-child {
+  /* By index, not :last-child: the two fade shades come after the columns,
+     so :last-child never matched and three columns stayed on tablets. */
+  .column[data-col="2"] {
     display: none;
   }
 }
@@ -105,7 +107,7 @@
   .columns {
     height: 480px;
   }
-  .column:nth-child(2) {
+  .column[data-col="1"] {
     display: none;
   }
 }

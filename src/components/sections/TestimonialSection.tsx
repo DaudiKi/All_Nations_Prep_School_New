@@ -32,7 +32,7 @@ export default function TestimonialSection() {
 
         <Appear className={styles.columns} y={30}>
           {columns.map((column, c) => (
-            <div className={styles.column} key={c}>
+            <div className={styles.column} key={c} data-col={c}>
               <Ticker direction="vertical" velocity={40} gap={24} reverse={c !== 1} hoverModifier={60}>
                 <div className={styles.columnInner}>
                   {column.map((item) => (

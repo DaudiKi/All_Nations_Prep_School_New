@@ -161,6 +161,14 @@
   .sparkle {
     display: none;
   }
+  /* The photo is hidden here, so its slanted pale strip has nothing to hold
+     and only crowded the text. The whole card turns yellow instead. */
+  .card {
+    background-color: var(--yellow-banana);
+  }
+  .innerBg {
+    display: none;
+  }
   .corner {
     width: 140px;
   }

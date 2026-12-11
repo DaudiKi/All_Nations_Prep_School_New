@@ -128,8 +128,8 @@
 
 .checkbox input {
   flex: none;
-  width: 16px;
-  height: 16px;
+  width: 20px;
+  height: 20px;
   margin: 0;
   border-radius: var(--radius-xs);
   border: 1px solid var(--line-strong);

@@ -121,6 +121,12 @@
   .serviceInner {
     gap: 24px;
   }
+  /* The heading runs wider here, so the books move out past its end and up. */
+  .serviceDecoRight {
+    top: -5%;
+    left: 95%;
+    width: 64px;
+  }
   .blogGrid {
     grid-template-columns: repeat(2, minmax(50px, 1fr));
   }

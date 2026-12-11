@@ -33,7 +33,9 @@ export default function Accordion({ items }: { items: AccordionItem[] }) {
                 {item.title}
               </span>
             </button>
-            <div className={styles.panel} data-open={isOpen}>
+            {/* A closed panel is clipped to nothing, so screen readers and the
+                tab order skip it too. */}
+            <div className={styles.panel} data-open={isOpen} aria-hidden={!isOpen} inert={!isOpen}>
               <div className={styles.panelInner}>
                 <p className="t-small" style={{ color: "var(--inky-blue)" }}>
                   {item.body}
