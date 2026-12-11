@@ -168,10 +168,10 @@ export const site = {
   /* The school's own Google Maps listing ("All Nations Preparatory School"),
      shared from Maps by the school. Every "open in Maps" link uses it. */
   mapUrl: "https://maps.app.goo.gl/6yVCjxG9mSWsUxxA9",
-  /* The map on the contact page: the same listing, found by its name and
-     biased to its spot on Kasangati - Kira Road, so it shows the same pin. */
+  /* The map on the contact page: the same listing, found by its name, and
+     centred on it (a fixed centre point left the pin off to one side). */
   mapEmbedUrl:
-    "https://maps.google.com/maps?q=All%20Nations%20Preparatory%20School%2C%20Kasangati%20-%20Kira%20Rd%2C%20Kira&ll=0.4036,32.6228&z=16&output=embed",
+    "https://maps.google.com/maps?q=All%20Nations%20Preparatory%20School%2C%20Kasangati%20-%20Kira%20Rd%2C%20Kira&z=16&output=embed",
   copyright: "© 2026 All Nations Prep School. All Rights Reserved.",
 
   logoMark: "/brand/logo-mark-inky-banana.svg",

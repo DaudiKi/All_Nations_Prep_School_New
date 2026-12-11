@@ -143,6 +143,19 @@ export default function ContactPage() {
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
         />
+        {/* The map itself is Google's and can't be given our link, so a clear
+            layer over it does the job: tap anywhere on the map, or the button,
+            and the school's own listing opens in Google Maps. */}
+        <a
+          className={styles.mapLink}
+          href={site.mapUrl}
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Open All Nations Prep School in Google Maps"
+        />
+        <a className={styles.mapButton} href={site.mapUrl} target="_blank" rel="noreferrer">
+          Open in Google Maps
+        </a>
         <div className={styles.mapWaveBottom}>
           <WaveDivider variant="cloud" />
         </div>
