@@ -1,5 +1,6 @@
 import nodemailer from "nodemailer";
 import { NextResponse } from "next/server";
+import { renderEnquiryEmail } from "./emailTemplate";
 
 /**
  * Receives the contact form and emails it to the school's Gmail inbox.
@@ -31,14 +32,6 @@ type Enquiry = {
 
 const text = (value: unknown, max: number) =>
   typeof value === "string" ? value.trim().slice(0, max) : "";
-
-const escapeHtml = (value: string) =>
-  value
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;")
-    .replace(/'/g, "&#39;");
 
 /** Header values must stay on one line, or they could inject extra headers. */
 const oneLine = (value: string) => value.replace(/[\r\n]+/g, " ");
@@ -93,41 +86,7 @@ export async function POST(request: Request) {
     );
   }
 
-  const rows: [string, string][] = [
-    ["Parent or guardian", enquiry.name],
-    ["Phone", enquiry.phone],
-    ["Email", enquiry.email],
-    ["Child's name", enquiry.child],
-    ["Child's age", enquiry.age],
-    ["Section", enquiry.section],
-  ];
-  const message = enquiry.message || "(no message)";
-
-  const plain = [
-    "New enquiry from the All Nations Prep School website",
-    "",
-    ...rows.map(([label, value]) => `${label}: ${value}`),
-    "",
-    "Message:",
-    message,
-  ].join("\n");
-
-  const html = `
-    <div style="font-family:Arial,Helvetica,sans-serif;color:#023266;max-width:560px">
-      <h2 style="margin:0 0 16px">New enquiry from the website</h2>
-      <table style="border-collapse:collapse;width:100%">
-        ${rows
-          .map(
-            ([label, value]) =>
-              `<tr><td style="padding:6px 12px 6px 0;color:#555;white-space:nowrap;vertical-align:top">${label}</td>` +
-              `<td style="padding:6px 0"><strong>${escapeHtml(value)}</strong></td></tr>`
-          )
-          .join("")}
-      </table>
-      <h3 style="margin:20px 0 8px">Message</h3>
-      <p style="white-space:pre-wrap;margin:0">${escapeHtml(message)}</p>
-      <p style="margin:24px 0 0;color:#777;font-size:13px">Press Reply to answer ${escapeHtml(enquiry.name)} directly.</p>
-    </div>`;
+  const { html, text: plain } = renderEnquiryEmail(enquiry);
 
   try {
     const transport = nodemailer.createTransport({

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Email signature · All Nations Prep School</title>
+<style>
+  body { margin: 0; padding: 32px 16px; background: #FFFDF5; font-family: Arial, Helvetica, sans-serif; color: #023266; }
+  main { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 24px; margin: 0 0 8px; }
+  ol { line-height: 1.7; padding-left: 20px; }
+  .frame { margin: 24px 0; padding: 24px; background: #fff; border: 2px dashed #9ACED4; border-radius: 16px; }
+  .note { font-size: 13px; color: #5B6B80; }
+  button { margin-top: 8px; padding: 10px 18px; border: 0; border-radius: 999px; background: #F1A719; color: #023266; font: bold 14px Arial, Helvetica, sans-serif; cursor: pointer; }
+</style>
+</head>
+<body>
+<main>
+  <h1>All Nations Prep School: Gmail signature</h1>
+  <p>Add this to the school's Gmail once, and every email you send gets the school's logo and contact details.</p>
+  <ol>
+    <li>Press <strong>Copy signature</strong> below (or select everything inside the dashed box and copy it).</li>
+    <li>In Gmail, open <strong>Settings</strong> (the gear) → <strong>See all settings</strong> → <strong>General</strong> → <strong>Signature</strong> → <strong>Create new</strong>, name it <em>School</em>.</li>
+    <li>Click in the signature box and paste. Change "Admissions Office" if a different person or office is signing.</li>
+    <li>Under <strong>Signature defaults</strong>, choose it for <em>New emails</em> and for <em>On reply/forward</em>.</li>
+    <li>Scroll down and press <strong>Save Changes</strong>.</li>
+  </ol>
+
+  <div class="frame">
+    <div id="signature">
+      <table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;color:#023266">
+        <tr>
+          <td style="padding:0 16px 0 0;vertical-align:middle">
+            <a href="https://allnationsprepschool.com" style="text-decoration:none"><img src="https://allnationsprepschool.com/email/logo-mark.png" width="64" height="76" alt="All Nations Prep School" style="display:block;width:64px;height:76px;border:0"></a>
+          </td>
+          <td style="padding:0 0 0 16px;border-left:3px solid #F1A719;vertical-align:middle">
+            <div style="font-size:14px;font-weight:bold;color:#023266">Admissions Office</div>
+            <div style="font-size:16px;font-weight:bold;color:#023266;margin-top:2px">All Nations Prep School</div>
+            <div style="font-size:12px;font-style:italic;color:#028593;margin-top:2px">Train up a child in the way to go</div>
+            <div style="font-size:12px;color:#023266;margin-top:8px;line-height:1.6">
+              <a href="tel:+256782249975" style="color:#023266;text-decoration:none">+256 782 249 975</a> &nbsp;·&nbsp;
+              <a href="tel:+256757787880" style="color:#023266;text-decoration:none">+256 757 787 880</a> &nbsp;·&nbsp;
+              <a href="tel:+256772470667" style="color:#023266;text-decoration:none">+256 772 470 667</a><br>
+              <a href="mailto:allnationsprep@gmail.com" style="color:#023266;text-decoration:none">allnationsprep@gmail.com</a> &nbsp;·&nbsp;
+              <a href="https://allnationsprepschool.com" style="color:#028593;font-weight:bold;text-decoration:none">allnationsprepschool.com</a><br>
+              <span style="color:#5B6B80">Kasangati – Namugongo Road, Kira Town, Kampala, Uganda</span>
+            </div>
+          </td>
+        </tr>
+      </table>
+    </div>
+  </div>
+  <button type="button" id="copy">Copy signature</button>
+  <p class="note" id="status">If the button doesn't work in your browser, select everything inside the dashed box with your mouse and press Ctrl+C (Cmd+C on a Mac).</p>
+</main>
+<script>
+  document.getElementById("copy").addEventListener("click", async () => {
+    const el = document.getElementById("signature");
+    const status = document.getElementById("status");
+    try {
+      const html = el.innerHTML;
+      await navigator.clipboard.write([
+        new ClipboardItem({
+          "text/html": new Blob([html], { type: "text/html" }),
+          "text/plain": new Blob([el.innerText], { type: "text/plain" }),
+        }),
+      ]);
+      status.textContent = "Copied. Now paste it into Gmail's signature box.";
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(el);
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      status.textContent = "Selected. Press Ctrl+C (Cmd+C on a Mac) to copy, then paste it into Gmail.";
+    }
+  });
+</script>
+</body>
+</html>
