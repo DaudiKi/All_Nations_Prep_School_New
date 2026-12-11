@@ -9,7 +9,8 @@
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(50px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 380px));
+  justify-content: center;
   gap: 24px;
   width: 100%;
   max-width: var(--container);
@@ -20,7 +21,6 @@
     padding: 80px 30px;
   }
   .grid {
-    grid-template-columns: repeat(2, minmax(50px, 1fr));
     gap: 16px;
   }
 }
@@ -30,6 +30,6 @@
     padding: 60px 20px;
   }
   .grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 380px);
   }
 }

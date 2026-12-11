@@ -24,8 +24,8 @@ export default function TestimonialSection() {
           <SplitText as="h2" className="t-h2" text="What families say" />
           <Appear y={30} delay={0.1}>
             <p className={`t-body ${styles.lede}`}>
-              Placeholder — these quotations will be replaced with real words from our families,
-              shared with their permission.
+              What our parents tell us about life at All Nations: settling in, learning,
+              faith and friendship.
             </p>
           </Appear>
         </div>

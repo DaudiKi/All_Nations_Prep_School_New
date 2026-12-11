@@ -19,7 +19,7 @@ export default function TestimonialCard({
       <p className="t-small">{item.quote}</p>
       <div className={styles.author}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={item.avatar} alt="" />
+        <img className={item.mark ? styles.mark : undefined} src={item.avatar} alt="" />
         <p className="t-h5">{item.name}</p>
       </div>
     </article>

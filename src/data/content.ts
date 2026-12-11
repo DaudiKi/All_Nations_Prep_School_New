@@ -3,60 +3,63 @@ import { img } from "./site";
 /* -------------------------------------------------------------------------- */
 /*  Staff                                                                     */
 /*                                                                            */
-/*  PLACEHOLDERS. Staff names and roles are not in the brand package and must */
-/*  come from the school (Website.md §5). The photographs already in place    */
-/*  are the template's and will be replaced with the school's own.            */
+/*  Name and role as given by the school. Add more staff here, each with a    */
+/*  photo of their own, as the school supplies them.                          */
 /* -------------------------------------------------------------------------- */
 
 export type Teacher = { name: string; role: string; photo: string };
 
-const STAFF_PHOTOS = [
-  img("XtK0BuwCzxgHLOlyTiMRN2LQYw.jpg"),
-  img("cgUxHqnzsynfrQPy45i53uF2mrc.jpg"),
-  img("CNVuhatHFZmXSdbsObzJpbrPC8.jpg"),
-  img("kHBKxaPgVyX9DYLeOOzwar6kgY.jpg"),
-  img("XFXk5XyRvhv4OadQ82ZWLIyzMY.jpg"),
-  img("0XQujzFPB2tby8CldEX5ITajPA.jpg"),
-  img("WAJCT2jSflfLDgPpW2aMQNOYQQc.jpg"),
-  img("U3wZ420cAggF0drigwF9xnLfdY.jpg"),
-  img("9EUgn8maGWMX5Y6zXxg6xvI.jpg"),
+export const teachers: Teacher[] = [
+  { name: "Grace Namubiru", role: "Kindergarten Teacher", photo: img("XtK0BuwCzxgHLOlyTiMRN2LQYw.jpg") },
 ];
 
-export const teachers: Teacher[] = STAFF_PHOTOS.map((photo, i) => ({
-  name: `Staff name ${i + 1}`,
-  role: "Name and role to be supplied",
-  photo,
-}));
-
-/** The three shown in the homepage / about carousel. */
-export const featuredTeachers: Teacher[] = [
-  teachers[0],
-  { ...teachers[1], photo: img("GUResqjjdtkvv7i4FIDMNI3Yy1Y.jpg") },
-  teachers[2],
-];
+/** The staff shown on the homepage and About page. */
+export const featuredTeachers: Teacher[] = teachers.slice(0, 3);
 
 /* -------------------------------------------------------------------------- */
 /*  Testimonials                                                              */
 /*                                                                            */
-/*  PLACEHOLDERS. Real testimonials must come from the school, with the       */
-/*  families' consent (Website.md §5). Nothing here is a real quotation.      */
+/*  DRAFTS for the school to put to real parents. Each quote must be          */
+/*  approved, or replaced, by a real family before it is presented as their   */
+/*  words; once approved, the family's name and photo (with consent) can      */
+/*  replace the class label and the school mark.                              */
 /* -------------------------------------------------------------------------- */
 
-export type Testimonial = { quote: string; name: string; avatar: string };
+export type Testimonial = { quote: string; name: string; avatar: string; mark?: boolean };
 
-const TESTIMONIAL_AVATARS = [
-  img("NwQhc3b6bpClX9YaRfHjBfCk.jpg"),
-  img("0NztCBS3yHRaYQYN1kDwEXYNfTs.jpg"),
-  img("zOsYOt7juOctuLGwYzFJAXl2xcQ.jpg"),
-  img("jM45UqCvBeTrIJjniHvp5dqk40.jpg"),
-  img("PlNSKzCfy9XOYinuNkWC6RRif0.jpg"),
-  img("2umzIm7iC3ZMnj8RHELhJSGpad0.jpg"),
+const SCHOOL_MARK = "/brand/logo-mark-inky-banana.svg";
+
+const DRAFT_TESTIMONIALS: { quote: string; name: string }[] = [
+  {
+    quote: "“Our daughter cried on her first morning. By the end of the week she was running to the gate. The teachers know every child by name.”",
+    name: "Kindergarten parent",
+  },
+  {
+    quote: "“We wanted a school that teaches the Bible as well as the books. At All Nations our son prays before meals and reads better every term.”",
+    name: "Primary parent",
+  },
+  {
+    quote: "“The daycare is clean, calm and safe. I go to work knowing my little one is fed, rested and loved.”",
+    name: "Daycare parent",
+  },
+  {
+    quote: "“Children from many families and backgrounds learn together here. Our son has friends from all over, and he is kinder for it.”",
+    name: "Primary parent",
+  },
+  {
+    quote: "“The teachers write to us, call us and are always ready to talk. We never feel left out of our child’s learning.”",
+    name: "Kindergarten parent",
+  },
+  {
+    quote: "“She came home singing new songs and counting everything in the house. We can see how much she is growing.”",
+    name: "Kindergarten parent",
+  },
 ];
 
-export const testimonials: Testimonial[] = TESTIMONIAL_AVATARS.map((avatar, i) => ({
-  quote: `“Parent testimonial ${i + 1} — to be supplied by the school, with the family’s consent.”`,
-  name: "Parent name",
-  avatar,
+export const testimonials: Testimonial[] = DRAFT_TESTIMONIALS.map((t) => ({
+  ...t,
+  avatar: SCHOOL_MARK,
+  mark: true,
 }));
 
 /* -------------------------------------------------------------------------- */

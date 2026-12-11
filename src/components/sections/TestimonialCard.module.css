@@ -37,6 +37,13 @@
   flex: none;
 }
 
+/* The school's mark stands in until a family supplies a photo. */
+.author img.mark {
+  object-fit: contain;
+  padding: 8px;
+  background-color: var(--c-white);
+}
+
 .author p {
   font-size: 20px;
 }

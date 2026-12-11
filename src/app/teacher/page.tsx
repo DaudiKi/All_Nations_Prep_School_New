@@ -19,7 +19,7 @@ export default function TeacherPage() {
     <>
       <PageHero
         title="Our Staff"
-        subtitle="The staff who teach and care for our children. Names and roles will be added once the school supplies them."
+        subtitle="The staff who teach and care for our children."
         badge={img("nuP9Dc0UBcZJnkendwqsool2s.svg")}
         width={{ desktop: 595, tablet: 595, phone: "none" }}
         badgePlacement={{ left: "9%", top: "87%", width: 80 }}

@@ -57,16 +57,18 @@
   max-width: 480px;
 }
 
+/* Centred, and no card wider than 380px, so one teacher or three both sit
+   well. */
 .cards {
-  display: flex;
-  align-items: center;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 380px));
+  justify-content: center;
   gap: 24px;
   width: 100%;
 }
 
 .slot {
-  flex: 1 1 0;
-  width: 1px;
+  width: 100%;
 }
 
 @media (max-width: 1199.98px) {
@@ -77,12 +79,7 @@
     gap: 60px;
   }
   .cards {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(50px, 1fr));
     gap: 16px;
-  }
-  .slot {
-    width: 100%;
   }
 }
 
@@ -94,7 +91,7 @@
     gap: 40px;
   }
   .cards {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 380px);
   }
   .deco1,
   .deco2 {

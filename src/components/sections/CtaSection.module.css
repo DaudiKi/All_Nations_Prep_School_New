@@ -142,9 +142,12 @@
   .card {
     justify-content: center;
   }
+  /* The photo moves above the text, full width, with a slanted lower edge
+     that echoes the diagonal on larger screens. */
   .inner {
     width: 100%;
-    padding: 60px 20px;
+    flex-direction: column;
+    padding: 0 20px 60px;
   }
   .content {
     align-items: center;
@@ -157,12 +160,25 @@
   .title.title {
     text-align: center;
   }
-  .kid,
-  .sparkle {
-    display: none;
+  .kid {
+    position: relative;
+    order: -1;
+    left: auto;
+    width: calc(100% + 40px);
+    max-width: none;
+    height: auto;
+    aspect-ratio: 4 / 3.4;
+    margin: 0 -20px 32px;
+    object-position: center 20%;
+    clip-path: polygon(0 0, 100% 0, 100% 86%, 0 100%);
   }
-  /* The photo is hidden here, so its slanted pale strip has nothing to hold
-     and only crowded the text. The whole card turns yellow instead. */
+  .sparkle {
+    bottom: 24px;
+    right: 18px;
+    width: 56px;
+  }
+  /* The slanted pale strip belongs to the side-by-side layout; here the
+     whole card is yellow under the photo. */
   .card {
     background-color: var(--yellow-banana);
   }
@@ -170,7 +186,7 @@
     display: none;
   }
   .corner {
-    width: 140px;
+    display: none;
   }
 }
 
