@@ -14,7 +14,7 @@ export default function GalleryPage() {
     <>
       <PageHero
         title="Our Gallery"
-        subtitle="Life at All Nations Prep School. These pictures are placeholders until the school supplies its own, with the families' consent."
+        subtitle="Life at All Nations Prep School: our classrooms, our children and our days together."
         width={{ desktop: 680 }}
       />
       <GallerySection />

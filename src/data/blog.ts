@@ -125,10 +125,15 @@ export const postBody = {
       images: [],
     },
   ],
-  editor: { name: "Office of the Headteacher", avatar: img("nsfIMOEqPvwiITHB8f52uEgS1w.png") },
-  share: [
-    { label: "Instagram", href: "https://instagram.com" },
-    { label: "Linkedin", href: "https://linkedin.com" },
-    { label: "Twitter", href: "https://twitter.com" },
-  ],
+  editor: { name: "Office of the Headteacher", avatar: "/brand/logo-mark-inky-banana.svg" },
+  /** Share links for a notice: WhatsApp first, as most parents use it. */
+  share: (url: string, title: string) => {
+    const u = encodeURIComponent(url);
+    const t = encodeURIComponent(title);
+    return [
+      { label: "WhatsApp", href: `https://wa.me/?text=${t}%20${u}` },
+      { label: "Facebook", href: `https://www.facebook.com/sharer/sharer.php?u=${u}` },
+      { label: "X", href: `https://twitter.com/intent/tweet?url=${u}&text=${t}` },
+    ];
+  },
 };

@@ -3,6 +3,7 @@ import { Nunito } from "next/font/google";
 import Footer from "@/components/chrome/Footer";
 import Header from "@/components/chrome/Header";
 import PageTransition from "@/components/chrome/PageTransition";
+import { site } from "@/data/site";
 import "@/styles/globals.css";
 
 /* Arial Rounded MT is the school's typeface and is self-hosted in globals.css.
@@ -16,7 +17,7 @@ const nunito = Nunito({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://allnationsprep.example.com"),
+  metadataBase: new URL(site.url),
   title: {
     default: "All Nations Prep School — Daycare, Kindergarten & Primary in Kira, Kampala",
     template: "%s — All Nations Prep School",
@@ -28,10 +29,14 @@ export const metadata: Metadata = {
     title: "All Nations Prep School — Daycare, Kindergarten & Primary in Kira, Kampala",
     description:
       "To be the school that provides holistic education to children of diverse backgrounds. Daycare, Kindergarten and Primary in Kira, Kampala.",
-    images: ["/brand/primary-logo-inky-banana.svg"],
+    siteName: "All Nations Prep School",
+    locale: "en_UG",
   },
+  /* The link-preview picture and the iPhone home-screen icon are the files
+     opengraph-image.jpg, twitter-image.jpg and apple-icon.png in this folder. */
   icons: {
     icon: "/brand/logo-mark-inky-banana.svg",
+    apple: "/apple-icon.png",
   },
 };
 

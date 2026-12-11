@@ -11,8 +11,8 @@ const COLUMN_BG = ["var(--blue-sky-20)", "var(--fruity-green-20)", "var(--yellow
 
 /**
  * Three columns of quotes drifting upwards at different speeds, faded out at
- * the top and bottom edges. The quotes themselves are placeholders until the
- * school supplies real ones with the families' consent.
+ * the top and bottom edges. The quotes are drafts for the school to put to
+ * real parents (see src/data/content.ts).
  */
 export default function TestimonialSection() {
   const columns = [testimonials.slice(0, 2), testimonials.slice(2, 4), testimonials.slice(4, 6)];

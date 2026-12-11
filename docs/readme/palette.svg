@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150" font-family="Arial Rounded MT Bold, Arial, Helvetica, sans-serif">
+  <g>
+    <rect x="0" y="0" width="205" height="96" rx="18" fill="#023266"/>
+    <text x="16" y="122" font-size="17" font-weight="700" fill="#023266">Inky Blue</text>
+    <text x="16" y="143" font-size="14" fill="#6784a3">#023266</text>
+  </g>
+  <g transform="translate(225 0)">
+    <rect x="0" y="0" width="205" height="96" rx="18" fill="#F1A719"/>
+    <text x="16" y="122" font-size="17" font-weight="700" fill="#023266">Yellow Banana</text>
+    <text x="16" y="143" font-size="14" fill="#6784a3">#F1A719</text>
+  </g>
+  <g transform="translate(450 0)">
+    <rect x="0" y="0" width="205" height="96" rx="18" fill="#028593"/>
+    <text x="16" y="122" font-size="17" font-weight="700" fill="#023266">Blue Sky</text>
+    <text x="16" y="143" font-size="14" fill="#6784a3">#028593</text>
+  </g>
+  <g transform="translate(675 0)">
+    <rect x="0" y="0" width="205" height="96" rx="18" fill="#019042"/>
+    <text x="16" y="122" font-size="17" font-weight="700" fill="#023266">Fruity Green</text>
+    <text x="16" y="143" font-size="14" fill="#6784a3">#019042</text>
+  </g>
+</svg>

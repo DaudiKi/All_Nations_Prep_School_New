@@ -139,6 +139,8 @@ export const img = (file: string) => {
 
 export const site = {
   name: "All Nations Prep School",
+  /* The live address. Link previews, the sitemap and share links build on it. */
+  url: "https://allnationsprepschool.com",
   shortName: "All Nations",
 
   /* Quoted exactly from the brand book — do not paraphrase. */

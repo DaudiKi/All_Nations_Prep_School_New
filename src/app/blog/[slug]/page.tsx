@@ -7,6 +7,7 @@ import PageHero from "@/components/sections/PageHero";
 import WaveDivider from "@/components/sections/WaveDivider";
 import Ticker from "@/components/ui/Ticker";
 import { getPost, postBody, posts } from "@/data/blog";
+import { site } from "@/data/site";
 import styles from "./post.module.css";
 
 type Params = { params: Promise<{ slug: string }> };
@@ -114,7 +115,7 @@ export default async function BlogPostPage({ params }: Params) {
             <div className={styles.shareGroup}>
               <p className="t-body">Share</p>
               <div className={styles.row}>
-                {postBody.share.map((link, i) => (
+                {postBody.share(`${site.url}/blog/${post.slug}`, post.title).map((link, i) => (
                   <Fragment key={link.label}>
                     {i > 0 ? <span className={`t-body ${styles.slash}`}>/</span> : null}
                     <a className={`t-body ${styles.shareLink}`} href={link.href} target="_blank" rel="noreferrer">
