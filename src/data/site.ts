@@ -167,7 +167,7 @@ export const site = {
   address: "Kira, Kasangati Road, Kampala, Uganda",
   /* The school's own Google Maps listing ("All Nations Preparatory School"),
      shared from Maps by the school. Every "open in Maps" link uses it. */
-  mapUrl: "https://maps.app.goo.gl/6yVCjxG9mSWsUxxA9",
+  mapUrl: "https://maps.app.goo.gl/jtxApHsr6i3fjyqM7",
   /* The map on the contact page: the same listing, found by its name, and
      centred on it (a fixed centre point left the pin off to one side). */
   mapEmbedUrl:
