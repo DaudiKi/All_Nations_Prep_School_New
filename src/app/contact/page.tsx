@@ -22,6 +22,7 @@ const helpCards = [
     body: "Kira, Kasangati Road, Kampala, Uganda. Come and see the classrooms and meet the staff.",
     image: img("3sNZEXpw37aMPQpGsC5MY6GDplU.png"),
     ratio: 1019 / 827,
+    link: { href: site.mapUrl, label: "Get directions on Google Maps" },
   },
   {
     title: "Call or write",
@@ -110,6 +111,11 @@ export default function ContactPage() {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={card.image} alt="" style={{ aspectRatio: String(card.ratio) }} />
                   <p className="t-body">{card.body}</p>
+                  {card.link ? (
+                    <a className={`t-label ${styles.helpLink}`} href={card.link.href} target="_blank" rel="noreferrer">
+                      {card.link.label} →
+                    </a>
+                  ) : null}
                 </article>
               </Appear>
             ))}
@@ -133,7 +139,7 @@ export default function ContactPage() {
         <iframe
           className={styles.mapFrame}
           title="Map showing All Nations Prep School"
-          src="https://maps.google.com/maps?q=Kasangati%20Road%2C%20Kira%2C%20Kampala%2C%20Uganda&z=14&output=embed"
+          src={site.mapEmbedUrl}
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
         />

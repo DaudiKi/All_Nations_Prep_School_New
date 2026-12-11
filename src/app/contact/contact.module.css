@@ -196,6 +196,13 @@
   width: 100%;
 }
 
+.helpLink {
+  align-self: flex-start;
+  color: var(--inky-blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .helpCard img {
   width: 100%;
   height: auto;

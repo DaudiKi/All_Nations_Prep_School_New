@@ -165,8 +165,13 @@ export const site = {
   phones: ["+256 779 537 303"],
   email: "allnationsprep@gmail.com",
   address: "Kira, Kasangati Road, Kampala, Uganda",
-  mapUrl:
-    "https://www.google.com/maps/search/Kasangati+Road,+Kira,+Kampala,+Uganda",
+  /* The school's own Google Maps listing ("All Nations Preparatory School"),
+     shared from Maps by the school. Every "open in Maps" link uses it. */
+  mapUrl: "https://maps.app.goo.gl/6yVCjxG9mSWsUxxA9",
+  /* The map on the contact page: the same listing, found by its name and
+     biased to its spot on Kasangati - Kira Road, so it shows the same pin. */
+  mapEmbedUrl:
+    "https://maps.google.com/maps?q=All%20Nations%20Preparatory%20School%2C%20Kasangati%20-%20Kira%20Rd%2C%20Kira&ll=0.4036,32.6228&z=16&output=embed",
   copyright: "© 2026 All Nations Prep School. All Rights Reserved.",
 
   logoMark: "/brand/logo-mark-inky-banana.svg",
